@@ -2,15 +2,22 @@
 
 **Auditor:** `build-report-critic` (Wave 4 — Independent Critique Gate 2)  
 **Audit Date:** `2026-12-06`  
-**Audited Commit:** `bb09047` (`data/udaipur-farmhouse-data.json` v1.0.0-locked, `docs/UDAIPUR_FARMHOUSE_REPORT.md`, Next.js `src/**`, `next.config.ts`, `vercel.json`, live `next start -p 3011`)  
+**Audited Commits:** Loop 1 `bb09047` (`REVISE`) → Loop 2 `137221f` (**`SIGN-OFF`**)  
+**Artifacts Verified:** `data/udaipur-farmhouse-data.json` v1.0.0-locked, `docs/UDAIPUR_FARMHOUSE_REPORT.md`, Next.js `src/**`, `next.config.ts`, `vercel.json`, live production builds (`next start -p 3011` & `-p 3012`)  
 
 ---
 
-## VERDICT: `REVISE`
+## FINAL VERDICT (Loop 2 — Commit `137221f`): `SIGN-OFF`
 
-**Executive Decision:** The core dataset, 88 KB research report, 18-village normalization math, OPEX/Airbnb model, 30,000 sq ft layout, water budget, mobile responsiveness, and statutory/honesty compliance are **exceptionally strong** (0 console/page/hydration errors, 0 `NaN` across all edge cases, 0 horizontal overflow on desktop & mobile, 18/18 village zero-drift between JSON and Report).
+> **Audit Progression:** Loop 1 (`bb09047`) returned `REVISE` for 2 surgical user-visible blocking defects (`"None km"` Python serialization leak in Karanpur/Bhatewar `keyRedFlags`, and `Premium`/`Lean` CAPEX preset drift in `FinancialsTab.tsx`). Both blocking defects and all 3 minor polish items were cleanly resolved in commit `137221f` and independently re-verified via static + live Playwright Chromium runs (Desktop `1440×900` & Mobile `390×844`). See **Loop 2 Re-Verification Addendum** at the bottom of this report.
 
-However, independent programmatic and live Playwright verification uncovered **2 concrete, user-visible blocking defects** missed by Wave 3B QA that must be patched before final `SIGN-OFF`:
+---
+
+### Loop 1 Historical Finding Summary (`bb09047` — `REVISE`, Now Resolved)
+
+**Loop 1 Executive Decision:** The core dataset, 88 KB research report, 18-village normalization math, OPEX/Airbnb model, 30,000 sq ft layout, water budget, mobile responsiveness, and statutory/honesty compliance were **exceptionally strong** (0 console/page/hydration errors, 0 `NaN` across all edge cases, 0 horizontal overflow on desktop & mobile, 18/18 village zero-drift between JSON and Report).
+
+However, Loop 1 independent verification uncovered **2 concrete, user-visible blocking defects** missed by Wave 3B QA (both now RESOLVED in `137221f`):
 
 1. **Blocking Defect #1 — Literal `"None km"` Python Serialization Leak on Front-Page Top-5 Card (#2 Karanpur) & #6 Bhatewar** (`data/udaipur-farmhouse-data.json` lines 283 & 734).
 2. **Blocking Defect #2 — Live CAPEX Simulator Drift on Premium (`₹48.13L` vs button/JSON `₹48.35L`; Upfront `₹49.60L` vs canonical `₹49.80L`) and Lean (`₹33.34L` vs button/JSON `₹33.30L`)** (`src/components/tabs/FinancialsTab.tsx` lines 177 & 216–222).
@@ -141,3 +148,25 @@ Tested independently against a live production build (`npx next start -p 3011`, 
    - Line 350: Table header `OTA (15%)` covers 17% Conservative / 16% Base / 15% Upside → rename column `OTA (15–17%)`.
 2. **`src/components/tabs/ScoringMatrixTab.tsx` (line 229):** When all 6 sliders are set to `0`, display `Raw slider sum: 0 (reverted to canonical default weights)` instead of `→ auto-normalized to 100.0%` for clearer UX feedback (math already handles zero cleanly with zero `NaN`).
 3. **`src/components/tabs/LayoutWaterTab.tsx` (`applyWaterPreset("lean5")`):** Uses fixed `poolSqft = 375` (`4,865 L/day`) vs canonical JSON `lean_5_cows_conserved` (`pool_sqft = 320` → `4,844 L/day`, a `21 L/day` delta). Primary 0-cow (`5,622 L/day`) and 8-cow (`6,222 L/day`) baselines are 100% exact.
+
+---
+
+## Loop 2 Re-Verification Addendum (Commit `137221f`) — FINAL VERDICT: `SIGN-OFF`
+
+**Re-Verification Method:** Independent static check of `data/udaipur-farmhouse-data.json`, `docs/UDAIPUR_FARMHOUSE_REPORT.md`, and `.next/server/app/page.js.nft.json`, plus live headless Playwright Chromium run against production server (`npx next start -p 3012`, cleanly terminated with exit `-15`, port verified clear) at **Desktop (`1440×900`)** and **Mobile (`390×844`)**.
+
+### Loop 2 Verification Matrix
+
+| Item Re-Verified | Expected (Canonical) | Observed (Loop 2 — `137221f`) | Status |
+|---|---|---|---|
+| **Blocking Bug #1 — `"None"` / `dabokArpDistanceKm` in JSON** | `0` `"None"` strings; `0` `null` distances; Karanpur `6.59 km @ 53.7° ENE`, Bhatewar `11.74 km @ 90.5° E` | `0` `"None"` hits; `0` `null` `dabokArpDistanceKm` across all 18 villages; Karanpur `6.59 km` & Bhatewar `11.74 km` verified in JSON, Overview Card, Map Drawer, and Risk Explorer DOM | **PASS** |
+| **Blocking Bug #2 — CAPEX Simulator All Presets (@ ₹105L, Sole Female)** | Lean Def `₹33.30L` / Upfront `₹34.80L` (±₹0.01L); Balanced Def `₹41.13L` / Upfront `₹43.50L`; Premium Def `₹48.35L` / Upfront `₹49.80L` | Live DOM: Lean Def **`₹33.31L`**, Lean Upfront **`₹34.81L`**, Balanced Def **`₹41.13L`** (exact), Balanced Upfront **`₹43.50L`** (exact), Premium Def **`₹48.35L`** (exact), Premium Upfront **`₹49.80L`** (exact) | **PASS** |
+| **Polish #1 — Report Markdown (`docs/UDAIPUR_FARMHOUSE_REPORT.md`)** | Clean bold L312, `-₹3.35L` L313, `₹7,38,840` gross L346, `OTA (15–17%)` L350; clean in-app Report Viewer rendering | All 4 lines verified clean in source and in live Report Viewer (`**(Recommended)**` and `₹-3.35L` absent from rendered DOM); `.next/server/app/page.js.nft.json` includes `UDAIPUR_FARMHOUSE_REPORT.md` | **PASS** |
+| **Polish #2 — Scoring Matrix All-0 Sliders** | Zero `NaN` + clear fallback label | Live DOM displays `"reverted to canonical default weights"` with `0` `NaN` | **PASS** |
+| **Polish #3 — Water Budget All 4 Presets (`LayoutWaterTab.tsx`)** | `0` cows `5,622 L/day` (`46.1d`), `5` cows `4,844 L/day`, `8` cows `6,222 L/day` (`40.1d`), `10` cows stress `8,699 L/day` (`33.3d`) | Live DOM exact match on all 4 presets: **`5,622` / `4,844` / `6,222` / `8,699 L/day`** and **`46.1` / `51.6` / `40.1` / `33.3` days**; `0` `NaN` | **PASS** |
+| **Desktop (`1440×900`) & Mobile (`390×844`) Stability** | `0` console errors, `0` page errors, `0` hydration warnings, `0 px` horizontal overflow across all 7 tabs | **0** `console.error`, **0** `pageerror`, **0** hydration warnings, `1440/1440` & `390/390` across all 7 tabs | **PASS** |
+
+### Final Sign-Off Statement
+All 3 Mandatory Audit Pillars (Zero-Drift across JSON ↔ Report ↔ Dashboard, Math & UX Edge Cases on Desktop & Mobile, and Compliance/Honesty/Official Links) pass with **zero remaining blocking defects**.
+
+**FINAL VERDICT: `SIGN-OFF`** — Approved for final delivery & Vercel deployment.

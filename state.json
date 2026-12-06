@@ -1,7 +1,7 @@
 {
   "project": "udaipur-farmhouse-land-selection",
   "projectRoot": "/home/antigravity/Projects/UdaipurFarmHouse",
-  "currentWave": "wave-4-critique-gate-2",
+  "currentWave": "complete-sign-off",
   "modelMapping": {
     "carbonHigh": "gemini-4-carbon-high",
     "neonHigh": "gemini-4-neon-high",
@@ -15,15 +15,16 @@
     "setup-costing": { "wave": 1, "model": "gemini-4-neon-medium", "status": "verified", "files": ["research/setup-costing.md", "research/setup-costing.json"] },
     "research-critic": { "wave": 2, "model": "gemini-4-neon-high", "status": "verified", "files": ["research/critique-gate-1.md"] },
     "report-author": { "wave": 3, "model": "gemini-4-neon-medium", "status": "verified", "files": ["docs/UDAIPUR_FARMHOUSE_REPORT.md"] },
-    "dashboard-dev": { "wave": 3, "model": "gemini-4-neon-high", "status": "done", "files": ["src/**", "app/**", "public/**", "package.json", "next.config.*", "tsconfig.json"] },
-    "qa-deployer": { "wave": 3, "model": "gemini-4-hydrogen-medium", "status": "done", "files": ["vercel.json", "research/qa-deploy-log.md"] },
-    "build-report-critic": { "wave": 4, "model": "gemini-4-neon-high", "status": "running", "files": ["research/critique-gate-2.md"] }
+    "dashboard-dev": { "wave": 3, "model": "gemini-4-neon-high", "status": "verified", "files": ["src/**", "app/**", "public/**", "package.json", "next.config.*", "tsconfig.json"] },
+    "qa-deployer": { "wave": 3, "model": "gemini-4-hydrogen-medium", "status": "verified", "files": ["vercel.json", "research/qa-deploy-log.md"] },
+    "build-report-critic": { "wave": 4, "model": "gemini-4-neon-high", "status": "verified", "files": ["research/critique-gate-2.md"] }
   },
   "githubRepoUrl": "https://github.com/shrimalivaibhav/UdaipurFarmHouse",
+  "vercelProjectName": "udaipur_farm_house",
   "vercelUrl": "https://vercel.com/new/import?s=https://github.com/shrimalivaibhav/UdaipurFarmHouse",
   "critiqueLoops": {
     "gate1": 2,
-    "gate2": 1
+    "gate2": 2
   },
-  "nextAction": "Await build-report-critic independent final SIGN-OFF in research/critique-gate-2.md"
+  "nextAction": "Mission complete — Critique Gate 2 SIGN-OFF delivered"
 }
