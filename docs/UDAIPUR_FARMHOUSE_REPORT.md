@@ -309,8 +309,8 @@ Updated per Rajasthan Finance Department Notification F. 4(2)FD/Tax/2026-132 dat
 | Scenario Tier | Boundary Wall Spec | Solar Spec | Phase 0 Setup (Upfront Cowshed/Biogas) | Phase 0 Setup (Deferred Cowshed/Biogas) | All-In w/ ₹1.05 Cr Land (Deferred) | Headroom vs ₹1.50 Cr |
 |---|---|---|---:|---:|---:|---:|
 | **Lean Essential Setup** | Precast RCC 7 ft + Barbed Wire | 3 kW On-Grid + 200 LPD ETC SWH | ₹34.80L | **₹33.30L** | **₹1.383 Cr** | +₹11.70L |
-| **Balanced Recommended Setup **(Recommended)**** | Hybrid Stone Front (150 rft) + Precast Sides/Rear (550 rft) | 4 kW Hybrid w/ 5 kWh LFP Battery + 250 LPD ETC SWH | ₹43.50L | **₹41.13L** | **₹1.461 Cr** | +₹3.87L |
-| **Premium / Full-Stone & Dedicated Transformer** | Full Local Udaipur Stone / Rubble Masonry (700 rft) | 5 kW Hybrid w/ 10 kWh LFP Battery + 300 LPD Pressurized SWH | ₹49.80L | **₹48.35L** | **₹1.533 Cr** | ₹-3.35L |
+| **Balanced Recommended Setup (Recommended)** | Hybrid Stone Front (150 rft) + Precast Sides/Rear (550 rft) | 4 kW Hybrid w/ 5 kWh LFP Battery + 250 LPD ETC SWH | ₹43.50L | **₹41.13L** | **₹1.461 Cr** | +₹3.87L |
+| **Premium / Full-Stone & Dedicated Transformer** | Full Local Udaipur Stone / Rubble Masonry (700 rft) | 5 kW Hybrid w/ 10 kWh LFP Battery + 300 LPD Pressurized SWH | ₹49.80L | **₹48.35L** | **₹1.533 Cr** | -₹3.35L |
 
 **Detailed Line-Item BOQ — Balanced Tier (Upfront ₹43.50L vs. Deferred Cowshed/Biogas ₹41.13L):**
 
@@ -343,11 +343,11 @@ Strictly OUTSIDE the ₹1.50 Cr Phase 0 Land + Setup budget. Timed to align with
 
 ### 5.5 Integrated-House Airbnb P&L & Whole-Farm Monthly OPEX Offset
 
-> **AirROI Nov 2026 Top-Quartile Execution Caveat:** Live Udaipur Airbnb market data (`908` active listings, **+64% YoY supply surge**, **-9% YoY average revenue decline**, market-average gross **₹3,74,773/yr**, `24%` avg occupancy, median ADR `₹4,935`, mean ADR `₹8,029`) proves Udaipur is a supply-crowded market. Our **Hill-Valley Base Case** (`₹7,39,200` gross / `₹4,39,066` net = `₹36,589/mo`) requires **top ~25–30% execution** (plunge pool + mountain views + 4.8+ Guest Favorite rating) — do NOT treat it as guaranteed passive yield.
+> **AirROI Nov 2026 Top-Quartile Execution Caveat:** Live Udaipur Airbnb market data (`908` active listings, **+64% YoY supply surge**, **-9% YoY average revenue decline**, market-average gross **₹3,74,773/yr**, `24%` avg occupancy, median ADR `₹4,935`, mean ADR `₹8,029`) proves Udaipur is a supply-crowded market. Our **Hill-Valley Base Case** (`₹7,38,840` gross / `₹4,39,066` net = `₹36,589/mo`) requires **top ~25–30% execution** (plunge pool + mountain views + 4.8+ Guest Favorite rating) — do NOT treat it as guaranteed passive yield.
 
 **Integrated 2-Key Airbnb Wing Annual P&L Scenarios (`365 days` seasonal model):**
 
-| Archetype & Scenario | Blended Occ % | Occupied Nights/Yr | Blended ADR | Annual Gross | OTA (15%) | Variable + Fixed Costs | **Net Annual Income** | **Net Monthly Avg** |
+| Archetype & Scenario | Blended Occ % | Occupied Nights/Yr | Blended ADR | Annual Gross | OTA (15–17%) | Variable + Fixed Costs | **Net Annual Income** | **Net Monthly Avg** |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | **Hill-Valley Scenic — Conservative** | 20.5% | 74.7 | ₹5,812 | ₹4,34,150 | ₹73,806 | ₹1,36,170 | **₹2,24,174** | **₹18,681/mo** |
 | **Hill-Valley Scenic — Base** | 29.1% | 106.3 | ₹6,951 | ₹7,38,840 | ₹1,18,214 | ₹1,81,560 | **₹4,39,066** | **₹36,589/mo** |

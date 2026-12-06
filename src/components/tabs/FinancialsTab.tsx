@@ -174,7 +174,12 @@ export default function FinancialsTab({
 
     // Legal DD + Brokerage (1.0% lean, 1.5% balanced/premium)
     const brokeragePct = buildTierLabel === "lean" ? 0.01 : 0.015;
-    const legalAdvocateLakhs = buildTierLabel === "lean" ? 0.75 : 1.0;
+    const legalAdvocateLakhs =
+      buildTierLabel === "lean"
+        ? 0.75
+        : buildTierLabel === "premium"
+        ? 1.2
+        : 1.0;
     const legalBrokerageLakhs =
       legalAdvocateLakhs + landCostLakhs * brokeragePct;
 
@@ -213,8 +218,14 @@ export default function FinancialsTab({
       : 2.6;
 
     // Gas & Bio-Energy (LPG vs LPG + Deenbandhu Biogas + Vermi Beds)
+    const lpgOnlyLakhs =
+      buildTierLabel === "lean"
+        ? 0.15
+        : buildTierLabel === "premium"
+        ? 0.2
+        : 0.18;
     const gasBioLakhs = deferCowshedBiogas
-      ? 0.18
+      ? lpgOnlyLakhs
       : buildTierLabel === "lean"
       ? 1.0
       : buildTierLabel === "premium"

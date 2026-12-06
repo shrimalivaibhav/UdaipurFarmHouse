@@ -131,6 +131,7 @@ export default function LayoutWaterTab() {
   const [occupancy, setOccupancy] = useState<number>(11); // 5 family + 2 caretakers + 4 Airbnb guests = 11 total
   const [farmSqft, setFarmSqft] = useState<number>(12500);
   const [lawnSqft, setLawnSqft] = useState<number>(2000);
+  const [poolSqft, setPoolSqft] = useState<number>(375);
   const [usePoolCover, setUsePoolCover] = useState<boolean>(true);
   const [useGreywater, setUseGreywater] = useState<boolean>(true);
 
@@ -145,7 +146,6 @@ export default function LayoutWaterTab() {
     const cowshedLpd = cows * 75;
     const farmDripLpd = Math.round(farmSqft * 0.32);
     const lawnLpd = Math.round(lawnSqft * 0.42);
-    const poolSqft = 375;
     const poolLpd = Math.round(
       poolSqft * 0.092903 * 10.5 * (usePoolCover ? 0.4 : 1.0) + 85
     );
@@ -220,7 +220,7 @@ export default function LayoutWaterTab() {
       chartData,
       sustainabilityStatus,
     };
-  }, [cows, occupancy, farmSqft, lawnSqft, usePoolCover, useGreywater]);
+  }, [cows, occupancy, farmSqft, lawnSqft, poolSqft, usePoolCover, useGreywater]);
 
   const applyWaterPreset = (preset: "phase1" | "lean5" | "balanced8" | "stress10") => {
     if (preset === "phase1") {
@@ -228,6 +228,7 @@ export default function LayoutWaterTab() {
       setOccupancy(11);
       setFarmSqft(12500);
       setLawnSqft(2000);
+      setPoolSqft(375);
       setUsePoolCover(true);
       setUseGreywater(true);
     } else if (preset === "lean5") {
@@ -235,6 +236,7 @@ export default function LayoutWaterTab() {
       setOccupancy(9);
       setFarmSqft(10000);
       setLawnSqft(1500);
+      setPoolSqft(320);
       setUsePoolCover(true);
       setUseGreywater(true);
     } else if (preset === "balanced8") {
@@ -242,6 +244,7 @@ export default function LayoutWaterTab() {
       setOccupancy(11);
       setFarmSqft(12500);
       setLawnSqft(2000);
+      setPoolSqft(375);
       setUsePoolCover(true);
       setUseGreywater(true);
     } else {
@@ -249,6 +252,7 @@ export default function LayoutWaterTab() {
       setOccupancy(11);
       setFarmSqft(15000);
       setLawnSqft(2500);
+      setPoolSqft(450);
       setUsePoolCover(false);
       setUseGreywater(false);
     }

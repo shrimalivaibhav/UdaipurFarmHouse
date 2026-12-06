@@ -226,7 +226,13 @@ export default function ScoringMatrixTab({
             <Sliders className="w-3.5 h-3.5 text-aravalli-600" />
             Raw slider sum:{" "}
             <strong className="text-charcoal tabular-nums">{rawWeightSum}</strong>{" "}
-            → auto-normalized to <strong className="text-charcoal">100.0%</strong>
+            {rawWeightSum === 0 ? (
+              <span>(reverted to canonical default weights)</span>
+            ) : (
+              <>
+                → auto-normalized to <strong className="text-charcoal">100.0%</strong>
+              </>
+            )}
           </span>
           <span className="tabular-nums">
             Live #1:{" "}
