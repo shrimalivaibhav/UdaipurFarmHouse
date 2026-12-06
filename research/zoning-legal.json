@@ -128,6 +128,8 @@
   },
   "corridor_jurisdiction_mapping": [
     {
+      "canonical_id": "kailashpuri",
+      "reconciled_roster_status": "FINALIST_18",
       "corridor": "North (NH-58)",
       "village": "Kailashpuri / Eklingji",
       "tehsil": "Badgaon",
@@ -136,26 +138,30 @@
       "authority_status": "UDA Expansion (70-village batch)",
       "legal_risk_level": "High-Transitional",
       "master_plan_zone_note": "Added to UDA without finalized MP sheet (commercial pattas held up; residential provisional — get written UDA TP letter).",
-      "environmental_aai_flags": ["Eklingji Reserve Forest boundary", "Lake Bagela catchment/HFL", "200m heritage temple monument buffer (Eklingji/Nagda)"],
+      "environmental_aai_flags": ["Eklingji Reserve Forest boundary", "Lake Bagela catchment/HFL", "200m-300m heritage temple monument buffer (Eklingji/Nagda)"],
       "section_42_sc_st_risk": "Low-Moderate",
       "conversion_route": "Urban 90-A (2026 Urban Rules via UDA SSO)",
       "verdict": "Conditional (Written UDA TP & Forest/Heritage clearance required)"
     },
     {
+      "canonical_id": "nagda_bagela",
+      "reconciled_roster_status": "FINALIST_18",
       "corridor": "North (NH-58)",
-      "village": "Chirwa (Cheerwa) outer",
+      "village": "Nagda (Bagela Lake Valley)",
       "tehsil": "Badgaon",
       "legacy_tehsil": "Girwa",
       "district": "Udaipur",
       "authority_status": "UDA Expansion (70-village batch)",
-      "legal_risk_level": "Moderate-High",
-      "master_plan_zone_note": "Added to UDA 70-village batch; verify against MP 2031 northern edge & hill-slope buffers.",
-      "environmental_aai_flags": ["Aravalli Chirwa Ghat hill slopes", "Purohiton Ka Talab watershed HFL"],
+      "legal_risk_level": "High-Transitional-Heritage",
+      "master_plan_zone_note": "Explicitly listed in UDA 70-village Badgaon expansion (no finalized MP sheet yet — mandatory written UDA TP letter). Water advantage applies ONLY to flat valley parcels within ~1.0-1.5 km of Bagela Lake.",
+      "environmental_aai_flags": ["300 m ASI Sas-Bahu (Sahastra Bahu) Temple AMASR Act buffer (100 m Prohibited + 200 m Regulated)", "Bagela Lake HFL/catchment (Gair Mumkin Talab)", "Eklingji Reserve Forest boundary", "Cleanly outside Sajjangarh ESZ"],
       "section_42_sc_st_risk": "Low-Moderate",
-      "conversion_route": "Urban 90-A (2026 Urban Rules via UDA SSO)",
-      "verdict": "Conditional (Verify flat valley floor outside talab HFL & UDA TP sheet)"
+      "conversion_route": "Urban 90-A (2026 Urban Rules via UDA SSO; target >=2,500 sq m for single farmhouse)",
+      "verdict": "Conditional (Written UDA TP letter + outside 300 m ASI Sas-Bahu buffer, Bagela HFL & Eklingji RF)"
     },
     {
+      "canonical_id": "delwara",
+      "reconciled_roster_status": "FINALIST_18",
       "corridor": "North (NH-58)",
       "village": "Delwara",
       "tehsil": "Delwara",
@@ -163,13 +169,15 @@
       "district": "Rajsamand",
       "authority_status": "Gram Panchayat / Census Town (Outside UDA)",
       "legal_risk_level": "Low",
-      "master_plan_zone_note": "Outside UDA completely. Verify Khasra is outside Nathdwara Urban Planning limit (2026 Urban Rules Rule 3 requires prior State approval for Nathdwara).",
+      "master_plan_zone_note": "Outside UDA completely. MANDATORY BOUNDARY CHECK: Confirm specific Khasra lies strictly outside Nathdwara Urban Area / Planning limits (Rule 3 of 2026 Urban Rules requires prior State Govt approval in Nathdwara!).",
       "environmental_aai_flags": ["Palera Talab HFL", "200m heritage fort/Jain temple buffer check", "Clear of Sajjangarh ESZ & Dabok AAI funnel"],
       "section_42_sc_st_risk": "Low-Moderate",
-      "conversion_route": "Rural 2026 Rules (SDO Delwara/Nathdwara — up to 1,000 sq m residential @ 5% DLC + Rs 2,000)",
-      "verdict": "Favorable (Clean Rural SDO route; verify Rajsamand DLC & non-Nathdwara urban limit)"
+      "conversion_route": "Rural 2026 Rules (SDO Delwara/Nathdwara — up to 1,000 sq m residential @ 5% DLC + Rs 2,000; Rajsamand DLC schedule)",
+      "verdict": "Favorable (Clean Rural SDO route; verify Rajsamand DLC & strictly outside Nathdwara urban limit)"
     },
     {
+      "canonical_id": "iswal",
+      "reconciled_roster_status": "FINALIST_18",
       "corridor": "North / NW",
       "village": "Iswal",
       "tehsil": "Badgaon",
@@ -178,12 +186,30 @@
       "authority_status": "UDA Expansion (70-village batch)",
       "legal_risk_level": "Moderate",
       "master_plan_zone_note": "Explicitly in UDA 70-village Badgaon expansion; no finalized MP sheet yet — confirm residential/farmhouse eligibility in writing with UDA TP.",
-      "environmental_aai_flags": ["Outside Sajjangarh ESZ (>10 km NNW)", "Check NH-27/76 ROW setback & seasonal nullah"],
+      "environmental_aai_flags": ["Cleanly outside Sajjangarh ESZ (6.86 km N of nearest ESZ vertex E01)", "Check NH-27/76 ROW setback & seasonal nullah"],
       "section_42_sc_st_risk": "Low-Moderate",
       "conversion_route": "Urban 90-A (2026 Urban Rules via UDA SSO; target >=2,500 sq m for single farmhouse)",
       "verdict": "Conditional (Strong corridor; get written UDA TP zone confirmation)"
     },
     {
+      "canonical_id": null,
+      "reconciled_roster_status": "EXCLUDED",
+      "corridor": "North (NH-58)",
+      "village": "Chirwa (Cheerwa) outer",
+      "tehsil": "Badgaon",
+      "legacy_tehsil": "Girwa",
+      "district": "Udaipur",
+      "authority_status": "UDA Expansion (70-village batch)",
+      "legal_risk_level": "Moderate-High",
+      "master_plan_zone_note": "EXCLUDED from 18-village roster: over budget (~Rs 550/sq ft mid fails 26,910 sq ft UDA threshold) + unfinalized UDA MP sheet + Chirwa Ghat hill slopes.",
+      "environmental_aai_flags": ["Aravalli Chirwa Ghat hill slopes", "Purohiton Ka Talab watershed HFL"],
+      "section_42_sc_st_risk": "Low-Moderate",
+      "conversion_route": "Urban 90-A (2026 Urban Rules via UDA SSO)",
+      "verdict": "EXCLUDED (Over budget + UDA transitional + watershed HFL)"
+    },
+    {
+      "canonical_id": null,
+      "reconciled_roster_status": "EXCLUDED",
       "corridor": "North / NW",
       "village": "Lakhawali",
       "tehsil": "Badgaon",
@@ -191,13 +217,15 @@
       "district": "Udaipur",
       "authority_status": "UDA Master Plan 2031",
       "legal_risk_level": "Moderate-High",
-      "master_plan_zone_note": "Inside MP 2031 planning boundary — verify Khasra is NOT in Fringe or Green Zone-1/2.",
+      "master_plan_zone_note": "EXCLUDED from 18-village roster: inside inner <15 km UDA MP 2031 fringe (10.1 km SL / ~13 km road) + Lakhawali Talab catchment.",
       "environmental_aai_flags": ["Lakhawali Talab (Gair Mumkin Talab) catchment/HFL", "Outside Sajjangarh ESZ"],
       "section_42_sc_st_risk": "Low",
       "conversion_route": "Urban 90-A (2026 Urban Rules via UDA SSO)",
-      "verdict": "Conditional (Strict MP 2031 sheet & talab HFL check required)"
+      "verdict": "EXCLUDED (Inner <15 km UDA fringe + talab catchment)"
     },
     {
+      "canonical_id": null,
+      "reconciled_roster_status": "EXCLUDED",
       "corridor": "North / NW",
       "village": "Kavita",
       "tehsil": "Badgaon",
@@ -205,13 +233,15 @@
       "district": "Udaipur",
       "authority_status": "UDA Master Plan 2031",
       "legal_risk_level": "Moderate-High",
-      "master_plan_zone_note": "Northern anchor of proposed (unawarded) Kaya-Kavita Ring Road; check Fringe/Highway Control/proposed ROW acquisition risk.",
+      "master_plan_zone_note": "EXCLUDED from 18-village roster: inner UDA fringe + speculative unawarded Kaya-Kavita Ring Road ROW acquisition risk.",
       "environmental_aai_flags": ["NH-27/76 ROW & proposed ring road alignment", "Outside Sajjangarh ESZ"],
       "section_42_sc_st_risk": "Low",
       "conversion_route": "Urban 90-A (2026 Urban Rules via UDA SSO)",
-      "verdict": "Caution (Speculative ring-road hype; check MP 2031 sheet)"
+      "verdict": "EXCLUDED (Inner fringe + speculative ring-road ROW)"
     },
     {
+      "canonical_id": "ghasiyar",
+      "reconciled_roster_status": "FINALIST_18",
       "corridor": "NW / West-Outer",
       "village": "Ghasiyar",
       "tehsil": "Badgaon",
@@ -220,26 +250,30 @@
       "authority_status": "UDA Expansion (70-village batch)",
       "legal_risk_level": "Moderate",
       "master_plan_zone_note": "Included in UDA 70-village Badgaon list (with Khumanpura). Confirm permitted residential/farmhouse use with UDA TP in writing.",
-      "environmental_aai_flags": ["Aravalli foothills & forest boundary check", "Verify >5 km outside Sajjangarh ESZ Makreda ridge"],
+      "environmental_aai_flags": ["Cleanly outside Sajjangarh ESZ: 4.62 km edge clearance north of nearest ESZ vertex E01 (24.6726, 73.6364)", "3.30 km from Bada Madar catchment polygon (verify non-catchment)", "Aravalli foothills & forest boundary check"],
       "section_42_sc_st_risk": "Low-Moderate",
       "conversion_route": "Urban 90-A (2026 Urban Rules via UDA SSO)",
-      "verdict": "Conditional (Scenic; verify UDA TP status & forest boundary)"
+      "verdict": "Conditional (Scenic; cleanly outside ESZ @ 4.62 km edge; verify UDA TP status & forest boundary)"
     },
     {
+      "canonical_id": null,
+      "reconciled_roster_status": "EXCLUDED",
       "corridor": "NW / West-Outer",
       "village": "Kathar",
       "tehsil": "Badgaon",
       "legacy_tehsil": "Gogunda / Girwa",
       "district": "Udaipur",
-      "authority_status": "Gram Panchayat (Verify vs. full 70-village gazette)",
+      "authority_status": "Gram Panchayat",
       "legal_risk_level": "Low-Moderate",
-      "master_plan_zone_note": "Rural valley belt beyond Iswal; outside MP 2031.",
+      "master_plan_zone_note": "EXCLUDED from 18-village roster: exceeds 30 km cap (35.5 km SL / ~40 km road).",
       "environmental_aai_flags": ["Kathar Ka Bada Ki Nedi Protected Forest boundary", "Clear of Sajjangarh ESZ & AAI funnel"],
       "section_42_sc_st_risk": "Moderate",
-      "conversion_route": "Rural 2026 Rules (SDO Badgaon — up to 1,000 sq m residential @ 5% DLC)",
-      "verdict": "Favorable (Verify outside P/F & clean General/OBC title)"
+      "conversion_route": "Rural 2026 Rules (SDO Badgaon)",
+      "verdict": "EXCLUDED (Distance >30 km cap)"
     },
     {
+      "canonical_id": "majawad",
+      "reconciled_roster_status": "FINALIST_18",
       "corridor": "NW / West-Outer",
       "village": "Majawad",
       "tehsil": "Gogunda",
@@ -247,13 +281,15 @@
       "district": "Udaipur",
       "authority_status": "Gram Panchayat (Outside UDA)",
       "legal_risk_level": "High-Title-Forest",
-      "master_plan_zone_note": "Outside UDA, BUT Rajasthan HC (LRs of Kanhiya Lal v. BOR, 11 Oct 2022) confirmed 1945/1946 Mewar State Forest notifications cover disputed Jagirdar lands in Majawad.",
-      "environmental_aai_flags": ["1945/1946 Mewar State Forest notification hazard — mandatory Forest Dept NOC", "Clear of Sajjangarh ESZ"],
+      "master_plan_zone_note": "Outside UDA, BUT Rajasthan HC (LRs of Kanhiya Lal v. BOR, 11 Oct 2022, SAW/585/2007) confirmed 1945/1946 Mewar State Forest notifications cover disputed Jagirdar lands in Majawad.",
+      "environmental_aai_flags": ["1945/1946 Mewar State Forest notification hazard — MANDATORY Forest Dept Non-Forest NOC before token", "Clear of Sajjangarh ESZ"],
       "section_42_sc_st_risk": "Moderate",
       "conversion_route": "Rural 2026 Rules (SDO Gogunda — ONLY after Forest NOC)",
       "verdict": "High Caution (Mandatory Forest Dept non-forest clearance before token)"
     },
     {
+      "canonical_id": "loshing",
+      "reconciled_roster_status": "FINALIST_18",
       "corridor": "NW / West-Outer",
       "village": "Loshing (Losing / Lauseeng)",
       "tehsil": "Badgaon",
@@ -261,13 +297,15 @@
       "district": "Udaipur",
       "authority_status": "Gram Panchayat (Verify vs. full 70-village gazette)",
       "legal_risk_level": "Low-Moderate",
-      "master_plan_zone_note": "Outer rural valley (~25-30 km NW); outside MP 2031.",
+      "master_plan_zone_note": "Outer rural valley (24.9 km SL / 29 km road NW); outside MP 2031.",
       "environmental_aai_flags": ["Check adjacent Protected Forest compartments", "Clear of Sajjangarh ESZ & AAI funnel"],
       "section_42_sc_st_risk": "Moderate",
       "conversion_route": "Rural 2026 Rules (SDO Badgaon)",
       "verdict": "Favorable (Verify Katan Rasta & non-ST title)"
     },
     {
+      "canonical_id": "alsigarh",
+      "reconciled_roster_status": "FINALIST_18",
       "corridor": "NW / West-Outer",
       "village": "Alsigarh",
       "tehsil": "Barapal",
@@ -276,26 +314,30 @@
       "authority_status": "Gram Panchayat (REMOVED from UDA Oct 2026)",
       "legal_risk_level": "Moderate",
       "master_plan_zone_note": "Added to UDA in Aug 2025, removed in Oct 2026 (Patrika, 30 Oct 2026); returned to Gram Panchayat. Confirm official gazette exit.",
-      "environmental_aai_flags": ["Alsigarh Dam catchment & Gair Mumkin Talab/Nadi", "Dense Aravalli forest slopes", "Outside Sajjangarh ESZ (~15+ km SW)"],
+      "environmental_aai_flags": ["Alsigarh Dam catchment & Gair Mumkin Talab/Nadi", "Dense Aravalli forest slopes", "Cleanly outside Sajjangarh ESZ"],
       "section_42_sc_st_risk": "High (Tribal/ST belt — strict 30-yr chain check)",
       "conversion_route": "Rural 2026 Rules (SDO Girwa/Barapal — up to 1,000 sq m residential)",
       "verdict": "Conditional (High scenic value, but strict Sec 42 ST & dam catchment checks)"
     },
     {
+      "canonical_id": "popalti",
+      "reconciled_roster_status": "FINALIST_18",
       "corridor": "NW / West-Outer",
-      "village": "Popalti",
+      "village": "Popalti (Outer Valley)",
       "tehsil": "Barapal",
       "legacy_tehsil": "Girwa",
       "district": "Udaipur",
       "authority_status": "Gram Panchayat (REMOVED from UDA Oct 2026)",
       "legal_risk_level": "Moderate",
-      "master_plan_zone_note": "Removed from UDA in Oct 2026 along with Alsigarh & Fanda; returned to Gram Panchayat.",
-      "environmental_aai_flags": ["Aravalli hills & seasonal streams", "Outside Sajjangarh ESZ"],
+      "master_plan_zone_note": "Removed from UDA in Oct 2026 along with Alsigarh & Fanda; returned to Gram Panchayat (13.5 km SL / 17 km road).",
+      "environmental_aai_flags": ["Cleanly outside Sajjangarh ESZ (5.75 km SW of ESZ vertex E12)", "Aravalli hills & seasonal streams"],
       "section_42_sc_st_risk": "High (Tribal/ST belt — strict 30-yr chain check)",
       "conversion_route": "Rural 2026 Rules (SDO Girwa/Barapal)",
-      "verdict": "Conditional (Verify General/OBC title & >=30 ft Katan Rasta)"
+      "verdict": "Conditional (Verify General/OBC title & >=30 ft Katan Rasta on valley floor)"
     },
     {
+      "canonical_id": "pai",
+      "reconciled_roster_status": "FINALIST_18",
       "corridor": "NW / West-Outer",
       "village": "Pai",
       "tehsil": "Barapal",
@@ -310,6 +352,8 @@
       "verdict": "Caution (High Section 42 title scarcity & narrow hill roads)"
     },
     {
+      "canonical_id": "kaya",
+      "reconciled_roster_status": "FINALIST_18",
       "corridor": "South / SW",
       "village": "Kaya",
       "tehsil": "Barapal",
@@ -318,12 +362,14 @@
       "authority_status": "UDA Fringe / Expansion Corridor",
       "legal_risk_level": "Moderate-High",
       "master_plan_zone_note": "Southern anchor of proposed (unawarded) Kaya-Kavita Ring Road; verify UDA MP 2031 Fringe vs. Gram Panchayat Khasra line.",
-      "environmental_aai_flags": ["NH-48 6-lane highway ROW setback", "Outside Sajjangarh & Jaisamand ESZ"],
+      "environmental_aai_flags": ["NH-48 6-lane highway ROW setback", "7.83 km S of Baleecha (mandatory NABL water test)", "Outside Sajjangarh & Jaisamand ESZ"],
       "section_42_sc_st_risk": "High",
       "conversion_route": "Urban 90-A (UDA) if inside UDA; else Rural 2026 Rules (SDO)",
       "verdict": "Conditional (Verify UDA boundary, NH-48 ROW, & non-ST title)"
     },
     {
+      "canonical_id": null,
+      "reconciled_roster_status": "EXCLUDED",
       "corridor": "South / SW",
       "village": "Paduna (Padoona)",
       "tehsil": "Barapal",
@@ -331,13 +377,15 @@
       "district": "Udaipur",
       "authority_status": "Gram Panchayat (Outside UDA)",
       "legal_risk_level": "Low-Moderate",
-      "master_plan_zone_note": "Outside UDA along NH-48 South.",
+      "master_plan_zone_note": "EXCLUDED from 18-village roster: exceeds 30 km cap (34.0 km SL / ~38 km road) + beyond NH-48 toll plaza.",
       "environmental_aai_flags": ["NH-48 ROW setback", "Seasonal stream HFL", "Clear of Sajjangarh & Jaisamand ESZ"],
       "section_42_sc_st_risk": "High",
       "conversion_route": "Rural 2026 Rules (SDO)",
-      "verdict": "Conditional (Clean rural conversion if General/OBC Khatedari verified)"
+      "verdict": "EXCLUDED (Distance >30 km cap)"
     },
     {
+      "canonical_id": "barapal",
+      "reconciled_roster_status": "FINALIST_18",
       "corridor": "South / SW",
       "village": "Barapal",
       "tehsil": "Barapal",
@@ -352,20 +400,24 @@
       "verdict": "Conditional (Strict Sec 42 ST check)"
     },
     {
+      "canonical_id": null,
+      "reconciled_roster_status": "HARD_VETO",
       "corridor": "South / SW",
       "village": "Tidi",
       "tehsil": "Girwa / Barapal",
       "legacy_tehsil": "Girwa (Sarada border)",
       "district": "Udaipur",
       "authority_status": "Gram Panchayat (Outside UDA)",
-      "legal_risk_level": "Moderate",
-      "master_plan_zone_note": "Outside UDA (~28-30 km South on NH-48).",
-      "environmental_aai_flags": ["Tidi Dam catchment & Gair Mumkin Talab/Nadi check", "Verified outside Jaisamand ESZ"],
+      "legal_risk_level": "Auto-Reject",
+      "master_plan_zone_note": "HARD VETO / EXCLUDED: Exceeds 30 km road cap (~35-36 km road) AND lies inside HZL Zawar Pb-Zn Mine (ML 03/89, 2024 EIA) footprint.",
+      "environmental_aai_flags": ["HZL Zawar Pb-Zn Mine ML 03/89 & captive industrial Tidi Dam", "Heavy-metal soil pollution downstream of Zawar tailings (PLI 10.8-17.8, Karki & Verma 2020)", "High ST population"],
       "section_42_sc_st_risk": "High",
-      "conversion_route": "Rural 2026 Rules (SDO)",
-      "verdict": "Conditional (Avoid Tidi Dam submergence/catchment; strict Sec 42 check)"
+      "conversion_route": "DO NOT EVALUATE",
+      "verdict": "HARD_VETO / AUTO-REJECT (Zawar Pb-Zn mining contamination + >30 km road)"
     },
     {
+      "canonical_id": null,
+      "reconciled_roster_status": "DROPPED",
       "corridor": "South / SW",
       "village": "Kewda / Keora (Kewda Khurd & Kalan)",
       "tehsil": "Girwa",
@@ -373,27 +425,47 @@
       "district": "Udaipur",
       "authority_status": "Gram Panchayat (Outside UDA)",
       "legal_risk_level": "Moderate",
-      "master_plan_zone_note": "Outside UDA on SH-32 Jaisamand Road.",
+      "master_plan_zone_note": "DROPPED from 18-village finalist roster: Kewda Ki Nal RF boundary, high ST title scarcity, narrow SH-32 ghat commute.",
       "environmental_aai_flags": ["Kewda Ki Nal Reserve Forest proximity", "Verified OUTSIDE Jaisamand WLS ESZ (S.O. 2631(E), 6 Aug 2020 — nearest Girwa ESZ village is Basu ~15+ km further SE)"],
       "section_42_sc_st_risk": "High",
       "conversion_route": "Rural 2026 Rules (SDO Girwa)",
-      "verdict": "Conditional (Keep clear of Kewda Ki Nal forest; strict Sec 42 check)"
+      "verdict": "DROPPED (Forest boundary + ST title scarcity)"
     },
     {
+      "canonical_id": null,
+      "reconciled_roster_status": "HARD_VETO",
       "corridor": "South / SW",
       "village": "Umarda outer",
       "tehsil": "Girwa",
       "legacy_tehsil": "Girwa",
       "district": "Udaipur",
       "authority_status": "UDA Master Plan 2031 (Ch. 8 Umarda Growth Centre)",
-      "legal_risk_level": "High",
-      "master_plan_zone_note": "Umarda Growth Centre (MP 2031 Ch. 8) = mixed residential & service industries with special DCRs, NOT plain residential.",
-      "environmental_aai_flags": ["PROXIMITY ALERT: Adjacent to RIICO Kaladwas Industrial Area & Jhamarkotra rock-phosphate mining belt"],
+      "legal_risk_level": "Auto-Reject",
+      "master_plan_zone_note": "HARD VETO / AUTO-REJECT: Umarda Growth Centre (MP 2031 Ch. 8) industrial/service DCRs + Rama Phosphate & 7 fertilizer plants.",
+      "environmental_aai_flags": ["HARD VETO: Rama Phosphate + 7 fertilizer plants & peer-reviewed bovine osteo-fluorosis across Umarda-Jhamarkotra-Lakkadwas (Sheikh & Panchal 2021)", "RIICO Kaladwas Industrial Area & Jhamarkotra rock-phosphate mining spillover"],
       "section_42_sc_st_risk": "Moderate",
-      "conversion_route": "Urban 90-A (UDA Ch. 8 DCRs)",
-      "verdict": "Not Recommended (Industrial spillover & growth-centre zoning)"
+      "conversion_route": "DO NOT EVALUATE",
+      "verdict": "HARD_VETO / AUTO-REJECT (Phosphate/fertilizer fluorosis & industrial zone)"
     },
     {
+      "canonical_id": "karanpur",
+      "reconciled_roster_status": "FINALIST_18",
+      "corridor": "East / NE-Clean",
+      "village": "Karanpur (Vallabhnagar Dam Belt)",
+      "tehsil": "Vallabhnagar",
+      "legacy_tehsil": "Vallabhnagar",
+      "district": "Udaipur",
+      "authority_status": "Gram Panchayat (Active Elected GP Oct 2026; Outside UDA)",
+      "legal_risk_level": "Low",
+      "master_plan_zone_note": "Active Vallabhnagar Gram Panchayat (PIN 313601); outside UDA 2031 & 2025/26 expansion. Top fertile-flat water belt (24.72 km SL / ~28-30 km road).",
+      "environmental_aai_flags": ["MODERATE-HIGH AAI RWY 26 NOISE / CCZM CHECK: Located 6.59 km at 53.7° ENE of Dabok Airport ARP (24.6183, 73.8928) — only 18.3° north of RWY 26 centerline (NOT perpendicular!). Mandatory on-site evening jet-noise test + AAI NOCAS verification.", "Clear of Debari smelter & Udaisagar outflow"],
+      "section_42_sc_st_risk": "Low (Predominantly General/OBC farming titles)",
+      "conversion_route": "Rural 2026 Rules (SDO Vallabhnagar — fast online Form-A/B up to 1,000 sq m residential @ 5% DLC + Rs 2,000)",
+      "verdict": "Favorable — AAI Noise Check (Clean rural GP & title; mandatory on-site RWY 26 jet-noise & NOCAS check)"
+    },
+    {
+      "canonical_id": "khemli",
+      "reconciled_roster_status": "FINALIST_18",
       "corridor": "East / NE-Clean",
       "village": "Khemli",
       "tehsil": "Ghasa",
@@ -402,12 +474,14 @@
       "authority_status": "Gram Panchayat (Verify vs. UDA Ghasa/Mavli 70-village edge)",
       "legal_risk_level": "Low",
       "master_plan_zone_note": "Clean rural agricultural pocket (LGD 105400); note neighboring Asana/Chandesara/Nandwel joined UDA 70-village expansion, so confirm Khemli Khasra status.",
-      "environmental_aai_flags": ["Clear of Debari Smelter (~10+ km NE/upgradient) & Udaisagar outflow", "AAI CCZM check (~8-10 km NNW of Dabok ARP, perpendicular to RWY 08/26 — minimal noise)"],
+      "environmental_aai_flags": ["Clear of Debari Smelter & Udaisagar outflow", "Genuinely perpendicular to Dabok RWY 08/26 (7.87 km at 325.7° NNW of ARP — minimal jet noise; check AAI CCZM)"],
       "section_42_sc_st_risk": "Low (Predominantly General/OBC farming belt)",
       "conversion_route": "Rural 2026 Rules (SDO Mavli/Ghasa) — fast online Form-A/B up to 1,000 sq m residential",
       "verdict": "Highly Favorable (Cleanest title + rural conversion + low noise)"
     },
     {
+      "canonical_id": "ghasa",
+      "reconciled_roster_status": "FINALIST_18",
       "corridor": "East / NE-Clean",
       "village": "Ghasa",
       "tehsil": "Ghasa",
@@ -415,27 +489,31 @@
       "district": "Udaipur",
       "authority_status": "Gram Panchayat (Outside UDA)",
       "legal_risk_level": "Low",
-      "master_plan_zone_note": "Tehsil HQ (~26-28 km NE); outside MP 2031.",
-      "environmental_aai_flags": ["Clear of industrial plumes, ESZs, & Dabok RWY 08/26 flight path (>12 km N of ARP)"],
+      "master_plan_zone_note": "Tehsil HQ (23.1 km SL / 27 km road NE); outside MP 2031.",
+      "environmental_aai_flags": ["Clear of industrial plumes, ESZs, & Dabok RWY 08/26 flight path (17.81 km at 337.4° NNW of ARP)"],
       "section_42_sc_st_risk": "Low",
       "conversion_route": "Rural 2026 Rules (SDO)",
       "verdict": "Highly Favorable (Clean rural conversion & General/OBC titles)"
     },
     {
+      "canonical_id": "palana_khurd",
+      "reconciled_roster_status": "FINALIST_18",
       "corridor": "East / NE-Clean",
-      "village": "Palana (Palana Kalan / Khurd) & Mavli periphery",
-      "tehsil": "Ghasa / Mavli",
+      "village": "Palana Khurd (Palana Belt)",
+      "tehsil": "Ghasa",
       "legacy_tehsil": "Mavli",
       "district": "Udaipur",
       "authority_status": "Gram Panchayat (Outside UDA)",
       "legal_risk_level": "Low",
-      "master_plan_zone_note": "Outside UDA (Palana Kalan LGD 105404; Palana Khurd LGD 105405); deep fertile agricultural plains.",
-      "environmental_aai_flags": ["Clear of all industrial zones, ESZs, & airport noise funnel (>12 km N/NE of ARP)"],
+      "master_plan_zone_note": "Outside UDA (Palana Khurd LGD 105405; Palana Kalan LGD 105404); outer 30 km rim (28.9 km SL / 32 km road; target western GP flats ~28-30 km).",
+      "environmental_aai_flags": ["Clear of all industrial zones, ESZs, & airport noise funnel (>18 km N/NNE of ARP)"],
       "section_42_sc_st_risk": "Low",
       "conversion_route": "Rural 2026 Rules (SDO Mavli/Ghasa)",
       "verdict": "Highly Favorable (Cleanest legal & title pathway)"
     },
     {
+      "canonical_id": "bhatewar",
+      "reconciled_roster_status": "FINALIST_18",
       "corridor": "East / NE-Clean",
       "village": "Bhatewar",
       "tehsil": "Vallabhnagar",
@@ -443,67 +521,75 @@
       "district": "Udaipur",
       "authority_status": "Gram Panchayat (Outside UDA)",
       "legal_risk_level": "Low",
-      "master_plan_zone_note": "Elected Gram Panchayat (Oct 2026; LGD 106730); outside UDA.",
-      "environmental_aai_flags": ["AAI FUNNEL/NOISE CHECK: ~8-10 km ESE of Dabok RWY 26 threshold — check approach noise on-site & AAI CCZM", "NH-27/76 highway setback", "Clear of Debari/Ayad"],
+      "master_plan_zone_note": "Elected Gram Panchayat (Oct 2026; LGD 106730); outside UDA. Outer 30 km rim (30.2 km SL / 33 km road; target western GP edge ~29-30 km).",
+      "environmental_aai_flags": ["AAI FUNNEL/NOISE CHECK: 11.74 km at 90.5° E of Dabok ARP (18.5° S of RWY 26 centerline) — verify on-site jet approach noise & AAI CCZM", "NH-27/76 highway setback", "Clear of Debari/Ayad"],
       "section_42_sc_st_risk": "Low",
       "conversion_route": "Rural 2026 Rules (SDO Vallabhnagar)",
       "verdict": "Favorable (Verify RWY 26 approach noise on-site)"
     },
     {
-      "corridor": "East / NE-Clean",
+      "canonical_id": null,
+      "reconciled_roster_status": "HARD_VETO",
+      "corridor": "East (VETOED)",
       "village": "Sakroda",
       "tehsil": "Kurabad",
       "legacy_tehsil": "Girwa",
       "district": "Udaipur",
       "authority_status": "Gram Panchayat (Outside UDA)",
-      "legal_risk_level": "Low",
-      "master_plan_zone_note": "Elected Gram Panchayat (Oct 2026; LGD 106454); outside UDA.",
-      "environmental_aai_flags": ["Perpendicular (~7-10 km S/SSE) to Dabok RWY 08/26 (low jet noise; check CCZM)", "Verify clear of Udaisagar/Berach downstream drainage", "Outside Jaisamand ESZ"],
+      "legal_risk_level": "Auto-Reject",
+      "master_plan_zone_note": "HARD VETO / AUTO-REJECT (Downgraded at Critique Gate 1): Despite clean Gram Panchayat status (LGD 106454), verified coordinates (24.5714, 73.8551) sit inside eastern industrial & sewage effluent shadow.",
+      "environmental_aai_flags": ["HARD VETO: 3.5 km directly east/downstream of hyper-eutrophic Udaisagar Lake (Berach outflow)", "3.25 km SE of Bichhri (SC 1996 H-acid groundwater disaster)", "4.5 km from HZL Debari Zinc Smelter"],
       "section_42_sc_st_risk": "Low-Moderate",
-      "conversion_route": "Rural 2026 Rules (SDO Kurabad/Girwa)",
-      "verdict": "Favorable (Verify drainage separation from Udaisagar outflow)"
+      "conversion_route": "DO NOT EVALUATE",
+      "verdict": "HARD_VETO / AUTO-REJECT (Udaisagar outflow + Bichhri H-acid + Debari smelter proximity)"
     },
     {
+      "canonical_id": "kurabad",
+      "reconciled_roster_status": "FINALIST_18",
       "corridor": "East / NE-Clean",
-      "village": "Kurabad (Kurabar)",
+      "village": "Kurabad (Kurawar)",
       "tehsil": "Kurabad",
       "legacy_tehsil": "Girwa",
       "district": "Udaipur",
       "authority_status": "Gram Panchayat (Western road fringe touched by UDA 2025/26 expansion)",
       "legal_risk_level": "Low",
-      "master_plan_zone_note": "Tehsil HQ (LGD sub-district 7156); Kurabad proper is Gram Panchayat outside MP 2031.",
-      "environmental_aai_flags": ["Clear of Sajjangarh ESZ, Jaisamand ESZ, & Debari smelter", ">12 km SE of Dabok ARP"],
+      "master_plan_zone_note": "Tehsil HQ (LGD sub-district 7156); Kurabad proper is Gram Panchayat outside MP 2031. Outer 30 km rim (30.3 km SL / 34 km road; target western GP flats ~28-30 km).",
+      "environmental_aai_flags": ["Clear of Sajjangarh ESZ, Jaisamand ESZ, & Debari smelter", "Perpendicular & far from Dabok (19.98 km at 155.2° SSE of ARP)", "Verify drainage slopes east away from Jhamarkotra"],
       "section_42_sc_st_risk": "Low-Moderate",
       "conversion_route": "Rural 2026 Rules (SDO Kurabad)",
       "verdict": "Favorable (Clean rural conversion)"
     },
     {
+      "canonical_id": null,
+      "reconciled_roster_status": "HARD_VETO",
       "corridor": "East (AAI/Industrial Caution)",
       "village": "Dabok / Gudli outer",
       "tehsil": "Mavli",
       "legacy_tehsil": "Mavli",
       "district": "Udaipur",
       "authority_status": "UDA Master Plan 2031 (Ch. 7 Gudli-Dabok & Ch. 8 Umarda)",
-      "legal_risk_level": "High",
-      "master_plan_zone_note": "Gudli-Dabok Growth Centre = industrial/mixed-use; Dabok = airport/growth-centre DCRs.",
-      "environmental_aai_flags": ["HIGH AAI FLAG: Direct Runway 08/26 funnel & severe jet noise zone", "Mandatory AAI NOCAS", "Gudli borders Debari Zinc Smelter belt"],
+      "legal_risk_level": "Auto-Reject",
+      "master_plan_zone_note": "HARD VETO: Gudli-Dabok Growth Centre = industrial/mixed-use; Dabok = airport/growth-centre DCRs.",
+      "environmental_aai_flags": ["HIGH AAI FLAG: Direct Runway 08/26 funnel & severe jet noise zone", "Mandatory AAI NOCAS", "Gudli borders RIICO & Debari Zinc Smelter belt"],
       "section_42_sc_st_risk": "Low",
-      "conversion_route": "Urban 90-A (UDA) + AAI NOC",
-      "verdict": "Auto-Reject / Avoid (Aircraft noise + industrial corridor)"
+      "conversion_route": "DO NOT EVALUATE",
+      "verdict": "HARD_VETO / AUTO-REJECT (Aircraft noise + industrial corridor)"
     },
     {
+      "canonical_id": null,
+      "reconciled_roster_status": "HARD_VETO",
       "corridor": "EXCLUDED BELTS",
-      "village": "Debari / Madri / Kaladwas / Ayad-Udaisagar / Jhamarkotra",
+      "village": "Debari / Bichhri / Maton / Madri / Kaladwas / Ayad-Udaisagar / Jhamarkotra",
       "tehsil": "Girwa / Mavli",
       "legacy_tehsil": "Girwa / Mavli",
       "district": "Udaipur",
       "authority_status": "UDA MP 2031 (Industrial / Mining / Effluent)",
       "legal_risk_level": "Auto-Reject",
-      "master_plan_zone_note": "Hindustan Zinc Smelter (Debari), RIICO Madri & Kaladwas, Ayad/Berach effluent channel, RSMML Jhamarkotra mines.",
+      "master_plan_zone_note": "Hindustan Zinc Smelter (Debari), Bichhri SC 1996 H-acid plume, Maton mines, RIICO Madri & Kaladwas, Ayad/Berach effluent channel, RSMML Jhamarkotra mines.",
       "environmental_aai_flags": ["Severe groundwater/soil/air contamination & hard environmental veto"],
       "section_42_sc_st_risk": "N/A",
       "conversion_route": "DO NOT EVALUATE",
-      "verdict": "HARD AUTO-REJECT"
+      "verdict": "HARD_VETO / AUTO-REJECT"
     }
   ],
   "conversion_rules_2026": {
@@ -531,20 +617,21 @@
         "institutional_medical": 10.0,
         "industrial_public_utility": 5.0,
         "food_processing": 2.5,
-        "renewable_energy": 0.5,
+        "renewable_energy": "0.5% reported (JSA Prism Oct 2026; verify Schedule-2 Gazette text — irrelevant to domestic rooftop solar on converted residential house)",
         "tourism_units_sports": "Exempt subject to conditions"
       },
       "enforcement_and_penalties": {
         "patwari_inspection_frequency": "At least 2 times per year (Form-E)",
         "unauthorized_use_penalty_multiplier": "4x applicable premium (Rule 7; up from 25% under 2007 Rules)",
         "fraudulent_declaration_penalty_multiplier": "Cancellation + 2x premium (Rule 14)",
-        "renewable_energy_rule_6b_intimation": "Abolished — commercial RE now requires Form-A + 0.5% DLC + Rs 20,000"
+        "renewable_energy_rule_6b_intimation": "Abolished — commercial RE now requires Form-A + DLC premium (verify Schedule-2 Gazette text) + Rs 20,000"
       },
       "buyer_strategy_tip": "In Gram Panchayat villages, convert ONLY 800-1,000 sq m (8,611-10,764 sq ft) as a single Residential Unit (5% DLC + Rs 2,000) to house the main residence, integrated Airbnb wing, caretaker room, and swimming pool; retain remaining 15,000-30,000 sq ft as agricultural land for organic farming, orchard, and domestic 5-10 cow shed."
     },
     "urban_rules_2026": {
       "official_name": "Rajasthan Urban Areas (Use of Agricultural Land for Non-agricultural Purposes and Allotment) Rules, 2026",
       "notification_number": "F.17(2) UDH/Rules/2026",
+      "notification_date": "2026-11-10",
       "gazette_date": "2026-11-12",
       "repealed_rules": "Rajasthan Urban Areas (Permission for Use of Agricultural Land for Non-agricultural Purposes and Allotment) Rules, 2012",
       "competent_authority": "Udaipur Development Authority (UDA) / Urban Local Body via unified UDH online portal",
@@ -712,8 +799,16 @@
       "runway_orientation": "WSW-ENE (~072°/252° magnetic)",
       "regulatory_basis": "MoCA G.S.R. 751(E), AAI CCZM / NOCAS (20 km ARP radius; UDA Building Plan Approval Doc A9 requires AAI NOC where applicable)",
       "direct_funnel_noise_auto_reject": ["Dabok", "Gudli", "Immediate WSW/ENE runway centerline <6 km of ARP"],
-      "moderate_check_pockets": ["Bhatewar (~8-10 km ESE of RWY 26 threshold — verify on-site jet approach noise & CCZM)"],
-      "low_noise_perpendicular_pockets": ["Khemli", "Ghasa", "Palana", "Mavli (8-15 km N/NNE of ARP)", "Sakroda", "Kurabad (8-14 km S/SSE of ARP)"]
+      "moderate_high_check_pockets": [
+        "Karanpur (6.59 km at 53.7° ENE of ARP — only 18.3° north of RWY 26 centerline, NOT perpendicular! Mandatory on-site evening jet-noise check & AAI NOCAS verification)",
+        "Bhatewar (11.74 km at 90.5° E of ARP — 18.5° south of RWY 26 centerline — verify on-site jet approach noise & AAI CCZM)"
+      ],
+      "low_noise_perpendicular_pockets": [
+        "Khemli (7.87 km at 325.7° NNW of ARP)",
+        "Ghasa (17.81 km at 337.4° NNW of ARP)",
+        "Palana Khurd (>18 km N/NNE of ARP)",
+        "Kurabad (19.98 km at 155.2° SSE of ARP)"
+      ]
     }
   },
   "homestay_scheme_2026": {
@@ -816,7 +911,7 @@
       {"tehsil": "Barapal", "district": "Udaipur", "official_record": "Hectare", "local_broker_practice": "Predominantly Kachcha (17,424 sq ft) in rural speech; sq ft on highway/resort pockets"},
       {"tehsil": "Mavli & Ghasa", "district": "Udaipur", "official_record": "Hectare", "local_broker_practice": "Both Pucca (27,225 sq ft) & Kachcha (17,424 sq ft); Pucca/Hectare common in larger plains deals"},
       {"tehsil": "Gogunda", "district": "Udaipur", "official_record": "Hectare", "local_broker_practice": "Kachcha (17,424 sq ft) & Pucca (27,225 sq ft) — verify village settlement chain with Patwari"},
-      {"tehsil": "Vallabhnagar", "district": "Udaipur", "official_record": "Hectare", "local_broker_practice": "Pucca (27,225 sq ft) & Hectare common on Bhatewar plains; Kachcha also heard"},
+      {"tehsil": "Vallabhnagar", "district": "Udaipur", "official_record": "Hectare", "local_broker_practice": "Pucca (27,225 sq ft) & Hectare common on Bhatewar/Karanpur plains; Kachcha also heard"},
       {"tehsil": "Kurabad (Kurabar)", "district": "Udaipur", "official_record": "Hectare", "local_broker_practice": "Both Kachcha (17,424 sq ft) & Pucca (27,225 sq ft)"},
       {"tehsil": "Khamnor / Delwara", "district": "Rajsamand", "official_record": "Hectare", "local_broker_practice": "Pucca (27,225 sq ft), Kachcha (17,424 sq ft), and sq ft; note separate Rajsamand e-Panjiyan DLC schedule"}
     ]
@@ -825,7 +920,7 @@
     {
       "id": "REJECT-01",
       "category": "UDA Green Zone-1 (Lake Conservation & Catchments)",
-      "pockets": ["Fateh Sagar catchment", "Pichola catchment", "Badi Lake catchment", "Swaroop Sagar catchment", "Udaisagar HFL", "Purohiton Ka Talab HFL", "Hawala", "Sisarma lakeside", "Rani Road"],
+      "pockets": ["Fateh Sagar catchment", "Pichola catchment", "Badi Lake catchment", "Swaroop Sagar catchment", "Udaisagar HFL", "Purohiton Ka Talab HFL", "Bada/Chhota Madar catchment", "Hawala", "Sisarma lakeside", "Rani Road"],
       "citation": "UDA Master Plan 2031; Gulab Kothari (Raj HC 2017/2018); Vikas Modi v. State (Raj HC, 17 July 2026); Abdul Rahman v. State",
       "severity": "HARD_VETO",
       "reason": "Zero construction permitted; any 90-A order or patta on Green Zone-1 / Gair Mumkin Talab is void."
@@ -840,11 +935,19 @@
     },
     {
       "id": "REJECT-03",
-      "category": "Industrial, Smelter, Mining & Effluent Belts",
-      "pockets": ["Debari (Hindustan Zinc Smelter)", "Madri Industrial Area (RIICO)", "Kaladwas Industrial Area (RIICO)", "Ayad/Berach downstream into Udaisagar", "Jhamarkotra rock-phosphate mines", "Inner Umarda Growth Centre industrial zone"],
-      "citation": "UDA MP 2031 (Ch. 7 & Ch. 8); Buyer Hard Environmental Veto",
+      "category": "Industrial, Smelter, Mining, Fluorosis & Effluent Belts",
+      "pockets": [
+        "Debari (Hindustan Zinc Smelter)",
+        "Bichhri (SC 1996 H-acid toxic aquifer) & Maton rock-phosphate mine",
+        "Sakroda (3.25 km SE of Bichhri, 3.5 km E/downstream of Udaisagar Berach outflow, 4.5 km from Debari smelter)",
+        "Madri Industrial Area (RIICO) & Kaladwas Industrial Area (RIICO)",
+        "Ayad/Berach downstream into Udaisagar",
+        "Umarda (Rama Phosphate + 7 fertilizer plants; peer-reviewed bovine osteo-fluorosis, Sheikh & Panchal 2021) & Jhamarkotra rock-phosphate mines",
+        "Tidi (HZL Zawar Pb-Zn Mine ML 03/89, captive Tidi Dam, downstream heavy-metal soil PLI 10.8-17.8, Karki & Verma 2020 + >30 km road)"
+      ],
+      "citation": "UDA MP 2031 (Ch. 7 & Ch. 8); SC Bichhri 1996; Pareta 2024 (Nature Sci Rep); Sheikh & Panchal 2021; Karki & Verma 2020; HZL Zawar 2024 EIA",
       "severity": "HARD_VETO",
-      "reason": "Groundwater/heavy-metal/sewage contamination, industrial air pollution, and industrial land-use conflict."
+      "reason": "Severe groundwater/heavy-metal/fluoride/sewage contamination, industrial air pollution, and total incompatibility with organic farming, dairy cows, & family living."
     },
     {
       "id": "REJECT-04",
@@ -858,7 +961,7 @@
       "id": "REJECT-05",
       "category": "Notified Forest, Aravalli Slopes, Charagah & Non-Transferable Classes",
       "pockets": ["Eklingji R/F", "Kewda Ki Nal R/F", "Kathar P/F", "Majawad 1945/46 Mewar Forest Khasras", "Any Charagah / Gair Khatedar / Siwai Chak / Mandir Mafi parcel"],
-      "citation": "Forest (Conservation) Act, 1980; Raj HC LRs of Kanhiya Lal v. BOR (2022); 2026 Rural/Urban Conversion Rules",
+      "citation": "Forest (Conservation) Act, 1980; Raj HC LRs of Kanhiya Lal v. BOR (2022, SAW/585/2007); 2026 Rural/Urban Conversion Rules",
       "severity": "HARD_VETO",
       "reason": "Non-convertible and non-transferable; statutory demolition/eviction liability."
     },
@@ -881,7 +984,7 @@
     {
       "id": "REJECT-08",
       "category": "Unverified UDA 70-Village Expansion Plots (Without Written TP Clearance)",
-      "pockets": ["Kailashpuri", "Chirwa", "Iswal", "Ghasiyar", "Asana", "Chandesara", "Nandwel (if bought without written UDA TP zone letter)"],
+      "pockets": ["Kailashpuri", "Nagda (Bagela Lake Valley)", "Chirwa", "Iswal", "Ghasiyar", "Asana", "Chandesara", "Nandwel (if bought without written UDA TP zone letter)"],
       "citation": "UDA Act, 2023 Sec 2(20); Patrika 29 Apr 2026 (no finalized Master Plan sheet)",
       "severity": "CONDITIONAL_HOLD",
       "reason": "Risk of adverse future zoning (Green/Fringe/Road ROW) once expanded Master Plan is notified; require written UDA TP letter first."

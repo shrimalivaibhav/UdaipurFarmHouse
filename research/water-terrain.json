@@ -16,7 +16,8 @@
       "hill_valley": 12,
       "fertile_flat": 6
     },
-    "primary_data_baseline": "CGWB National Compilation on Dynamic Ground Water Resources of India 2025 (Nov 2025), CGWB Annual Ground Water Quality Report 2025, MoEFCC Sajjangarh WLS ESZ Gazette (Feb 2017), NIH Roorkee Udaipur Evaporation Study, Pareta (2024) Nature Scientific Reports Ayad Basin FEFLOW Model, OpenStreetMap Nominatim verified coordinates."
+    "primary_data_baseline": "CGWB National Compilation on Dynamic Ground Water Resources of India 2025 (Nov 2025), CGWB Annual Ground Water Quality Report 2025, MoEFCC Sajjangarh WLS ESZ Gazette (Feb 2017), NIH Roorkee Udaipur Evaporation Study, Pareta (2024) Nature Scientific Reports Ayad Basin FEFLOW Model, OpenStreetMap Nominatim verified coordinates.",
+    "revision_note": "Critique Gate 1 Revision Applied (BLOCK-03 & BLOCK-04): exact prismoidal talai 13.0m\u00d711.0m\u00d73.5m (263,667 L gross / 184,567 L net = 40.1 days), synced Dabok ARP (24.6183, 73.8928), Karanpur AAI RWY 26 noise flag (6.59 km @ 53.7\u00b0 ENE), exact Sajjangarh ESZ polygon-edge distances (E01\u2013E20), Kaya typo fix (67), and Nagda 1.5 km lens scope note."
   },
   "district_summary": {
     "assessment_source": "CGWB & Ministry of Jal Shakti \u2014 National Compilation on Dynamic Ground Water Resources of India, 2025 (Nov 2025) + Rajasthan GWRA 2023",
@@ -523,7 +524,7 @@
       },
       "affected_villages_vetoed": [
         "Udaisagar shore villages (Panwari, Kanpur-east)",
-        "Sakroda (3.5 km directly E/downstream of Udaisagar & 2.7 km SE of Bichhri \u2014 HIGH RISK VETO)",
+        "Sakroda (3.5 km directly E/downstream of Udaisagar Berach outflow, 3.25 km SE of Bichhri & 4.5 km from Debari smelter \u2014 HARD VETO)",
         "Daroli-south Berach floodplain"
       ],
       "contamination_evidence": "Ayad (Ahar) River carries Udaipur urban sewage & Madri/Kaladwas industrial effluents (Kalal et al. 2020 measured COD 480 mg/L, BOD 162 mg/L, negligible DO) straight into Udaisagar Lake (24\u00b032'30\"\u201324\u00b035'N, 73\u00b048'\u201373\u00b049'30\"E), causing chronic hyper-eutrophication, Microcystis algal blooms, elevated nitrates/phosphates/chlorides, and high-salinity/hardness groundwater migrating east along the Berach outflow (Vijayvergia 2012; Pareta 2024).",
@@ -588,7 +589,7 @@
     },
     {
       "id": "excl_sajjangarh_esz_lakes",
-      "name": "Sajjangarh Wildlife Sanctuary ESZ (MoEFCC 2017) & Lake Conservation Catchments (Green Zone-1)",
+      "name": "Sajjangarh Wildlife Sanctuary ESZ (MoEFCC S.O. 435(E), 14 Feb 2017) & Lake Conservation Catchments (Green Zone-1)",
       "severity": "HARD_VETO",
       "category": "ecological_lake_catchment",
       "center": {
@@ -739,7 +740,7 @@
       ],
       "contamination_evidence": "Statutory prohibition: MoEFCC Gazette Notification (Feb 2017, exact 20-vertex GPS boundary E01\u2013E20 extracted) prohibits commercial/non-conforming conversions within Sajjangarh WLS ESZ (enforced via Rajasthan HC Jodhpur demolition orders, Sept 2026); UDA Master Plan 2031 Green Zone-1 + Gulab Kothari HC directions strictly bar construction in Pichola, Fateh Sagar, Swaroop Sagar, Badi, and Bada/Chhota Madar upper feeder catchments.",
       "citations": [
-        "MoEFCC Gazette of India Extraordinary \u2014 Sajjangarh Wildlife Sanctuary ESZ Notification (Feb 2017, Annexures III & IV)",
+        "MoEFCC Gazette of India Extraordinary S.O. 435(E) (14 Feb 2017) \u2014 Sajjangarh Wildlife Sanctuary ESZ (Annexures III & IV)",
         "UDA Master Plan 2031 Green Zone-1 & Rajasthan HC (Sept 2026 ESZ orders)"
       ]
     },
@@ -880,8 +881,8 @@
       "severity": "CAUTION_ZONE",
       "category": "aai_noise_height",
       "center": {
-        "lat": 24.6174,
-        "lng": 73.8942
+        "lat": 24.6183,
+        "lng": 73.8928
       },
       "buffer_radius_km": 4.5,
       "polygon_geojson": {
@@ -917,7 +918,7 @@
         "Nandwel (close S of RWY)",
         "Daroli (direct RWY 26 east approach \u2014 check noise)"
       ],
-      "contamination_evidence": "Not a water-contamination zone, but direct East\u2013West Runway 08/26 jet approach/takeoff noise disrupts tranquil farmhouse/Airbnb living and requires AAI NOCAS height clearance. Candidate villages Karanpur (6.5 km NE) and Khemli (8.0 km NW) sit perpendicular/clear of the E-W axis; Bhatewar (11.6 km E) requires an on-site aircraft noise check.",
+      "contamination_evidence": "Not a water-contamination zone, but direct East\u2013West Runway 08/26 jet approach/takeoff noise disrupts tranquil farmhouse/Airbnb living and requires AAI NOCAS height clearance. Karanpur sits 6.59 km at 53.7\u00b0 ENE of Dabok ARP (24.6183, 73.8928) \u2014 only 18.3\u00b0 off the RWY 26 extended centerline \u2014 requiring a Moderate\u2013High AAI CCZM / on-site jet-noise check. Bhatewar (11.74 km at 90.5\u00b0 E) aligns near the RWY 26 axis and also requires an on-site noise check; Khemli (7.87 km at 325.7\u00b0 NNW) sits perpendicular and clear of the runway cone.",
       "citations": [
         "AAI CCZM / NOCAS \u2014 Maharana Pratap Airport Udaipur (VAUD)"
       ]
@@ -940,7 +941,7 @@
         "lng": 73.8551
       },
       "sl_km": 14.5,
-      "reason": "HARD VETO \u2014 Verified coordinates place Sakroda only 3.5 km directly EAST/downstream of eutrophic Udaisagar Lake outflow (Berach River) and 2.7 km SE of Bichhri H-acid disaster plume."
+      "reason": "HARD VETO \u2014 Verified coordinates place Sakroda 3.5 km directly EAST/downstream of eutrophic Udaisagar Lake outflow (Berach River), 3.25 km SE of Bichhri H-acid plume, and 4.5 km from Debari Zinc Smelter."
     },
     {
       "pocket": "Tidi",
@@ -1007,7 +1008,7 @@
     "interactive_formulas": {
       "family_and_caretaker_lpd": "family_people * 135 + caretakers * 100 (default 875 L/day)",
       "airbnb_wing_lpd": "guests * 175 (0\u20134 guests; 700 L/day peak)",
-      "cowshed_lpd": "cows * 75 (50 L drinking in 42\u00b0C + 25 L shed/milking wash; slider 5\u201310 cows = 375\u2013750 L/day)",
+      "cowshed_lpd": "cows * 75 (50 L drinking in 42\u00b0C + 25 L wash/cooling; slider 0\u201310 cows = 0\u2013750 L/day; deferring cows to Phase 2 Years 3\u20135 saves 600 L/day at 8-cow baseline during Years 1\u20133!)",
       "organic_farm_drip_lpd": "farm_sqft * 0.32 (mulched drip irrigation = 3.44 mm/day effective vs 0.85 L/sqft flood; slider 10,000\u201315,000 sq ft)",
       "ornamental_lawn_lpd": "lawn_sqft * 0.42 (default 2,000 sq ft = 840 L/day; mostly offset by greywater)",
       "swimming_pool_lpd": "(pool_sqft * 0.092903 * 10.5 * (0.40 if cover else 1.0)) + 85 backwash",
@@ -1097,6 +1098,35 @@
         "net_fresh_borewell_demand_lpd": 8699,
         "monthly_may_june_fresh_kl": 261.0,
         "sixty_day_peak_summer_fresh_kl": 521.9
+      },
+      "phase_1_years_1_3_zero_cows": {
+        "inputs": {
+          "family_people": 5,
+          "caretakers": 2,
+          "airbnb_guests": 4,
+          "cows": 0,
+          "farm_drip_sqft": 12500,
+          "lawn_sqft": 2000,
+          "pool_sqft": 375,
+          "use_greywater_recycling": true,
+          "use_pool_cover": true
+        },
+        "breakdown_lpd": {
+          "family_and_caretaker": 875,
+          "airbnb_wing": 700,
+          "cowshed_total": 0,
+          "cowshed_drinking": 0,
+          "cowshed_washing_cooling": 0,
+          "organic_farm_orchard_drip": 4000,
+          "ornamental_lawn": 840,
+          "swimming_pool_topup": 231
+        },
+        "gross_demand_lpd": 6646,
+        "greywater_recycled_offset_lpd": 1024,
+        "net_fresh_borewell_demand_lpd": 5622,
+        "monthly_may_june_fresh_kl": 168.7,
+        "sixty_day_peak_summer_fresh_kl": 337.3,
+        "phase_note": "Deferring cowshed to Phase 2 (Years 3\u20135) reduces Year 1\u20133 peak summer fresh demand by 600 L/day (5,622 vs 6,222 L/day; 337.3 kL vs 373.3 kL over 60 days) while orchard & talai stabilize, extending talai standalone irrigation backup from 40.1 to 46.1 days!"
       }
     },
     "supply_vs_demand_benchmarks": {
@@ -1131,12 +1161,12 @@
         "potable_rooftop_cistern_liters": 30000,
         "potable_cistern_role": "Zero-TDS, zero-fluoride monsoon drinking/cooking store for family + Airbnb (covers 6\u20138 months drinking/cooking water).",
         "hdpe_lined_farm_pond_talai": {
-          "footprint_sqft": 1300,
-          "dimensions_m": "12m x 10m top, 3.5m deep, 1:1 side slopes, 500-micron HDPE geomembrane",
-          "gross_storage_liters": 265000,
-          "net_usable_after_evaporation_liters": 185000,
+          "footprint_sqft": 1539,
+          "dimensions_m": "13.0m x 11.0m top (6.0m x 4.0m bottom), 3.5m deep, 1:1 side slopes, 500-micron HDPE geomembrane (exact prismoidal volume)",
+          "gross_storage_liters": 263667,
+          "net_usable_after_evaporation_liters": 184567,
           "evaporation_mitigation": "Deep 3.5m profile + 50% shade-net canopy / Vetiver windbreak reduces Oct\u2013May evaporation from ~45% to ~30%.",
-          "standalone_may_june_backup_days": "40 days of full farm drip + 8 cows (~4,600 L/day) with zero borewell pumping"
+          "standalone_may_june_backup_days": "40.1 days of full farm drip + 8 cows (~4,600 L/day) with zero borewell pumping"
         },
         "borewell_recharge_shaft": {
           "spec": "2m x 2m x 2.5m silt-trap + graded gravel/sand filter pit with 60\u2013120 ft slotted recharge bore (30\u201350 ft away from production borewell)",
@@ -1177,7 +1207,7 @@
       "typical_borewell_depth_ft": "250\u2013380 ft",
       "pre_monsoon_april_june_survival_risk": "Low (strongest May\u2013June agricultural water stability among flat belts thanks to Vallabhnagar Dam recharge influence & Critical Bhindar block)",
       "nearby_surface_water_recharge": "Vallabhnagar Dam (30.46 MCM medium irrigation reservoir ~5.5 km NE) + canal/tank seepage network (positioned NORTH of Berach/Udaisagar outflow \u2014 clean!)",
-      "water_quality_risk": "Moderate (typical 600\u20131,300 mg/L TDS; test Fluoride & agricultural Nitrate before potable use; 14.2 km ENE of Debari & 6.5 km NE of Dabok Airport \u2014 clear of RWY axis)",
+      "water_quality_risk": "Moderate (typical 600\u20131,300 mg/L TDS; test Fluoride & agricultural Nitrate before potable use; 14.2 km ENE of Debari & north of Berach outflow). AAI NOISE CAUTION: Sits 6.59 km at 53.7\u00b0 ENE of Dabok ARP (24.6183, 73.8928) \u2014 only 18.3\u00b0 off RWY 26 centerline \u2014 Moderate\u2013High AAI CCZM / mandatory on-site jet-noise check!",
       "twelve_month_water_reliability_score": 83,
       "may_june_stress_score": 79,
       "score_breakdown": {
@@ -1189,18 +1219,21 @@
         "post_monsoon_abundance_100": 88,
         "soil_rwh_efficiency_100": 92
       },
-      "hydrogeological_justification": "Highest-scoring Archetype B (fertile-flat) benchmark: Critical Bhindar/Vallabhnagar block (not Over-Exploited), direct regional recharge from 30.46 MCM Vallabhnagar reservoir, deep clay-loam soils, and clean separation north of Berach/Udaisagar outflow.",
+      "hydrogeological_justification": "Highest-scoring Archetype B (fertile-flat) benchmark: Critical Bhindar/Vallabhnagar block (not Over-Exploited), direct regional recharge from 30.46 MCM Vallabhnagar reservoir, deep clay-loam soils, and clean separation north of Berach/Udaisagar outflow. Mandatory livability caveat: 6.59 km ENE (53.7\u00b0, only 18.3\u00b0 off RWY 26 centerline) of Dabok Airport \u2014 verify AAI CCZM & on-site aircraft noise before buying.",
       "exclusion_clearance_audit": {
         "passed_all_hard_exclusions": true,
         "nearest_exclusion_zone": "Dabok_Airport",
-        "nearest_exclusion_km": 6.54,
+        "nearest_exclusion_km": 6.59,
         "distance_to_debari_hzl_km": 14.15,
         "distance_to_udaisagar_km": 16.75,
         "distance_to_jhamarkotra_km": 21.87,
         "distance_to_sajjangarh_esz_km": 31.93,
-        "distance_to_dabok_airport_km": 6.54
+        "distance_to_dabok_airport_km": 6.59,
+        "nearest_sajjangarh_esz_edge_km": 27.95,
+        "bearing_from_dabok_arp_deg": 53.7
       },
-      "water_rank_overall": 1
+      "water_rank_overall": 1,
+      "aai_airport_noise_flag": "MODERATE-HIGH (6.59 km @ 53.7\u00b0 ENE of Dabok ARP \u2014 18.3\u00b0 off RWY 26 centerline; verify jet noise on-site & check AAI CCZM)"
     },
     {
       "id": "alsigarh",
@@ -1243,7 +1276,9 @@
         "distance_to_udaisagar_km": 26.27,
         "distance_to_jhamarkotra_km": 28.5,
         "distance_to_sajjangarh_esz_km": 15.12,
-        "distance_to_dabok_airport_km": 36.26
+        "distance_to_dabok_airport_km": 36.18,
+        "nearest_sajjangarh_esz_edge_km": 11.67,
+        "bearing_from_dabok_arp_deg": 244.4
       },
       "water_rank_overall": 2
     },
@@ -1279,7 +1314,7 @@
         "post_monsoon_abundance_100": 90,
         "soil_rwh_efficiency_100": 82
       },
-      "hydrogeological_justification": "Despite Bargaon block's Over-Exploited status (penalized honestly in block score), Nagda's immediate non-HFL valley sits directly on the perennial Bagela Lake seepage lens \u2014 providing the highest May\u2013June borewell survival in North Badgaon.",
+      "hydrogeological_justification": "MICRO-SITING SCOPE: The 78 May\u2013June / 82 12-month score applies ONLY to non-HFL valley parcels within ~1.5 km of the perennial Bagela Lake seepage lens (beyond ~1.5 km uphill away from Bagela, Nagda reverts to standard Bargaon Over-Exploited ~60\u201365 range). Inside UDA 70-village Badgaon expansion \u2014 verify written UDA TP letter, 300 m ASI Sas-Bahu Temple AMASR buffer, Bagela HFL, and Eklingji Reserve Forest boundary.",
       "exclusion_clearance_audit": {
         "passed_all_hard_exclusions": true,
         "nearest_exclusion_zone": "Sajjangarh_ESZ",
@@ -1288,9 +1323,12 @@
         "distance_to_udaisagar_km": 21.92,
         "distance_to_jhamarkotra_km": 32.4,
         "distance_to_sajjangarh_esz_km": 15.64,
-        "distance_to_dabok_airport_km": 23.72
+        "distance_to_dabok_airport_km": 23.55,
+        "nearest_sajjangarh_esz_edge_km": 8.66,
+        "bearing_from_dabok_arp_deg": 301.8
       },
-      "water_rank_overall": 3
+      "water_rank_overall": 3,
+      "micro_siting_condition": "78/82 score valid ONLY within ~1.5 km Bagela Lake seepage lens; beyond 1.5 km uphill reverts to ~60\u201365 Bargaon OE baseline."
     },
     {
       "id": "delwara",
@@ -1333,7 +1371,9 @@
         "distance_to_udaisagar_km": 24.26,
         "distance_to_jhamarkotra_km": 34.79,
         "distance_to_sajjangarh_esz_km": 22.57,
-        "distance_to_dabok_airport_km": 22.81
+        "distance_to_dabok_airport_km": 22.65,
+        "nearest_sajjangarh_esz_edge_km": 16.06,
+        "bearing_from_dabok_arp_deg": 320.1
       },
       "water_rank_overall": 4
     },
@@ -1378,7 +1418,9 @@
         "distance_to_udaisagar_km": 31.83,
         "distance_to_jhamarkotra_km": 39.95,
         "distance_to_sajjangarh_esz_km": 14.03,
-        "distance_to_dabok_airport_km": 38.31
+        "distance_to_dabok_airport_km": 38.16,
+        "nearest_sajjangarh_esz_edge_km": 10.45,
+        "bearing_from_dabok_arp_deg": 278.8
       },
       "water_rank_overall": 5
     },
@@ -1423,7 +1465,9 @@
         "distance_to_udaisagar_km": 27.77,
         "distance_to_jhamarkotra_km": 28.29,
         "distance_to_sajjangarh_esz_km": 19.13,
-        "distance_to_dabok_airport_km": 37.96
+        "distance_to_dabok_airport_km": 37.89,
+        "nearest_sajjangarh_esz_edge_km": 15.94,
+        "bearing_from_dabok_arp_deg": 237.8
       },
       "water_rank_overall": 6
     },
@@ -1468,7 +1512,9 @@
         "distance_to_udaisagar_km": 20.5,
         "distance_to_jhamarkotra_km": 12.71,
         "distance_to_sajjangarh_esz_km": 38.02,
-        "distance_to_dabok_airport_km": 19.83
+        "distance_to_dabok_airport_km": 19.98,
+        "nearest_sajjangarh_esz_edge_km": 34.97,
+        "bearing_from_dabok_arp_deg": 155.2
       },
       "water_rank_overall": 7
     },
@@ -1513,7 +1559,9 @@
         "distance_to_udaisagar_km": 26.37,
         "distance_to_jhamarkotra_km": 23.86,
         "distance_to_sajjangarh_esz_km": 23.54,
-        "distance_to_dabok_airport_km": 36.42
+        "distance_to_dabok_airport_km": 36.39,
+        "nearest_sajjangarh_esz_edge_km": 20.46,
+        "bearing_from_dabok_arp_deg": 225.4
       },
       "water_rank_overall": 8
     },
@@ -1537,7 +1585,7 @@
       "typical_borewell_depth_ft": "280\u2013420 ft",
       "pre_monsoon_april_june_survival_risk": "Low\u2013Moderate (Critical Bhindar block + Vallabhnagar reservoir 7 km NW & village tanks sustain valley wells, though pre-monsoon DTW can reach 14\u201320 m)",
       "nearby_surface_water_recharge": "Vallabhnagar Dam regional command (~7 km NW) + Bhatewar/Dharta watershed tanks",
-      "water_quality_risk": "Moderate (700\u20131,500 mg/L TDS; sporadic geogenic Fluoride & agricultural Nitrate \u2014 NABL test mandatory; check AAI RWY 26 aircraft noise 11.6 km E of Dabok)",
+      "water_quality_risk": "Moderate (700\u20131,500 mg/L TDS; sporadic geogenic Fluoride & agricultural Nitrate \u2014 NABL test mandatory; AAI NOISE CHECK: 11.74 km at 90.5\u00b0 E of Dabok ARP along RWY 26 approach \u2014 verify aircraft noise on-site)",
       "twelve_month_water_reliability_score": 77,
       "may_june_stress_score": 71,
       "score_breakdown": {
@@ -1553,14 +1601,17 @@
       "exclusion_clearance_audit": {
         "passed_all_hard_exclusions": true,
         "nearest_exclusion_zone": "Dabok_Airport",
-        "nearest_exclusion_km": 11.6,
+        "nearest_exclusion_km": 11.74,
         "distance_to_debari_hzl_km": 19.65,
         "distance_to_udaisagar_km": 20.77,
         "distance_to_jhamarkotra_km": 22.33,
         "distance_to_sajjangarh_esz_km": 37.85,
-        "distance_to_dabok_airport_km": 11.6
+        "distance_to_dabok_airport_km": 11.74,
+        "nearest_sajjangarh_esz_edge_km": 33.99,
+        "bearing_from_dabok_arp_deg": 90.5
       },
-      "water_rank_overall": 9
+      "water_rank_overall": 9,
+      "aai_airport_noise_flag": "MODERATE (11.74 km @ 90.5\u00b0 E of Dabok ARP \u2014 aligned with RWY 26 approach; check jet noise on-site)"
     },
     {
       "id": "popalti",
@@ -1603,7 +1654,9 @@
         "distance_to_udaisagar_km": 22.26,
         "distance_to_jhamarkotra_km": 26.55,
         "distance_to_sajjangarh_esz_km": 9.03,
-        "distance_to_dabok_airport_km": 31.81
+        "distance_to_dabok_airport_km": 31.71,
+        "nearest_sajjangarh_esz_edge_km": 5.75,
+        "bearing_from_dabok_arp_deg": 251.4
       },
       "water_rank_overall": 10
     },
@@ -1648,7 +1701,9 @@
         "distance_to_udaisagar_km": 26.79,
         "distance_to_jhamarkotra_km": 36.77,
         "distance_to_sajjangarh_esz_km": 14.85,
-        "distance_to_dabok_airport_km": 30.25
+        "distance_to_dabok_airport_km": 30.08,
+        "nearest_sajjangarh_esz_edge_km": 6.86,
+        "bearing_from_dabok_arp_deg": 295.2
       },
       "water_rank_overall": 11
     },
@@ -1693,7 +1748,9 @@
         "distance_to_udaisagar_km": 31.84,
         "distance_to_jhamarkotra_km": 42.21,
         "distance_to_sajjangarh_esz_km": 21.78,
-        "distance_to_dabok_airport_km": 33.51
+        "distance_to_dabok_airport_km": 33.34,
+        "nearest_sajjangarh_esz_edge_km": 13.72,
+        "bearing_from_dabok_arp_deg": 306.3
       },
       "water_rank_overall": 12
     },
@@ -1738,7 +1795,9 @@
         "distance_to_udaisagar_km": 22.17,
         "distance_to_jhamarkotra_km": 32.76,
         "distance_to_sajjangarh_esz_km": 18.47,
-        "distance_to_dabok_airport_km": 22.5
+        "distance_to_dabok_airport_km": 22.33,
+        "nearest_sajjangarh_esz_edge_km": 11.9,
+        "bearing_from_dabok_arp_deg": 309.5
       },
       "water_rank_overall": 13
     },
@@ -1783,7 +1842,9 @@
         "distance_to_udaisagar_km": 24.03,
         "distance_to_jhamarkotra_km": 34.0,
         "distance_to_sajjangarh_esz_km": 12.69,
-        "distance_to_dabok_airport_km": 27.77
+        "distance_to_dabok_airport_km": 27.6,
+        "nearest_sajjangarh_esz_edge_km": 4.62,
+        "bearing_from_dabok_arp_deg": 292.7
       },
       "water_rank_overall": 14
     },
@@ -1819,7 +1880,7 @@
         "post_monsoon_abundance_100": 76,
         "soil_rwh_efficiency_100": 78
       },
-      "hydrogeological_justification": "High convenience on NH-48 in Critical Girwa_Rural, but weaker surface-water recharge than Barapal/Alsigarh and growing peri-urban pumping. Honestly scored at 61 May\u2013June / 68 12-month; requires VES + RWH + NABL water test.",
+      "hydrogeological_justification": "High convenience on NH-48 in Critical Girwa_Rural, but weaker surface-water recharge than Barapal/Alsigarh and growing peri-urban pumping. Honestly scored at 61 May\u2013June / 67 12-month; requires VES + RWH + NABL water test.",
       "exclusion_clearance_audit": {
         "passed_all_hard_exclusions": true,
         "nearest_exclusion_zone": "Baleecha_Landfill",
@@ -1828,7 +1889,9 @@
         "distance_to_udaisagar_km": 19.92,
         "distance_to_jhamarkotra_km": 20.62,
         "distance_to_sajjangarh_esz_km": 15.18,
-        "distance_to_dabok_airport_km": 30.13
+        "distance_to_dabok_airport_km": 30.07,
+        "nearest_sajjangarh_esz_edge_km": 11.98,
+        "bearing_from_dabok_arp_deg": 235.3
       },
       "water_rank_overall": 15
     },
@@ -1873,7 +1936,9 @@
         "distance_to_udaisagar_km": 22.52,
         "distance_to_jhamarkotra_km": 32.38,
         "distance_to_sajjangarh_esz_km": 26.65,
-        "distance_to_dabok_airport_km": 17.96
+        "distance_to_dabok_airport_km": 17.81,
+        "nearest_sajjangarh_esz_edge_km": 21.71,
+        "bearing_from_dabok_arp_deg": 337.4
       },
       "water_rank_overall": 16
     },
@@ -1892,7 +1957,7 @@
       "cgwb_block": "Mavli",
       "cgwb_status_2025": "Over-Exploited",
       "cgwb_stage_note": "131.47% Over-Exploited (2023 verified; OE 2025)",
-      "terrain_and_aravalli_view": "Flat-to-gently-undulating agricultural plains with low distant western Aravalli ridge outline; clean rural road access ~22 km NE (8 km NW of Dabok Airport, outside RWY noise cone).",
+      "terrain_and_aravalli_view": "Flat-to-gently-undulating agricultural plains with low distant western Aravalli ridge outline; clean rural road access ~22 km NE (7.87 km at 325.7\u00b0 NNW of Dabok ARP \u2014 perpendicular and clear of RWY 08/26 noise cone).",
       "soil_type_and_organic_farming": "Deep fertile lime-rich clay loam (excellent for organic crops, mango/guava orchard, & high-yield green dairy fodder).",
       "typical_borewell_depth_ft": "350\u2013500 ft",
       "pre_monsoon_april_june_survival_risk": "Moderate\u2013High without RWH (Mavli block is 131.47% OE with >20 m pre-monsoon DTW in parts; deep fractured gneiss borewell + lined talai + recharge pit essential!)",
@@ -1913,12 +1978,14 @@
       "exclusion_clearance_audit": {
         "passed_all_hard_exclusions": true,
         "nearest_exclusion_zone": "Dabok_Airport",
-        "nearest_exclusion_km": 8.03,
+        "nearest_exclusion_km": 7.87,
         "distance_to_debari_hzl_km": 8.45,
         "distance_to_udaisagar_km": 13.08,
         "distance_to_jhamarkotra_km": 22.33,
         "distance_to_sajjangarh_esz_km": 23.24,
-        "distance_to_dabok_airport_km": 8.03
+        "distance_to_dabok_airport_km": 7.87,
+        "nearest_sajjangarh_esz_edge_km": 19.22,
+        "bearing_from_dabok_arp_deg": 325.7
       },
       "water_rank_overall": 17
     },
@@ -1958,12 +2025,14 @@
       "exclusion_clearance_audit": {
         "passed_all_hard_exclusions": true,
         "nearest_exclusion_zone": "Dabok_Airport",
-        "nearest_exclusion_km": 20.71,
+        "nearest_exclusion_km": 20.6,
         "distance_to_debari_hzl_km": 22.39,
         "distance_to_udaisagar_km": 27.14,
         "distance_to_jhamarkotra_km": 36.33,
         "distance_to_sajjangarh_esz_km": 32.7,
-        "distance_to_dabok_airport_km": 20.71
+        "distance_to_dabok_airport_km": 20.6,
+        "nearest_sajjangarh_esz_edge_km": 27.64,
+        "bearing_from_dabok_arp_deg": 353.5
       },
       "water_rank_overall": 18
     }

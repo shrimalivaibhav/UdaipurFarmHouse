@@ -31,7 +31,9 @@
       ],
       "airbnb_model": "Integrated 2-3 guest bedroom homestay wing inside main family house"
     },
-    "honesty_disclaimer": "Market rates are indicative 2025-2026 range estimates synthesized from portal benchmarks (99acres, RealEstateIndia, MagicBricks, Housing.com, 1acre.in, ListItNow) for farmhouse-grade (20k-40k sq ft) General-Khatedar plots with motorable approach. Exact government DLC rates MUST be verified by Khasra number on epanjiyan.rajasthan.gov.in before signing any agreement."
+    "honesty_disclaimer": "Market rates are indicative 2025-2026 range estimates synthesized from portal benchmarks (99acres, RealEstateIndia, MagicBricks, Housing.com, 1acre.in, ListItNow) for farmhouse-grade (20k-40k sq ft) General-Khatedar plots with motorable approach. Exact government DLC rates MUST be verified by Khasra number on epanjiyan.rajasthan.gov.in before signing any agreement.",
+    "revision": "v2_post_critique_gate_1",
+    "reconciled_active_villages_count": 18
   },
   "dlc_and_stamp_duty_rajasthan_2026": {
     "portal": "https://epanjiyan.rajasthan.gov.in",
@@ -93,6 +95,52 @@
               "conservative_at_high_rate_1cr": 15385,
               "upside_at_low_rate_1_15cr": 32857
             }
+          },
+          "canonical_id": "kailashpuri",
+          "status": "ACTIVE"
+        },
+        {
+          "canonical_id": "nagda_bagela",
+          "status": "ACTIVE",
+          "name": "Nagda (Bagela Lake Valley)",
+          "tehsil_district": "Badgaon, Udaipur",
+          "distance_km_city_center": "21 (16.2 SL)",
+          "low": 340,
+          "mid": 440,
+          "high": 600,
+          "dlc_agri_sqft_inr": "50-115",
+          "dlc_converted_sqft_inr": "200-390",
+          "dlc_pct_of_market": "14%-26% (agri) / 48%-68% (converted)",
+          "liquidity": "High",
+          "appreciation_5yr_cagr_est": "11%-15%",
+          "notes": "Bagela Lake hospitality valley (Sarasiruham, YAAN Udaipur; Nov 2026 lakefront comps ₹48L-75L/KB vs ₹25L-42L/KB interior). At mid rate ₹440/sq ft, ₹1.00-1.15 Cr buys 22.7k-26.1k sq ft (negotiate <=₹425/sq ft to clear UDA's 26,910 sq ft single-farmhouse threshold). Inside UDA 70-village Badgaon expansion: requires written UDA TP zone letter + 300 m ASI Sas-Bahu Temple AMASR buffer + Bagela Lake HFL + Eklingji RF checks.",
+          "rates": {
+            "sqft_inr": {
+              "low": 340,
+              "mid": 440,
+              "high": 600
+            },
+            "kachcha_bigha_inr": {
+              "low": 5924160,
+              "mid": 7666560,
+              "high": 10454400
+            },
+            "pucca_bigha_inr": {
+              "low": 9256500,
+              "mid": 11979000,
+              "high": 16335000
+            },
+            "acre_inr": {
+              "low": 14810400,
+              "mid": 19166400,
+              "high": 26136000
+            },
+            "achievable_sqft_at_1cr_to_1_15cr": {
+              "at_mid_rate_low_budget": 22727,
+              "at_mid_rate_high_budget": 26136,
+              "conservative_at_high_rate_1cr": 16667,
+              "upside_at_low_rate_1_15cr": 33824
+            }
           }
         },
         {
@@ -135,7 +183,10 @@
               "conservative_at_high_rate_1cr": 13333,
               "upside_at_low_rate_1_15cr": 28750
             }
-          }
+          },
+          "canonical_id": "chirwa_outer",
+          "status": "VETOED_OR_EXCLUDED",
+          "exclusion_reason": "Over budget (₹550/sq ft mid -> 18.2k-20.9k sq ft, below 25k-35k sweet spot & UDA 26,910 sq ft threshold) + UDA 70-village transitional uncertainty + Purohiton Ka Talab HFL"
         },
         {
           "name": "Delwara",
@@ -177,7 +228,9 @@
               "conservative_at_high_rate_1cr": 19231,
               "upside_at_low_rate_1_15cr": 41071
             }
-          }
+          },
+          "canonical_id": "delwara",
+          "status": "ACTIVE"
         },
         {
           "name": "Lakhawali / Kavita",
@@ -219,7 +272,10 @@
               "conservative_at_high_rate_1cr": 15385,
               "upside_at_low_rate_1_15cr": 32857
             }
-          }
+          },
+          "canonical_id": "lakhawali_kavita",
+          "status": "VETOED_OR_EXCLUDED",
+          "exclusion_reason": "Inner <15 km UDA MP 2031 fringe (Lakhawali 10.1 km SL / ~13 km road) + Lakhawali Talab catchment + speculative unawarded Kaya-Kavita Ring Road ROW risk"
         }
       ]
     },
@@ -268,7 +324,9 @@
               "conservative_at_high_rate_1cr": 20833,
               "upside_at_low_rate_1_15cr": 41071
             }
-          }
+          },
+          "canonical_id": "iswal",
+          "status": "ACTIVE"
         },
         {
           "name": "Ghasiyar",
@@ -310,7 +368,9 @@
               "conservative_at_high_rate_1cr": 23810,
               "upside_at_low_rate_1_15cr": 52273
             }
-          }
+          },
+          "canonical_id": "ghasiyar",
+          "status": "ACTIVE"
         },
         {
           "name": "Loshing",
@@ -352,47 +412,96 @@
               "conservative_at_high_rate_1cr": 25641,
               "upside_at_low_rate_1_15cr": 57500
             }
+          },
+          "canonical_id": "loshing",
+          "status": "ACTIVE"
+        },
+        {
+          "canonical_id": "majawad",
+          "status": "ACTIVE",
+          "name": "Majawad",
+          "tehsil_district": "Gogunda, Udaipur",
+          "distance_km_city_center": "27 (21.7 SL)",
+          "low": 170,
+          "mid": 240,
+          "high": 340,
+          "dlc_agri_sqft_inr": "22-58",
+          "dlc_converted_sqft_inr": "100-195",
+          "dlc_pct_of_market": "13%-24% (agri) / 42%-58% (converted)",
+          "liquidity": "Low-Medium",
+          "appreciation_5yr_cagr_est": "8%-11%",
+          "notes": "Split cleanly from excluded Kathar. Strong Gogunda Critical headwater value (₹1.00-1.15 Cr buys ~41.7k-47.9k sq ft at mid rate). HIGH LEGAL CAUTION: 1945/46 Mewar State Forest Khasra hazard (LRs of Kanhiya Lal, Raj HC 2022) — mandatory Forest Dept Non-Forest NOC before token.",
+          "rates": {
+            "sqft_inr": {
+              "low": 170,
+              "mid": 240,
+              "high": 340
+            },
+            "kachcha_bigha_inr": {
+              "low": 2962080,
+              "mid": 4181760,
+              "high": 5924160
+            },
+            "pucca_bigha_inr": {
+              "low": 4628250,
+              "mid": 6534000,
+              "high": 9256500
+            },
+            "acre_inr": {
+              "low": 7405200,
+              "mid": 10454400,
+              "high": 14810400
+            },
+            "achievable_sqft_at_1cr_to_1_15cr": {
+              "at_mid_rate_low_budget": 41667,
+              "at_mid_rate_high_budget": 47917,
+              "conservative_at_high_rate_1cr": 29412,
+              "upside_at_low_rate_1_15cr": 67647
+            }
           }
         },
         {
-          "name": "Kathar / Majawad",
+          "canonical_id": "kathar",
+          "status": "VETOED_OR_EXCLUDED",
+          "exclusion_reason": "Exceeds 30 km ceiling (35.5 km SL / ~40 km road) + Protected Forest boundary",
+          "name": "Kathar",
           "tehsil_district": "Gogunda / Badgaon, Udaipur",
-          "distance_km_city_center": "27-32",
-          "low": 150,
-          "mid": 230,
-          "high": 330,
-          "dlc_agri_sqft_inr": "20-55",
-          "dlc_converted_sqft_inr": "95-190",
-          "dlc_pct_of_market": "13%-24% (agri) / 40%-60% (converted)",
-          "liquidity": "Low-Medium",
-          "appreciation_5yr_cagr_est": "8%-11%",
-          "notes": "Outer edge of 30 km radius. Strong value for 1+ acre (~43,560+ sq ft) retreats, but longer daily school/hospital commute for Years 2-5 full-time living.",
+          "distance_km_city_center": "40 (35.5 SL)",
+          "low": 140,
+          "mid": 210,
+          "high": 300,
+          "dlc_agri_sqft_inr": "18-50",
+          "dlc_converted_sqft_inr": "90-175",
+          "dlc_pct_of_market": "13%-24% (agri) / 40%-58% (converted)",
+          "liquidity": "Low",
+          "appreciation_5yr_cagr_est": "7%-10%",
+          "notes": "EXCLUDED: Exceeds 30 km radius cap (35.5 km SL / ~40 km road) and borders Protected Forest; split out from retained Majawad.",
           "rates": {
             "sqft_inr": {
-              "low": 150,
-              "mid": 230,
-              "high": 330
+              "low": 140,
+              "mid": 210,
+              "high": 300
             },
             "kachcha_bigha_inr": {
-              "low": 2613600,
-              "mid": 4007520,
-              "high": 5749920
+              "low": 2439360,
+              "mid": 3659040,
+              "high": 5227200
             },
             "pucca_bigha_inr": {
-              "low": 4083750,
-              "mid": 6261750,
-              "high": 8984250
+              "low": 3811500,
+              "mid": 5717250,
+              "high": 8167500
             },
             "acre_inr": {
-              "low": 6534000,
-              "mid": 10018800,
-              "high": 14374800
+              "low": 6098400,
+              "mid": 9147600,
+              "high": 13068000
             },
             "achievable_sqft_at_1cr_to_1_15cr": {
-              "at_mid_rate_low_budget": 43478,
-              "at_mid_rate_high_budget": 50000,
-              "conservative_at_high_rate_1cr": 30303,
-              "upside_at_low_rate_1_15cr": 76667
+              "at_mid_rate_low_budget": 47619,
+              "at_mid_rate_high_budget": 54762,
+              "conservative_at_high_rate_1cr": 33333,
+              "upside_at_low_rate_1_15cr": 82143
             }
           }
         },
@@ -436,7 +545,9 @@
               "conservative_at_high_rate_1cr": 17857,
               "upside_at_low_rate_1_15cr": 35938
             }
-          }
+          },
+          "canonical_id": "alsigarh",
+          "status": "ACTIVE"
         },
         {
           "name": "Popalti",
@@ -478,7 +589,9 @@
               "conservative_at_high_rate_1cr": 23810,
               "upside_at_low_rate_1_15cr": 52273
             }
-          }
+          },
+          "canonical_id": "popalti",
+          "status": "ACTIVE"
         },
         {
           "name": "Pai",
@@ -520,7 +633,9 @@
               "conservative_at_high_rate_1cr": 29412,
               "upside_at_low_rate_1_15cr": 71875
             }
-          }
+          },
+          "canonical_id": "pai",
+          "status": "ACTIVE"
         }
       ]
     },
@@ -569,7 +684,9 @@
               "conservative_at_high_rate_1cr": 16129,
               "upside_at_low_rate_1_15cr": 33824
             }
-          }
+          },
+          "canonical_id": "kaya",
+          "status": "ACTIVE"
         },
         {
           "name": "Barapal",
@@ -611,7 +728,9 @@
               "conservative_at_high_rate_1cr": 21739,
               "upside_at_low_rate_1_15cr": 44231
             }
-          }
+          },
+          "canonical_id": "barapal",
+          "status": "ACTIVE"
         },
         {
           "name": "Paduna",
@@ -653,7 +772,10 @@
               "conservative_at_high_rate_1cr": 26316,
               "upside_at_low_rate_1_15cr": 57500
             }
-          }
+          },
+          "canonical_id": "paduna",
+          "status": "VETOED_OR_EXCLUDED",
+          "exclusion_reason": "Exceeds 30 km ceiling (34.0 km SL / ~38 km road) + beyond Paduna NH-48 toll plaza"
         },
         {
           "name": "Tidi",
@@ -695,7 +817,10 @@
               "conservative_at_high_rate_1cr": 29412,
               "upside_at_low_rate_1_15cr": 71875
             }
-          }
+          },
+          "canonical_id": "tidi",
+          "status": "VETOED_OR_EXCLUDED",
+          "exclusion_reason": "Exceeds 30 km road cap (~35-36 km) AND inside HZL Zawar Pb-Zn Mine ML 03/89 heavy-metal soil pollution zone (PLI 10.8-17.8)"
         },
         {
           "name": "Keora / Kewda",
@@ -737,7 +862,10 @@
               "conservative_at_high_rate_1cr": 28571,
               "upside_at_low_rate_1_15cr": 67647
             }
-          }
+          },
+          "canonical_id": "keora_kewda",
+          "status": "VETOED_OR_EXCLUDED",
+          "exclusion_reason": "Borders Kewda Ki Nal Reserve Forest, high Sec 42 ST title scarcity, narrow SH-32 ghat commute; dropped from reconciled 18-village roster"
         },
         {
           "name": "Umarda (Outer)",
@@ -751,7 +879,7 @@
           "dlc_pct_of_market": "18%-30% (agri) / 55%-70% (converted)",
           "liquidity": "High",
           "appreciation_5yr_cagr_est": "10%-14%",
-          "notes": "Near PIMS Medical College & Umarda Growth Centre (MP 2031). Small SDO-converted plots list ₹900-1,000/sq ft; larger 14k-35k sq ft outer tracts trade ₹320-500/sq ft. Verify UDA Umarda Growth Centre zoning rules.",
+          "notes": "HARD VETO / AUTO-REJECT: Rama Phosphate + 7 fertilizer plants; peer-reviewed bovine osteo-fluorosis belt (Umarda-Lakkadwas-Jhamarkotra). Unfit for organic farming/dairy.",
           "rates": {
             "sqft_inr": {
               "low": 320,
@@ -779,7 +907,10 @@
               "conservative_at_high_rate_1cr": 16667,
               "upside_at_low_rate_1_15cr": 35938
             }
-          }
+          },
+          "canonical_id": "umarda_outer",
+          "status": "VETOED_OR_EXCLUDED",
+          "exclusion_reason": "HARD VETO: Rama Phosphate + 7 fertilizer plants; peer-reviewed bovine osteo-fluorosis belt (Umarda-Lakkadwas-Jhamarkotra) unfit for organic farming/dairy"
         }
       ]
     },
@@ -788,6 +919,50 @@
       "corridor_name": "East / NE-Clean (Airport / Mavli / Chittorgarh — Excl. Debari, Madri, Kaladwas)",
       "character": "Fertile-Flat Agricultural Plains & High-Yield Farming Belt",
       "villages": [
+        {
+          "canonical_id": "karanpur",
+          "status": "ACTIVE",
+          "name": "Karanpur (Vallabhnagar Dam Belt)",
+          "tehsil_district": "Vallabhnagar, Udaipur",
+          "distance_km_city_center": "28-30 (24.7 SL)",
+          "low": 170,
+          "mid": 230,
+          "high": 310,
+          "dlc_agri_sqft_inr": "22-55",
+          "dlc_converted_sqft_inr": "105-195",
+          "dlc_pct_of_market": "12%-24% (agri) / 45%-63% (converted)",
+          "liquidity": "Medium",
+          "appreciation_5yr_cagr_est": "8%-12%",
+          "notes": "Active Vallabhnagar Gram Panchayat (Rural Rules 2026) & #1 overall water security village. Live 2026 Vallabhnagar/Karanpur portal comps: 25k sq ft raw agri @ ₹148/sq ft, 3 Bigha General Agri @ ₹90L (~₹172/sq ft); road-ready farmhouse plots ₹170-310/sq ft (₹1.00-1.15 Cr buys ~43.5k-50k sq ft / ~1.0-1.15 acre). CAUTION FLAG: Sits 6.59 km at 53.7 deg ENE of Dabok ARP (only 18.3 deg off RWY 26 centerline) — mandatory on-site evening jet-noise check + AAI CCZM/NOCAS check.",
+          "rates": {
+            "sqft_inr": {
+              "low": 170,
+              "mid": 230,
+              "high": 310
+            },
+            "kachcha_bigha_inr": {
+              "low": 2962080,
+              "mid": 4007520,
+              "high": 5401440
+            },
+            "pucca_bigha_inr": {
+              "low": 4628250,
+              "mid": 6261750,
+              "high": 8439750
+            },
+            "acre_inr": {
+              "low": 7405200,
+              "mid": 10018800,
+              "high": 13503600
+            },
+            "achievable_sqft_at_1cr_to_1_15cr": {
+              "at_mid_rate_low_budget": 43478,
+              "at_mid_rate_high_budget": 50000,
+              "conservative_at_high_rate_1cr": 32258,
+              "upside_at_low_rate_1_15cr": 67647
+            }
+          }
+        },
         {
           "name": "Khemli",
           "tehsil_district": "Mavli, Udaipur",
@@ -828,7 +1003,9 @@
               "conservative_at_high_rate_1cr": 31250,
               "upside_at_low_rate_1_15cr": 63889
             }
-          }
+          },
+          "canonical_id": "khemli",
+          "status": "ACTIVE"
         },
         {
           "name": "Ghasa",
@@ -870,7 +1047,9 @@
               "conservative_at_high_rate_1cr": 35714,
               "upside_at_low_rate_1_15cr": 76667
             }
-          }
+          },
+          "canonical_id": "ghasa",
+          "status": "ACTIVE"
         },
         {
           "name": "Palana / Mavli Periphery",
@@ -912,7 +1091,9 @@
               "conservative_at_high_rate_1cr": 38462,
               "upside_at_low_rate_1_15cr": 88462
             }
-          }
+          },
+          "canonical_id": "palana_khurd",
+          "status": "ACTIVE"
         },
         {
           "name": "Bhatewar",
@@ -954,7 +1135,9 @@
               "conservative_at_high_rate_1cr": 28571,
               "upside_at_low_rate_1_15cr": 63889
             }
-          }
+          },
+          "canonical_id": "bhatewar",
+          "status": "ACTIVE"
         },
         {
           "name": "Sakroda",
@@ -968,7 +1151,7 @@
           "dlc_pct_of_market": "14%-25% (agri) / 48%-66% (converted)",
           "liquidity": "Medium",
           "appreciation_5yr_cagr_est": "9%-12%",
-          "notes": "Clean east-southeast pocket (~15-20 min to Airport & Pratap Nagar). Raw interior 2-bigha listings appear near ₹92-120/sq ft; road-ready farmhouse plots ₹170-320/sq ft.",
+          "notes": "HARD VETO / AUTO-REJECT: Verified 3.5 km directly east/downstream of hyper-eutrophic Udaisagar Lake (Berach outflow), 3.25 km SE of Bichhri H-acid disaster, and 4.5 km from HZL Debari Zinc Smelter. Unfit for organic farming/dairy despite affordable ₹170-320/sq ft rates.",
           "rates": {
             "sqft_inr": {
               "low": 170,
@@ -996,7 +1179,10 @@
               "conservative_at_high_rate_1cr": 31250,
               "upside_at_low_rate_1_15cr": 67647
             }
-          }
+          },
+          "canonical_id": "sakroda",
+          "status": "VETOED_OR_EXCLUDED",
+          "exclusion_reason": "HARD VETO: 3.5 km directly E/downstream of hyper-eutrophic Udaisagar Lake (Berach outflow), 3.25 km SE of Bichhri H-acid disaster, 4.5 km from HZL Debari Zinc Smelter"
         },
         {
           "name": "Kurabad",
@@ -1038,7 +1224,9 @@
               "conservative_at_high_rate_1cr": 34483,
               "upside_at_low_rate_1_15cr": 76667
             }
-          }
+          },
+          "canonical_id": "kurabad",
+          "status": "ACTIVE"
         },
         {
           "name": "Dabok (Outer Clean Pockets)",
@@ -1052,7 +1240,7 @@
           "dlc_pct_of_market": "18%-30% (agri) / 54%-73% (converted)",
           "liquidity": "High",
           "appreciation_5yr_cagr_est": "10%-13%",
-          "notes": "Airport-adjacent convenience (5-12 min to Maharana Pratap Airport). Strictly select clean outer pockets away from Debari/Gudli industrial zone & runway flight-path noise. Note Umarda Growth Centre DCRs apply to parts of Dabok.",
+          "notes": "HARD VETO / AUTO-REJECT: Direct VAUD Runway 08/26 jet noise & AAI obstacle funnel + Gudli industrial spillover.",
           "rates": {
             "sqft_inr": {
               "low": 260,
@@ -1080,7 +1268,10 @@
               "conservative_at_high_rate_1cr": 20833,
               "upside_at_low_rate_1_15cr": 44231
             }
-          }
+          },
+          "canonical_id": "dabok_outer",
+          "status": "VETOED_OR_EXCLUDED",
+          "exclusion_reason": "HARD VETO: Direct VAUD Runway 08/26 jet noise & AAI obstacle funnel + Gudli industrial spillover"
         }
       ]
     }
@@ -1124,11 +1315,12 @@
     "hill_valley_scenic": {
       "pockets": [
         "Delwara",
+        "Nagda (Bagela Lake Valley)",
         "Kailashpuri / Eklingji",
         "Iswal",
         "Alsigarh",
         "Ghasiyar",
-        "Chirwa Outer"
+        "Barapal"
       ],
       "scenarios": [
         {
@@ -1264,11 +1456,11 @@
     },
     "fertile_flat_agri": {
       "pockets": [
+        "Karanpur (Vallabhnagar Dam Belt)",
         "Khemli",
         "Bhatewar",
         "Ghasa",
-        "Palana / Mavli",
-        "Sakroda",
+        "Palana Khurd (Mavli Periphery)",
         "Kurabad"
       ],
       "scenarios": [
@@ -1402,7 +1594,8 @@
           ]
         }
       ]
-    }
+    },
+    "execution_caveat": "AirROI Udaipur data (Nov 2026: 908 listings, +64% YoY supply growth, -9% YoY avg rev, ₹3,74,773 market avg gross vs ₹8,14,800 top-25% gross, 24% avg occupancy, ₹4,935 median ADR) confirms that our Hill-Valley Base Case (₹7.39L gross / ₹4.39L net, 29.1% occ, ₹6,951 ADR) requires TOP ~25%-30% EXECUTION (plunge pool + mountain/valley views + 4.8+ Guest Favorite rating + active marketing). Do NOT treat ₹36.6k/mo as guaranteed passive yield; budget resilience should assume Conservative (₹18.7k/mo) in Years 1-2."
   },
   "farm_opex_vs_airbnb_offset": {
     "lean_5_cows_monthly_inr": {
@@ -1449,13 +1642,61 @@
         "base_offset_pct": 11.6,
         "upside_offset_pct": 22.3,
         "base_net_monthly_out_of_pocket_inr": 84901
+      },
+      "hill_valley_vs_balanced_8_cows": {
+        "conservative_offset_pct": 24.4,
+        "base_offset_pct": 47.8,
+        "upside_offset_pct": 83.4,
+        "base_net_monthly_out_of_pocket_inr": 39911
+      },
+      "fertile_flat_vs_balanced_8_cows": {
+        "conservative_offset_pct": 6.0,
+        "base_offset_pct": 14.5,
+        "upside_offset_pct": 28.0,
+        "base_net_monthly_out_of_pocket_inr": 65401
+      },
+      "hill_valley_vs_pre_cowshed_0_cows": {
+        "conservative_offset_pct": 58.4,
+        "base_offset_pct": 114.3,
+        "upside_offset_pct": 199.4,
+        "base_net_monthly_out_of_pocket_inr": -4589
+      },
+      "fertile_flat_vs_pre_cowshed_0_cows": {
+        "conservative_offset_pct": 14.3,
+        "base_offset_pct": 34.7,
+        "upside_offset_pct": 67.0,
+        "base_net_monthly_out_of_pocket_inr": 20901
       }
     },
-    "note_dairy_self_consumption": "5-10 desi cows provide household A2 milk/ghee/compost value (~₹12,000-25,000/mo imputed value) and farmyard manure, which is not counted as cash revenue above."
+    "note_dairy_self_consumption": "5-10 desi cows provide household A2 milk/ghee/compost value (~₹12,000-25,000/mo imputed value) and farmyard manure, which is not counted as cash revenue above.",
+    "scope_clarification": "All four tiers below represent WHOLE-FARMHOUSE MONTHLY OPEX: (1) 0-Cow Years 1-3 Pre-Cowshed (₹32,000/mo — buyer can defer cowshed/biogas to Phase 2 Years 3-5), (2) Lean 5-Cow (₹58,000/mo), (3) Balanced 8-Cow (₹76,500/mo = exact ₹58,000/mo Cowshed+Caretaker Sub-OPEX matching setup-costing + ₹18,500/mo house/farm/pool utilities), and (4) Full 10-Cow (₹96,000/mo).",
+    "balanced_8_cows_monthly_inr": {
+      "caretaker_couple_salary_inr": 25000,
+      "cow_fodder_concentrate_8_cows_inr": 28000,
+      "cow_vet_mineral_breeding_8_cows_inr": 5000,
+      "cowshed_caretaker_sub_opex_subtotal_inr": 58000,
+      "electricity_net_of_solar_inr": 3000,
+      "broadband_airfiber_5g_inr": 1500,
+      "garden_orchard_plunge_pool_upkeep_inr": 7000,
+      "property_maintenance_contingency_inr": 7000,
+      "house_farm_utilities_maint_subtotal_inr": 18500
+    },
+    "balanced_8_cows_total_monthly_inr": 76500,
+    "balanced_8_cows_total_annual_inr": 918000,
+    "pre_cowshed_0_cows_monthly_inr": {
+      "caretaker_salary_no_dairy_inr": 18000,
+      "cow_fodder_concentrate_vet_0_cows_inr": 0,
+      "electricity_net_of_solar_inr": 2000,
+      "broadband_airfiber_5g_inr": 1500,
+      "garden_orchard_plunge_pool_upkeep_inr": 5500,
+      "property_maintenance_contingency_inr": 5000
+    },
+    "pre_cowshed_0_cows_total_monthly_inr": 32000,
+    "pre_cowshed_0_cows_total_annual_inr": 384000
   },
   "livability_infrastructure_matrix": [
     {
-      "corridor": "North (NH-58: Chirwa Outer / Kailashpuri / Delwara)",
+      "corridor": "North (NH-58: Nagda-Bagela / Kailashpuri / Delwara)",
       "city_center_min": "25-40",
       "airport_dabok_min": "35-50",
       "nearest_major_hospitals": "Pacific Medical College Bhilo Ka Bedla (10-20 min), Paras JK Shobhagpura (20-32 min), GBH American Bhatt Ji Ki Bari (25-38 min)",
@@ -1485,7 +1726,7 @@
       "full_time_living_score_10": 8.1
     },
     {
-      "corridor": "NW-Outer (Kathar / Majawad)",
+      "corridor": "NW-Outer (Majawad — Gogunda Rd)",
       "city_center_min": "38-50",
       "airport_dabok_min": "55-68",
       "nearest_major_hospitals": "Pacific Medical College (28-38 min), Paras JK (36-46 min)",
@@ -1505,7 +1746,7 @@
       "full_time_living_score_10": 6.2
     },
     {
-      "corridor": "South (NH-48: Kaya / Barapal / Paduna / Tidi)",
+      "corridor": "South (NH-48: Kaya / Barapal)",
       "city_center_min": "25-45",
       "airport_dabok_min": "35-55",
       "nearest_major_hospitals": "Geetanjali Medical College NH-48 Manwakhera (12-25 min — best south tertiary care!), PIMS Umarda (20-32 min), GBH American (25-40 min)",
@@ -1525,12 +1766,12 @@
       "full_time_living_score_10": 7.3
     },
     {
-      "corridor": "East / NE-Clean (Dabok Outer / Sakroda / Khemli / Bhatewar / Ghasa / Kurabad / Mavli)",
+      "corridor": "East / NE-Clean (Karanpur / Khemli / Bhatewar / Ghasa / Kurabad / Palana Khurd)",
       "city_center_min": "30-50",
       "airport_dabok_min": "8-25",
       "nearest_major_hospitals": "Geetanjali Medical College (22-38 min via bypass), Paras JK Shobhagpura (25-42 min), GBH Bedwas / Pacific Dental Debari (15-28 min)",
       "nearest_top_schools": "DPS Udaipur Bhuwana/Pratap Nagar Bypass (20-35 min), MDS Pratap Nagar (18-32 min), Rockwoods (25-40 min)",
-      "road_quality": "Very Good (6-lane NH-48/NH-27 Chittorgarh Highway for Dabok/Bhatewar; 2-lane SH-9 for Khemli/Mavli/Ghasa)",
+      "road_quality": "Very Good (6-lane NH-27 for Bhatewar; Dabok-Vallabhnagar link for Karanpur [verify RWY 26 jet noise @ 6.59 km ENE]; 2-lane SH-9 for Khemli/Ghasa/Palana; SH-32/Kurabad Rd for Kurabad)",
       "internet_5g_fiber": "Strong Jio/Airtel 5G & AirFiber in Dabok, Khemli, Bhatewar, Mavli; wired FTTH in Dabok/Mavli towns",
       "full_time_living_score_10": 7.5
     }
@@ -1599,6 +1840,10 @@
     {
       "name": "JioFiber / JioAirFiber & Airtel Xstream AirFiber Udaipur Availability",
       "url": "https://www.airtel.in/plans/airfiber/udaipur-rajasthan/"
+    },
+    {
+      "name": "Lavanya Developers Vallabhnagar / Karanpur 25,000 sq ft Agricultural Land Benchmarks (2026)",
+      "url": "https://www.lavanyadevelopers.com/sell/agricultural-farm-land-vallabhnagar-udaipur_1217735.htm"
     }
   ]
 }
