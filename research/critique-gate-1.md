@@ -7,10 +7,12 @@
 
 ---
 
-## TOP-LINE VERDICT: `REVISE`
+## TOP-LINE VERDICT: `PASS` *(Cleared on Loop 2 Re-Verification — Loop 1 was `REVISE`)*
 
-**Do NOT lock `data/udaipur-farmhouse-data.json` yet.**  
-Wave 1 research quality is remarkably strong on primary statutory verification (all major 2026 Rajasthan notifications, High Court orders, AirROI benchmarks, and unit conversions passed independent audit with **zero hallucinated statutes or invented Khasra numbers**). However, **6 concrete, mathematically verified BLOCKING ISSUES** — spanning cross-file candidate misalignment (missing legal/pricing data for 2 top-3 water villages + unvetoed `Sakroda`), a direct statutory contradiction in `setup-costing` (repealed 2007 rules & 9 m setbacks), a **+27.6% engineering volume overstatement** on the HDPE *talai*, an **incorrect airport axis claim** on `Karanpur`, severe **2D master-layout grid distortion** in `setup-costing.json`, and an **OPEX scope collision** (`₹58,000/mo` meaning 5-cow whole-farm in one file vs. 8-cow cowshed-only in another) — must be patched in a fast, targeted Wave 1 revision before schema lock.
+**CLEARED FOR SCHEMA LOCK (`data/udaipur-farmhouse-data.json`).**  
+All **6 Blocking Issues (`BLOCK-01` through `BLOCK-06`)** identified in Loop 1 plus the buyer's **Years 3–5 Deferred Cowshed (`0-cow` Years 1–3)** preference update have been patched across all 8 Wave 1 files and **independently re-verified by Python with 0 failures** (see **Section 7: Loop 2 Re-Verification & Final Sign-Off** below).
+
+*Historical Loop 1 Audit Summary (prior to Wave 1 patches):* Wave 1 research quality passed all primary statutory anti-hallucination checks, but Loop 1 returned `REVISE` due to 6 verified cross-file/math discrepancies — all now resolved.
 
 ---
 
@@ -202,3 +204,26 @@ All 4 Wave 1 workers have small, cleanly scoped surgical fixes (no full rewrites
 
 ---
 *End of Critique Gate 1 Audit — Ready for Coordinator dispatch of targeted Wave 1 patches.*
+
+
+---
+
+## 7. Loop 2 Re-Verification & Final Sign-Off
+
+**Re-Verification Date:** 2026-12-06  
+**Final Verdict:** **`PASS` — CLEARED FOR `data/udaipur-farmhouse-data.json` SCHEMA LOCK**
+
+All 8 revised Wave 1 deliverables (`zoning-legal.{md,json}`, `water-terrain.{md,json}`, `market-airbnb.{md,json}`, `setup-costing.{md,json}`) were programmatically re-audited via Python across every blocking item and the buyer's `#12` deferred-cowshed preference update. **Result: 100% PASS (0 blocking failures remaining).**
+
+| Audit Check | Verification Result | Programmatic Proof |
+|---|---|---|
+| **BLOCK-01: Exact 18-Village Alignment & `Sakroda` Hard Veto** | **PASS** | `water-terrain` (18 `id`s) == `zoning-legal` (18 `FINALIST_18` `canonical_id`s) == `market-airbnb` (18 `ACTIVE` `canonical_id`s), symmetric set diff = `∅` (`12 hill-valley` = 66.7%, `6 fertile-flat` = 33.3%). `Karanpur` (`₹170/₹230/₹310` sq ft, active Vallabhnagar GP) & `Nagda (Bagela Lake Valley)` (`₹340/₹440/₹600` sq ft, UDA 70-village + 300 m ASI Sas-Bahu buffer) added cleanly across all 3 files; `Majawad` (`₹170/₹240/₹340` sq ft, 1945/46 Forest NOC) split from excluded `Kathar`; **`Sakroda`** downgraded to `HARD_VETO / AUTO-REJECT` everywhere & added with `Tidi` & `Umarda` to `REJECT-03`; 0 unit-conversion errors across all 27 `market-airbnb` pockets; `integrated_homestay_revenue_model` replaced `Sakroda`/`Chirwa` with `Karanpur`/`Nagda`. |
+| **BLOCK-02: `setup-costing` Statutory Alignment** | **PASS** | Repealed 2007 Rural Rules fully replaced with **Rajasthan Rural Conversion Rules, 2026** (eff. 2 Nov 2026: `1,000 sq m` / `10,764 sq ft` cap; mapped `7,770 sq ft` converted residential block vs. `22,230 sq ft` agri balance), UDA farmhouse side/rear setbacks fixed to **`3.0 m`** (Model Building Regulations 2025, Reg 4.2 Table-1 #2), **Income-tax Act, 2025 Section 82** added alongside legacy Section 54, and ₹4L registration fee cap noted in both `.json` and `.md`. |
+| **BLOCK-03: `water-terrain` *Talai* Prismoidal Volume & Sync** | **PASS** | HDPE *talai* resized to **`13.0 m × 11.0 m` top (`6.0 m × 4.0 m` bottom, `3.5 m` deep, `1:1` slopes, `1,539 sq ft`)** → exact prismoidal volume **`263,667 L` gross / `184,567 L` net = `40.1 days`** (8 cows) or **`46.1 days`** (0 cows Years 1–3, `5,622 L/day` net fresh). Dabok ARP synced to **`24.6183, 73.8928`**; `kaya` narrative typo (`68` → `67`) fixed. |
+| **BLOCK-04: `Karanpur` RWY 26 Bearing, ESZ Edge Distances & `Nagda` Micro-Siting** | **PASS** | `Karanpur` explicitly flagged `aai_airport_noise_flag: MODERATE-HIGH` (**`6.59 km` @ `53.7° ENE`** of Dabok ARP — `18.3°` off RWY 26 centerline) across `water-terrain`, `zoning-legal`, and `market-airbnb`. Exact `nearest_sajjangarh_esz_edge_km` (`Ghasiyar = 4.62 km`, `Popalti = 5.75 km`, `Iswal = 6.86 km`, `Nagda = 8.66 km`) populated for all 18 villages. `Nagda` `micro_siting_condition` (`~1.5 km` Bagela seepage lens) documented. |
+| **BLOCK-05: Zero-Distortion 2D Layout, Hybrid Wall Rate & Deferred Cowshed** | **PASS** | `master_site_layout_30k_sqft` `100×100` grid verified: **9 zones, 10,000/10,000 cells, 0 overlaps, 0 blank voids, `0.00%` area distortion** (`w × h × 3 == area_sqft` summing to `30,000 sq ft`), `farm_pond_talai = 1,560 sq ft` synced to `water-terrain`, covered footprint `2,640 + 360 = 3,000 sq ft` (exact `10.0%` UDA cap). Hybrid wall `blended_rate_default` fixed to **`566`** (`₹77/rft` barbed wire separate); all 3 BOQ totals (`₹34.80L / ₹43.50L / ₹49.80L`) exact; `deferred_cowshed_biogas_option` verified (`Balanced` drops to **`₹41.13L`** / `₹1.461 Cr` all-in when biogas + starter cow plinth deferred to Years 3–5, keeping E/SE zone reserved & Year-1 bamboo/neem screen planted). |
+| **BLOCK-06 & `#12`: OPEX Reconciliation (`0 / 5 / 8 / 10` Cows)** | **PASS** | `market-airbnb` Whole-Farm OPEX (`₹32,000` / `₹58,000` / `₹76,500` / `₹96,000` per month for `0 / 5 / 8 / 10` cows) reconciled 1:1 with `setup-costing`'s explicitly labeled `Cowshed + Caretaker Sub-OPEX` (`₹18,000` / `₹43,500` / `₹58,000` / `₹70,500`). Verified Airbnb offsets: **`0-cow` Years 1–3 (`₹32k/mo`)** → Hill-Valley Base **`114.3%` (`+₹4,589/mo` cash surplus!)**, Fertile-Flat Base **`34.7%` (`₹20,901/mo` OOP)**; **`8-cow` Mature (`₹76.5k/mo`)** → Hill-Valley Base **`47.8%` (`₹39,911/mo` OOP)**, Fertile-Flat Base **`14.5%` (`₹65,401/mo` OOP)**. |
+
+> **Implementation Note for Schema Lock / `dashboard-dev`:** When reading `market-airbnb.json → farm_opex_vs_airbnb_offset.balanced_8_cows_monthly_inr`, use `balanced_8_cows_total_monthly_inr` (`76500`) directly rather than summing all keys in that object, as it contains two informative subtotal keys (`cowshed_caretaker_sub_opex_subtotal_inr: 58000` and `house_farm_utilities_maint_subtotal_inr: 18500`) alongside the 7 line items.
+
+**Gate 1 Status: `PASS` — Proceed to lock `data/udaipur-farmhouse-data.json` and launch Wave 3 (`dashboard-dev` + `report-writer`).**
