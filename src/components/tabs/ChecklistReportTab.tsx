@@ -162,15 +162,24 @@ export default function ChecklistReportTab({
               </button>
             </>
           ) : (
-            <button
-              type="button"
-              disabled={!reportMarkdown}
-              onClick={handleDownloadReport}
-              className="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg text-xs font-semibold bg-aravalli-600 hover:bg-aravalli-700 disabled:opacity-50 text-white transition-colors"
-            >
-              <Download className="w-3.5 h-3.5" />
-              Download Report (.md)
-            </button>
+            <div className="flex items-center gap-2 flex-wrap">
+              <a
+                href="/report"
+                className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg text-xs font-semibold bg-white border border-sandstone-300 text-charcoal-700 hover:bg-sandstone-100 transition-colors"
+              >
+                <FileText className="w-3.5 h-3.5 text-aravalli-600" />
+                Open Shareable /report Page
+              </a>
+              <button
+                type="button"
+                disabled={!reportMarkdown}
+                onClick={handleDownloadReport}
+                className="inline-flex items-center gap-1.5 px-4 py-2 rounded-lg text-xs font-semibold bg-aravalli-600 hover:bg-aravalli-700 disabled:opacity-50 text-white transition-colors"
+              >
+                <Download className="w-3.5 h-3.5" />
+                Download Report (.md)
+              </button>
+            </div>
           )}
         </div>
       </div>

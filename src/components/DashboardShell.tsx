@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useEffect, useState, useCallback } from "react";
+import Link from "next/link";
 import {
   Compass,
   Map as MapIcon,
@@ -11,6 +12,7 @@ import {
   ClipboardCheck,
   Mountain,
   AlertTriangle,
+  FileText,
 } from "lucide-react";
 import { dataset } from "@/lib/dataset";
 import OverviewTab from "@/components/tabs/OverviewTab";
@@ -174,19 +176,29 @@ export default function DashboardShell({
               </div>
             </div>
 
-            <div className="hidden lg:flex items-center gap-2 shrink-0 text-xs">
-              <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-sandstone-100 text-charcoal-700 font-medium tabular-nums">
-                <span className="w-2 h-2 rounded-full bg-aravalli-600" />
-                {dataset.metadata.rosterSummary.hillValleyCount} Hill-Valley
-              </span>
-              <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-sandstone-100 text-charcoal-700 font-medium tabular-nums">
-                <span className="w-2 h-2 rounded-full bg-terracotta-500" />
-                {dataset.metadata.rosterSummary.fertileFlatCount} Fertile-Flat
-              </span>
-              <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-veto-50 text-veto-700 font-medium tabular-nums border border-veto-100">
-                <span className="w-2 h-2 rounded-full bg-veto-600" />
-                {dataset.metadata.rosterSummary.vetoedOrExcludedCount} Vetoed/Excl.
-              </span>
+            <div className="flex items-center gap-2 shrink-0 text-xs">
+              <div className="hidden xl:flex items-center gap-2">
+                <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-sandstone-100 text-charcoal-700 font-medium tabular-nums">
+                  <span className="w-2 h-2 rounded-full bg-aravalli-600" />
+                  {dataset.metadata.rosterSummary.hillValleyCount} Hill-Valley
+                </span>
+                <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-sandstone-100 text-charcoal-700 font-medium tabular-nums">
+                  <span className="w-2 h-2 rounded-full bg-terracotta-500" />
+                  {dataset.metadata.rosterSummary.fertileFlatCount} Fertile-Flat
+                </span>
+                <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-md bg-veto-50 text-veto-700 font-medium tabular-nums border border-veto-100">
+                  <span className="w-2 h-2 rounded-full bg-veto-600" />
+                  {dataset.metadata.rosterSummary.vetoedOrExcludedCount} Vetoed/Excl.
+                </span>
+              </div>
+              <Link
+                href="/report"
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-aravalli-50 hover:bg-aravalli-100 text-aravalli-800 border border-aravalli-200 font-semibold transition-colors"
+              >
+                <FileText className="w-3.5 h-3.5 text-aravalli-600" />
+                <span className="hidden sm:inline">Full Report</span>
+                <span className="sm:hidden">Report</span>
+              </Link>
             </div>
           </div>
 

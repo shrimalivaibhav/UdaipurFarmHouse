@@ -26,9 +26,9 @@
 
 ## Artifacts & Deployments
 - **GitHub Repo URL:** `https://github.com/shrimalivaibhav/UdaipurFarmHouse`
-- **Vercel Project:** `udaipur_farm_house` (linked to `shrimalivaibhav/UdaipurFarmHouse` `main`; 1-click import: `https://vercel.com/new/import?s=https://github.com/shrimalivaibhav/UdaipurFarmHouse`)
+- **Vercel Project:** `udaipur_farm_house` (linked to `shrimalivaibhav/UdaipurFarmHouse` `main`; routes: `/` Dashboard, `/report` Shareable Standalone Report w/ TOC & Print/PDF, `/api/report` Raw Markdown / `?download=1`)
 - **Canonical Dataset:** `data/udaipur-farmhouse-data.json` (`LOCKED & VERIFIED` — 18 villages: 12 hill-valley + 6 fertile-flat; Top-5: Delwara, Karanpur, Barapal, Iswal, Kurabad)
-- **Report:** `docs/UDAIPUR_FARMHOUSE_REPORT.md` (`VERIFIED` — 522 lines, 88 KB, zero-drift signed off)
+- **Report:** `docs/UDAIPUR_FARMHOUSE_REPORT.md` (`VERIFIED` — 522 lines, 88 KB, zero-drift signed off; published directly at `/report` and `/api/report`)
 
 ## Open Critique Items
 - **NONE.** Critique Gate 1 (`PASS`, Loop 2) and Critique Gate 2 (`SIGN-OFF`, Loop 2) both passed with 0 blocking issues, 0 console/page/hydration errors, and 0 px mobile/desktop overflow.
