@@ -1,7 +1,7 @@
 {
   "project": "udaipur-farmhouse-land-selection",
   "projectRoot": "/home/antigravity/Projects/UdaipurFarmHouse",
-  "currentWave": "wave-3b-qa-deploy",
+  "currentWave": "wave-4-critique-gate-2",
   "modelMapping": {
     "carbonHigh": "gemini-4-carbon-high",
     "neonHigh": "gemini-4-neon-high",
@@ -16,14 +16,14 @@
     "research-critic": { "wave": 2, "model": "gemini-4-neon-high", "status": "verified", "files": ["research/critique-gate-1.md"] },
     "report-author": { "wave": 3, "model": "gemini-4-neon-medium", "status": "verified", "files": ["docs/UDAIPUR_FARMHOUSE_REPORT.md"] },
     "dashboard-dev": { "wave": 3, "model": "gemini-4-neon-high", "status": "done", "files": ["src/**", "app/**", "public/**", "package.json", "next.config.*", "tsconfig.json"] },
-    "qa-deployer": { "wave": 3, "model": "gemini-4-hydrogen-medium", "status": "running", "files": ["vercel.json", "research/qa-deploy-log.md"] },
-    "build-report-critic": { "wave": 4, "model": "gemini-4-neon-high", "status": "pending", "files": ["research/critique-gate-2.md"] }
+    "qa-deployer": { "wave": 3, "model": "gemini-4-hydrogen-medium", "status": "done", "files": ["vercel.json", "research/qa-deploy-log.md"] },
+    "build-report-critic": { "wave": 4, "model": "gemini-4-neon-high", "status": "running", "files": ["research/critique-gate-2.md"] }
   },
   "githubRepoUrl": "https://github.com/shrimalivaibhav/UdaipurFarmHouse",
-  "vercelUrl": null,
+  "vercelUrl": "https://vercel.com/new/import?s=https://github.com/shrimalivaibhav/UdaipurFarmHouse",
   "critiqueLoops": {
     "gate1": 2,
-    "gate2": 0
+    "gate2": 1
   },
-  "nextAction": "Await qa-deployer smoke test and deployment log, then run Wave 4 Critique Gate 2"
+  "nextAction": "Await build-report-critic independent final SIGN-OFF in research/critique-gate-2.md"
 }
