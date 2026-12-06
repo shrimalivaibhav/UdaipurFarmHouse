@@ -1,0 +1,480 @@
+{
+  "meta": {
+    "document": "Udaipur Farmhouse Phase 0 Setup Costing, Cowshed Engineering & Master Site Layout",
+    "agent": "setup-costing",
+    "last_updated": "2026-12-06",
+    "currency": "INR",
+    "baseline_plot": {
+      "area_sqft": 30000,
+      "area_sqm": 2787.09,
+      "dimensions_ft": {
+        "west_east": 200,
+        "north_south": 150
+      },
+      "perimeter_rft": 700,
+      "baseline_land_price_inr": 10500000,
+      "baseline_land_price_lakhs": 105.0,
+      "rate_per_sqft_inr": 350,
+      "total_budget_envelope_lakhs": 150.0,
+      "phase0_setup_target_lakhs": {
+        "min": 35.0,
+        "max": 50.0
+      }
+    },
+    "honesty_note": "Statutory rates (Rajasthan Stamp Act 1998 + Feb 2026 Section 3-A surcharge revision, Rural Conversion Rules 2007, PM Surya Ghar ₹78k cap, RERC/AVVNL tariff structure) are cited from 2025-2026 government/industry references. Civil, borewell, boundary wall, solar, biogas, and cowshed costs are indicative 2025-2026 Udaipur market estimates and require local vendor quotations before contracting."
+  },
+  "statutory_stamp_duty_rajasthan_2026": {
+    "effective_date_note": "Updated per Rajasthan Finance Department Notification F. 4(2)FD/Tax/2026-132 dated 11 Feb 2026 (Section 3-A infrastructure surcharge raised from 10% to 13% of stamp duty).",
+    "calculation_basis": "Higher of Registered Sale Consideration or Rajasthan DLC (District Level Committee) Circle Rate value via e-Panjiyan / e-GRAS.",
+    "surcharges_on_stamp_duty_pct": {
+      "section_3a_infrastructure_pct": 13.0,
+      "section_3b_cow_protection_pct": 20.0,
+      "combined_surcharge_on_duty_pct": 33.0
+    },
+    "registration_fee_pct": 1.0,
+    "buyer_categories": {
+      "sole_female": {
+        "label": "Sole Female Buyer (or All-Female Co-owners)",
+        "base_stamp_duty_pct": 5.0,
+        "surcharge_effective_pct": 1.65,
+        "total_stamp_duty_pct": 6.65,
+        "registration_fee_pct": 1.0,
+        "all_in_statutory_pct": 7.65,
+        "on_105L_land_lakhs": 8.0325
+      },
+      "male_or_joint": {
+        "label": "Male Buyer or Joint (Husband + Wife)",
+        "base_stamp_duty_pct": 6.0,
+        "surcharge_effective_pct": 1.98,
+        "total_stamp_duty_pct": 7.98,
+        "registration_fee_pct": 1.0,
+        "all_in_statutory_pct": 8.98,
+        "on_105L_land_lakhs": 9.429,
+        "note": "In Rajasthan, joint husband+wife registration does NOT qualify for the 5% female concession; full 6% base duty applies."
+      }
+    },
+    "sole_female_savings_pct": 1.33,
+    "sole_female_savings_on_105L_inr": 139650,
+    "dlc_vs_market_warning": "For Section 54/54F LTCG capital gains reinvestment, full white-cheque registration at actual purchase value is mandatory. Under-declaring to DLC rate invalidates LTCG exemption on the undeclared portion and creates future capital gains & black-money risk."
+  },
+  "dynamic_calculator_unit_rates": {
+    "description": "Parameterized unit rates for dynamic Phase 0 recomputation across 20,000-40,000 sq ft plots and varying land prices.",
+    "stamp_duty_pct": {
+      "sole_female": 0.0765,
+      "male_or_joint": 0.0898
+    },
+    "brokerage_pct": {
+      "lean": 0.01,
+      "balanced": 0.015,
+      "premium": 0.02
+    },
+    "boundary_wall_per_rft_inr": {
+      "precast_rcc_7ft": {
+        "label": "Precast RCC Compound Wall (6.5-7 ft, 6-inch posts)",
+        "rate_min": 350,
+        "rate_default": 420,
+        "rate_max": 480,
+        "install_days_700rft": "10-14 days",
+        "lifespan_years": "20-25",
+        "pros": "Fastest build, lowest cost, easy to relocate or repair panels",
+        "cons": "Industrial look; needs climbing vines/hedge for aesthetics"
+      },
+      "hybrid_stone_front_precast_sides": {
+        "label": "Hybrid: Local Udaipur Stone Front (22%) + Precast RCC Sides/Rear (78%) + Barbed Wire/Hedge",
+        "front_stone_rate_per_rft": 1100,
+        "side_precast_rate_per_rft": 420,
+        "blended_rate_default": 643,
+        "install_days_700rft": "25-35 days",
+        "lifespan_years": "30-40+",
+        "pros": "Premium Mewar stone street facade & Airbnb curb appeal at ~35% lower cost than full stone",
+        "cons": "Two contractor trades to coordinate"
+      },
+      "full_udaipur_stone_masonry": {
+        "label": "Full Local Udaipur Stone / Rubble Masonry (6 ft + 2 ft plinth + coping)",
+        "rate_min": 950,
+        "rate_default": 1050,
+        "rate_max": 1250,
+        "install_days_700rft": "45-60 days",
+        "lifespan_years": "50+",
+        "pros": "Vernacular Mewar aesthetic, maximum security, zero repainting, uses local Aravalli stone",
+        "cons": "Highest cost (~₹7.35L for 700 rft) and slower masonry timeline"
+      }
+    },
+    "gates_lumpsum_inr": {
+      "lean": 125000,
+      "balanced": 165000,
+      "premium": 190000
+    },
+    "borewell_per_ft_inr": {
+      "drilling_aravalli_hard_rock_avg": 115,
+      "drilling_slab_0_300ft": 95,
+      "drilling_slab_300_500ft": 125,
+      "drilling_slab_500_700ft": 155,
+      "pvc_casing_per_ft": 280,
+      "ms_casing_per_ft": 520,
+      "ves_survey_lumpsum": 22000
+    },
+    "solar_per_kw_inr_gross": {
+      "on_grid_per_kw": 60000,
+      "hybrid_with_lfp_battery_per_kw": 82000,
+      "pm_surya_ghar_max_subsidy_inr": 78000,
+      "subsidy_caveat": "PM Surya Ghar ₹78,000 cap applies to residential rooftop on-grid systems (≥3 kW) on a domestic DISCOM meter; batteries and agricultural/ground-mount connections are excluded from central subsidy."
+    },
+    "caretaker_room_per_sqft_inr": {
+      "lean": 1350,
+      "balanced": 1450,
+      "premium": 1500
+    },
+    "biogas_digester_inr": {
+      "2m3_deenbandhu": 60000,
+      "3m3_deenbandhu_prefab": 87000,
+      "4m3_deenbandhu_kvic": 110000
+    },
+    "phase1_2_house_construction_per_sqft_inr": {
+      "standard_finish": 1800,
+      "upper_mid_airbnb_finish": 2200,
+      "luxury_mewar_stone_villa": 2600
+    }
+  },
+  "phase0_scenarios_30k_sqft": {
+    "assumptions": {
+      "plot_sqft": 30000,
+      "perimeter_rft": 700,
+      "land_price_lakhs": 105.0,
+      "registration_mode": "sole_female_7.65pct",
+      "male_or_joint_delta_lakhs": 1.40
+    },
+    "scenarios": [
+      {
+        "id": "lean",
+        "name": "Lean Essential Setup",
+        "target_lakhs": 34.80,
+        "total_all_in_with_105L_land_lakhs": 139.80,
+        "headroom_under_150L_lakhs": 10.20,
+        "male_joint_total_setup_lakhs": 36.20,
+        "wall_option": "Precast RCC 7 ft + Barbed Wire",
+        "solar_spec": "3 kW On-Grid + 200 LPD ETC SWH",
+        "biogas_spec": "2 m³ Deenbandhu + 2 Vermi Beds",
+        "items": [
+          { "code": "01", "category": "Stamp Duty & Registration (7.65% Sole Female)", "amount_lakhs": 8.03, "unit_basis": "7.65% × ₹105L (add ₹1.40L if Male/Joint)" },
+          { "code": "02", "category": "Legal Due Diligence & Brokerage (1.0%)", "amount_lakhs": 1.80, "unit_basis": "₹0.75L advocate/30-yr EC/Paimaish + 1.0% brokerage" },
+          { "code": "03", "category": "Section 90-A / Rural Conversion & Demarcation", "amount_lakhs": 2.00, "unit_basis": "Rural 2007 Rules partial residential conversion + survey" },
+          { "code": "04", "category": "Boundary Wall (700 rft Precast) + 2 MS Gates", "amount_lakhs": 4.65, "unit_basis": "700 rft @ ₹420/rft + ₹0.46L wire + ₹1.25L gates" },
+          { "code": "05", "category": "Water Infrastructure (400 ft Bore + Unlined Talai)", "amount_lakhs": 3.60, "unit_basis": "VES + 400 ft DTH + 3 HP pump + 5kL tank + unlined talai" },
+          { "code": "06", "category": "Electricity (AVVNL 3-Phase, 2-3 Poles)", "amount_lakhs": 1.60, "unit_basis": "3-ph domestic/agri connection + LT line + DB/earthing" },
+          { "code": "07", "category": "Gas & Bio-Energy (LPG + 2 m³ Biogas + Vermi)", "amount_lakhs": 1.00, "unit_basis": "₹0.15L LPG + ₹0.60L Deenbandhu + ₹0.25L vermi beds" },
+          { "code": "08", "category": "Starter Solar (3 kW On-Grid + 200 LPD SWH)", "amount_lakhs": 2.15, "unit_basis": "₹1.85L gross solar + ₹0.30L SWH (₹0.78L subsidy bonus)" },
+          { "code": "09", "category": "Caretaker/Storage Room (275 sq ft) + CCTV/Lights", "amount_lakhs": 4.20, "unit_basis": "275 sq ft @ ₹1,350/sq ft + ₹0.49L solar lights/4G CCTV" },
+          { "code": "10", "category": "Soil Prep, Gravel Track, Drip, Orchard & Windbreak", "amount_lakhs": 3.50, "unit_basis": "Clearing, FYM, 150 ft track, starter drip, 60 saplings, 2-cow shade" },
+          { "code": "11", "category": "Contingency & Escalation Buffer (~10% hard works)", "amount_lakhs": 2.27, "unit_basis": "Buffer for hard-rock bore depth or extra AVVNL poles" }
+        ]
+      },
+      {
+        "id": "balanced",
+        "name": "Balanced Recommended Setup",
+        "target_lakhs": 43.50,
+        "total_all_in_with_105L_land_lakhs": 148.50,
+        "headroom_under_150L_lakhs": 1.50,
+        "male_joint_total_setup_lakhs": 44.90,
+        "wall_option": "Hybrid Stone Front (150 rft) + Precast Sides/Rear (550 rft)",
+        "solar_spec": "4 kW Hybrid w/ 5 kWh LFP Battery + 250 LPD ETC SWH",
+        "biogas_spec": "3 m³ Deenbandhu/Prefab + 3 Vermi Beds",
+        "items": [
+          { "code": "01", "category": "Stamp Duty & Registration (7.65% Sole Female)", "amount_lakhs": 8.03, "unit_basis": "7.65% × ₹105L (add ₹1.40L if Male/Joint)" },
+          { "code": "02", "category": "Legal Due Diligence & Brokerage (1.5%)", "amount_lakhs": 2.58, "unit_basis": "₹1.00L advocate/EC/Patwari/Paimaish + 1.5% brokerage" },
+          { "code": "03", "category": "Section 90-A / Farmhouse Conversion & Master Plan", "amount_lakhs": 3.00, "unit_basis": "Conversion fee + licensed surveyor + architect site plan" },
+          { "code": "04", "category": "Boundary Wall (Hybrid Stone/Precast) + 2 Gates", "amount_lakhs": 6.15, "unit_basis": "150 rft stone @ ₹1,100 + 550 rft precast @ ₹420 + wire + gates" },
+          { "code": "05", "category": "Water Infrastructure (450 ft Bore + HDPE-Lined Talai)", "amount_lakhs": 5.10, "unit_basis": "VES + 450 ft DTH + 5 HP pump + 10kL tank + lined talai & 2 pits" },
+          { "code": "06", "category": "Electricity (AVVNL 3-Phase + 4 Poles + Transformer Share)", "amount_lakhs": 2.60, "unit_basis": "3-ph connection + 100-180m extension + transformer contingency" },
+          { "code": "07", "category": "Gas & Bio-Energy (LPG + 3 m³ Biogas + 3 Vermi Beds)", "amount_lakhs": 1.40, "unit_basis": "₹0.18L LPG + ₹0.87L 3 m³ digester/scrubber + ₹0.35L vermi" },
+          { "code": "08", "category": "Starter Solar (4 kW Hybrid w/ 5 kWh LFP + 250 LPD SWH)", "amount_lakhs": 3.55, "unit_basis": "₹3.20L hybrid solar w/ backup + ₹0.35L SWH" },
+          { "code": "09", "category": "Caretaker/Storage Room (320 sq ft) + 4-Cam CCTV", "amount_lakhs": 5.30, "unit_basis": "320 sq ft @ ₹1,450/sq ft + ₹0.66L 6 solar lights & CCTV" },
+          { "code": "10", "category": "Soil Prep, WBM Track, Drip, Orchard & 4-Cow Plinth", "amount_lakhs": 4.35, "unit_basis": "Leveling, WBM drive, drip, 75 saplings, bamboo screen, cow plinth" },
+          { "code": "11", "category": "Contingency Buffer (~5% hard works)", "amount_lakhs": 1.44, "unit_basis": "Targeted reserve for rock/utility variations" }
+        ]
+      },
+      {
+        "id": "premium",
+        "name": "Premium / Full-Stone & Dedicated Transformer",
+        "target_lakhs": 49.80,
+        "total_all_in_with_105L_land_lakhs": 154.80,
+        "headroom_under_150L_lakhs": -4.80,
+        "fits_150L_if_land_lakhs": 100.20,
+        "male_joint_total_setup_lakhs": 51.20,
+        "wall_option": "Full Local Udaipur Stone / Rubble Masonry (700 rft)",
+        "solar_spec": "5 kW Hybrid w/ 7.5-10 kWh LFP Battery + 300 LPD Pressurized SWH",
+        "biogas_spec": "4 m³ Deenbandhu/KVIC + 4 Brick Vermi Beds",
+        "items": [
+          { "code": "01", "category": "Stamp Duty & Registration (7.65% Sole Female)", "amount_lakhs": 8.03, "unit_basis": "7.65% × ₹105L (add ₹1.40L if Male/Joint)" },
+          { "code": "02", "category": "Legal Due Diligence, Soil Test & Brokerage (1.5%)", "amount_lakhs": 2.78, "unit_basis": "₹1.20L legal/geotech + 1.5% brokerage" },
+          { "code": "03", "category": "Full UIT/UDA 90-A Conversion & Plan Approvals", "amount_lakhs": 3.50, "unit_basis": "Full farmhouse conversion + liaison + architect drawings" },
+          { "code": "04", "category": "Boundary Wall (700 rft Full Udaipur Stone) + Heavy Gates", "amount_lakhs": 8.90, "unit_basis": "700 rft @ ₹1,000/rft + ₹1.90L stone-pillar MS gates" },
+          { "code": "05", "category": "Water Infrastructure (500 ft Bore + Stone-Pitched Talai)", "amount_lakhs": 6.10, "unit_basis": "VES + 500 ft DTH + 100 ft MS casing + 5 HP VFD + 10kL RCC + talai" },
+          { "code": "06", "category": "Electricity (AVVNL 3-Phase + Dedicated 25 kVA Transformer)", "amount_lakhs": 3.60, "unit_basis": "Dedicated transformer + >200m line + armored underground cable" },
+          { "code": "07", "category": "Gas & Bio-Energy (LPG + 4 m³ Biogas + 4 Brick Vermi)", "amount_lakhs": 1.65, "unit_basis": "₹0.20L LPG + ₹1.10L 4 m³ digester/piping + ₹0.35L vermi" },
+          { "code": "08", "category": "Starter Solar (5 kW Hybrid w/ LFP + 300 LPD SWH)", "amount_lakhs": 4.70, "unit_basis": "₹4.25L 5 kW hybrid solar + ₹0.45L pressurized SWH" },
+          { "code": "09", "category": "Caretaker/Storage Cottage (350 sq ft) + 6-Cam NVR", "amount_lakhs": 6.00, "unit_basis": "350 sq ft @ ₹1,500/sq ft + ₹0.75L 8 solar lights & NVR CCTV" },
+          { "code": "10", "category": "Soil Prep, Stone-Edged Track, Full Drip & Orchard", "amount_lakhs": 3.60, "unit_basis": "Full site grading, orchard drip, mature bamboo/neem windbreak" },
+          { "code": "11", "category": "Contingency Buffer", "amount_lakhs": 0.94, "unit_basis": "Residual buffer to stay within ₹50L setup cap" }
+        ]
+      }
+    ]
+  },
+  "wind_rose_udaipur": {
+    "reference_station": "Udaipur / Maharana Pratap Airport (Dabok) Climatology (WeatherSpark / IMD Regional Pattern)",
+    "seasons": [
+      {
+        "season": "Summer & Pre-Monsoon (Mar–Jun)",
+        "prevailing_from": "W / SW",
+        "prevailing_azimuth_deg": 255,
+        "blowing_toward": "E / NE",
+        "peak_consistency": "Up to 83% of hourly wind from West by June 1",
+        "odor_risk_level": "HIGH (40-44°C heat accelerates ammonia volatilization & fly breeding)"
+      },
+      {
+        "season": "Monsoon (Jul–Sep)",
+        "prevailing_from": "SW / W",
+        "prevailing_azimuth_deg": 240,
+        "blowing_toward": "NE / E",
+        "peak_consistency": "Strong steady SW-W monsoon flow",
+        "odor_risk_level": "HIGH (humidity + wet manure requires roofed shed + closed biogas inlet)"
+      },
+      {
+        "season": "Post-Monsoon Transition (Oct–Nov)",
+        "prevailing_from": "NW / N / Variable",
+        "prevailing_azimuth_deg": 330,
+        "blowing_toward": "SE / S",
+        "peak_consistency": "Light wind speeds, transitional",
+        "odor_risk_level": "LOW-MEDIUM"
+      },
+      {
+        "season": "Winter (Dec–Feb)",
+        "prevailing_from": "E (Dec–Jan) / N-NE (Feb)",
+        "prevailing_azimuth_deg": 75,
+        "blowing_toward": "W / SW",
+        "peak_consistency": "Predominantly East Dec 1–Jan 30, North Jan 30–Feb 25",
+        "odor_risk_level": "LOW (cool 8-24°C temps suppress volatilization; mitigated by dense greenbelt + closed anaerobic biogas digester)"
+      }
+    ],
+    "placement_rule": "Place Main House, Airbnb Wing, Pool, and Lawn UPWIND on the West/Southwest/Central-West side (x: 5-48). Place Cowshed, Dung Channel, Biogas Digester, and Vermicompost Yard DOWNWIND in the East/Southeast corner (x: 74-96, y: 50-94) with a separate East/SE service gate and a 15-20 ft dense Bamboo + Neem + Karanj + Bougainvillea odor-buffer screen along x: 66-74."
+  },
+  "cowshed_engineering_and_economics": {
+    "target_herd": {
+      "breeds": ["Gir", "Rathi", "Tharparkar"],
+      "phase1_starter_cows": 2,
+      "mature_herd_min": 5,
+      "mature_herd_max": 10,
+      "baseline_modeled_cows": 8
+    },
+    "daily_inputs_outputs": {
+      "per_cow_daily": {
+        "drinking_and_cleaning_water_liters": 75,
+        "green_fodder_kg": 18,
+        "dry_fodder_kg": 7,
+        "concentrate_feed_kg": 2.5,
+        "fresh_dung_kg": 15,
+        "urine_liters": 8,
+        "milk_yield_liters_avg_lactating": 9
+      },
+      "herd_5_to_10_cows_daily": {
+        "water_liters_day": { "min_5_cows": 375, "typical_8_cows": 600, "max_10_cows": 750 },
+        "green_plus_dry_fodder_kg_day": { "min_5_cows": 125, "typical_8_cows": 200, "max_10_cows": 250 },
+        "fresh_dung_kg_day": { "min_5_cows": 75, "typical_8_cows": 120, "max_10_cows": 150 },
+        "biogas_output_m3_day": { "min_5_cows": 2.8, "typical_8_cows": 4.2, "max_10_cows": 5.5, "rule_of_thumb": "~25 kg fresh cattle dung yields ~1.0 m³ biogas/day" },
+        "lpg_equivalent_cylinders_per_month": { "min_5_cows": 2.5, "typical_8_cows": 3.8, "max_10_cows": 5.0, "basis": "1 m³ biogas ≈ 0.43 kg LPG; 14.2 kg domestic cylinder ≈ 33 m³ biogas" },
+        "vermicompost_output_kg_month": { "min_5_cows": 750, "typical_8_cows": 1200, "max_10_cows": 1500, "basis": "Digested biogas slurry + bedding converts at ~35-40% dry weight to rich vermicompost" }
+      }
+    },
+    "monthly_opex_inr": {
+      "herd_5_cows": {
+        "caretaker_couple_salary": 22000,
+        "fodder_and_concentrate_net_of_farm_greens": 18000,
+        "vet_minerals_deworming_misc": 3500,
+        "total_monthly_opex_inr": 43500
+      },
+      "herd_8_cows": {
+        "caretaker_couple_salary": 25000,
+        "fodder_and_concentrate_net_of_farm_greens": 28000,
+        "vet_minerals_deworming_misc": 5000,
+        "total_monthly_opex_inr": 58000
+      },
+      "herd_10_cows": {
+        "caretaker_couple_salary": 28000,
+        "fodder_and_concentrate_net_of_farm_greens": 36000,
+        "vet_minerals_deworming_misc": 6500,
+        "total_monthly_opex_inr": 70500
+      },
+      "note": "Assuming 10,800 sq ft farm/orchard provides partial green fodder (Napier/Berseem/Lucerne intercropping), ~60-70% of dry fodder & concentrates must still be purchased locally in Udaipur."
+    },
+    "phasing_recommendation": [
+      "Months 1-3 (Phase 0): Zero cows. Complete borewell, 10kL water storage, boundary wall, caretaker room, biogas digester civil shell, and plant Napier/Berseem fodder strip + bamboo/neem windbreak.",
+      "Months 4-6 (Stabilization): Hire and settle full-time live-in caretaker couple; confirm borewell summer yield and establish local dry-fodder (wheat bhusa/maize kadbi) supply chain.",
+      "Months 6-12 (Starter Herd): Introduce 2 indigenous Gir/Rathi cows to prime the 3 m³ biogas digester and vermicompost beds; validate zero odor drift toward house site.",
+      "Year 2-3 (Scale-up): Expand to 5-8 cows once main house & Airbnb wing are operational (using A2 milk, ghee, biogas, and farm-to-table experience as guest amenity)."
+    ]
+  },
+  "master_site_layout_30k_sqft": {
+    "plot_dimensions_ft": { "width_west_east": 200, "height_north_south": 150 },
+    "coordinate_system": "Normalized 0-100 grid where x=0 is West boundary, x=100 is East boundary, y=0 is North boundary, y=100 is South boundary. 1 x-unit = 2.0 ft; 1 y-unit = 1.5 ft; 1 grid sq unit = 3.0 sq ft.",
+    "rajasthan_farmhouse_compliance": {
+      "min_plot_area_sqm_uit_norm": 2500,
+      "our_plot_area_sqm": 2787,
+      "max_ground_coverage_pct": 10.0,
+      "max_ground_coverage_sqft": 3000,
+      "planned_covered_footprint_sqft": 3000,
+      "planned_covered_breakdown": "2,600 sq ft Main House + Integrated Airbnb Wing + 400 sq ft Caretaker/Utility Room = 3,000 sq ft (10.0% exact compliance; cowshed uses open-sided agricultural roof/shade structure).",
+      "max_height": "G+1 (up to 10 m)",
+      "recommended_setbacks_m": 9.0,
+      "small_plot_warning": "Plots below 2,500 sq m (~26,910 sq ft) do not qualify for standalone single-farmhouse sanction under Rajasthan Model Building By-Laws 2020/2025 in UIT/UDA zones; target ≥27,000 sq ft if within UDA limits."
+    },
+    "gates": [
+      { "id": "main_gate", "label": "Main Family & Airbnb Gate (16 ft MS)", "x": 16, "y": 100, "edge": "South-West" },
+      { "id": "service_gate", "label": "Separate Cowshed & Fodder Service Gate (12 ft MS)", "x": 86, "y": 100, "edge": "South-East" }
+    ],
+    "wind_vectors": [
+      { "id": "summer_monsoon", "label": "Summer/Monsoon Wind (W/SW → E/NE, 7 mos, Peak 83% W)", "x1": 4, "y1": 72, "x2": 34, "y2": 56, "color": "#e67e22", "primary": true },
+      { "id": "winter", "label": "Winter Breeze (E/NE → W/SW, Dec–Feb, Mild)", "x1": 96, "y1": 24, "x2": 72, "y2": 36, "color": "#3498db", "primary": false }
+    ],
+    "zones": [
+      {
+        "id": "main_house_airbnb",
+        "label": "Main House + Integrated Airbnb Wing (G+1)",
+        "phase": "Phase 1",
+        "area_sqft": 2600,
+        "pct_of_plot": 8.67,
+        "x": 10, "y": 30, "w": 26, "h": 34,
+        "color": "#1e3a5f",
+        "wind_zone": "Upwind (West/Central-West)",
+        "notes": "2,600 sq ft ground footprint (8.67%); separate side entry for 2-key Airbnb wing overlooking lawn & pool."
+      },
+      {
+        "id": "pool_deck",
+        "label": "Swimming Pool (350 sq ft) & Stone Deck",
+        "phase": "Phase 2",
+        "area_sqft": 900,
+        "pct_of_plot": 3.00,
+        "x": 36, "y": 42, "w": 14, "h": 22,
+        "color": "#0ea5e9",
+        "wind_zone": "Upwind (Central-West)",
+        "notes": "Plunge/lap pool ~30×12 ft + 550 sq ft Kotah/sandstone deck; completely upwind of cowshed."
+      },
+      {
+        "id": "lawn_kitchen_garden",
+        "label": "Front/Side Lawn & Kitchen Garden",
+        "phase": "Phase 0-1",
+        "area_sqft": 4200,
+        "pct_of_plot": 14.00,
+        "x": 10, "y": 64, "w": 40, "h": 24,
+        "color": "#4ade80",
+        "wind_zone": "Upwind (Southwest)",
+        "notes": "Outdoor sit-out, firepit, herbs & kitchen garden framing house & Airbnb patio."
+      },
+      {
+        "id": "driveway_parking",
+        "label": "Driveway, Family + Airbnb Parking & Setbacks",
+        "phase": "Phase 0",
+        "area_sqft": 3400,
+        "pct_of_plot": 11.33,
+        "x": 0, "y": 88, "w": 66, "h": 12,
+        "color": "#94a3b8",
+        "wind_zone": "South Entry Buffer",
+        "notes": "Main SW gate, WBM gravel drive, 4-car shaded parking (2 family + 2 Airbnb), setback margins."
+      },
+      {
+        "id": "organic_farm_orchard",
+        "label": "Organic Vegetable Farm & Drip Fruit Orchard",
+        "phase": "Phase 0",
+        "area_sqft": 10800,
+        "pct_of_plot": 36.00,
+        "x": 10, "y": 4, "w": 56, "h": 26,
+        "color": "#22c55e",
+        "wind_zone": "North / Central Sunny Belt",
+        "notes": "Mango, guava, amla, pomegranate, chikoo, seasonal vegetables + Napier fodder strip along East edge."
+      },
+      {
+        "id": "caretaker_solar_utility",
+        "label": "Caretaker Shed (400 sq ft) + Pump/Tool Room + Solar Array",
+        "phase": "Phase 0",
+        "area_sqft": 900,
+        "pct_of_plot": 3.00,
+        "x": 50, "y": 30, "w": 16, "h": 20,
+        "color": "#f59e0b",
+        "wind_zone": "Central Utility Hub",
+        "notes": "320-400 sq ft pucca caretaker room, borewell/10kL sump, 3-5 kW solar array; equidistant to house & cowshed."
+      },
+      {
+        "id": "farm_pond_talai",
+        "label": "Rainwater Farm Pond (Talai) & Recharge Zone",
+        "phase": "Phase 0",
+        "area_sqft": 1200,
+        "pct_of_plot": 4.00,
+        "x": 66, "y": 4, "w": 30, "h": 24,
+        "color": "#0284c7",
+        "wind_zone": "Northeast Low-Point Catchment",
+        "notes": "HDPE-lined/stone-pitched rainwater harvesting pond + recharge pits; gravity-feeds orchard & cowshed."
+      },
+      {
+        "id": "odor_greenbelt",
+        "label": "Dense Odor-Screen Greenbelt & Perimeter Windbreak",
+        "phase": "Phase 0",
+        "area_sqft": 2400,
+        "pct_of_plot": 8.00,
+        "x": 66, "y": 28, "w": 8, "h": 72,
+        "color": "#15803d",
+        "wind_zone": "Bio-Filter Barrier (Central-East)",
+        "notes": "15-20 ft dense multi-tier Clumping Bamboo, Neem, Karanj, Bougainvillea & Vetiver screen blocking sightlines & winter E breeze."
+      },
+      {
+        "id": "cowshed_biogas_yard",
+        "label": "Cowshed (5-10 Cows) + Biogas + Vermicompost + Service Yard",
+        "phase": "Phase 0-2",
+        "area_sqft": 3600,
+        "pct_of_plot": 12.00,
+        "x": 74, "y": 28, "w": 26, "h": 72,
+        "color": "#92400e",
+        "wind_zone": "Downwind (East / Southeast)",
+        "notes": "1,200 sq ft ventilated shed + 1,000 sq ft paddock + 800 sq ft fodder store + 600 sq ft closed Deenbandhu biogas & vermicompost; separate SE service gate."
+      }
+    ]
+  },
+  "phase1_2_indicative_roadmap": {
+    "separation_note": "Strictly OUTSIDE the ₹1.50 Cr Phase 0 Land + Setup budget. Timed to align with the 3-year Income Tax Section 54 residential house construction window if using LTCG exemption.",
+    "items": [
+      {
+        "phase": "Phase 1 (Months 6–24)",
+        "item": "Main Family House + Integrated 2-Key Airbnb Wing (2,400–3,200 sq ft G+1 built-up)",
+        "udaipur_rate_per_sqft_inr": { "standard": 1800, "upper_mid": 2200, "luxury_mewar_stone": 2600 },
+        "indicative_budget_lakhs": { "min": 45.0, "typical": 62.0, "max": 85.0 },
+        "section_54_note": "Must complete residential house construction within 3 years of original property transfer to retain full Section 54 LTCG exemption."
+      },
+      {
+        "phase": "Phase 2 (Months 18–36)",
+        "item": "Plunge / Lap Swimming Pool (~300–450 sq ft water body + filtration + stone deck)",
+        "indicative_budget_lakhs": { "min": 8.0, "typical": 11.5, "max": 15.0 },
+        "notes": "RCC gunite/tiled pool with sand filter, pump room & Kotah stone coping; major Airbnb ADR booster."
+      },
+      {
+        "phase": "Phase 2 (Months 12–30)",
+        "item": "Cowshed Full Expansion (to 5–10 cows) + Indigenous Cattle Purchase (Gir/Rathi @ ₹60k–₹1.1L/cow)",
+        "indicative_budget_lakhs": { "min": 6.0, "typical": 9.5, "max": 14.0 },
+        "notes": "Includes full shed roofing/mangers/chaff cutter (₹3.5-5L) + 5-8 quality Gir/Rathi cows (₹4-9L)."
+      },
+      {
+        "phase": "Phase 2 (Months 18–36)",
+        "item": "Interiors, Airbnb Furnishing & Soft Landscaping",
+        "indicative_budget_lakhs": { "min": 8.0, "typical": 12.0, "max": 18.0 },
+        "notes": "Furniture, linen, inverter ACs, kitchen, outdoor pergola & lighting."
+      }
+    ],
+    "total_phase1_2_indicative_lakhs": { "min": 67.0, "typical": 95.0, "max": 132.0 }
+  },
+  "sources": [
+    "Rajasthan Stamp Act, 1998 & Rajasthan Finance Dept Notification F. 4(2)FD/Tax/2026-132 (11 Feb 2026) — 6% Male / 5% Sole Female, 13% Sec 3-A + 20% Sec 3-B surcharge, 1% registration (epanjiyan.rajasthan.gov.in).",
+    "Rajasthan Land Revenue Act, 1956 (Section 90-A) & Rural Areas Conversion Rules, 2007 (Rule 7).",
+    "Rajasthan Unified / Model Building Bye-Laws (2020 & May 2025 update) — Farmhouse 2,500 sq m min plot, 10% max ground coverage (capped 500 sq m), 9 m setbacks, G+1 (10 m) height.",
+    "WeatherSpark / Dabok Airport Udaipur Climatology — Summer/Monsoon W/SW prevailing wind (peak 83% W on June 1); Winter E (Dec-Jan) & N/NE (Feb).",
+    "RERC / AVVNL FY 2025-26 Tariff & Connection Schedule; MNRE PM Surya Ghar Muft Bijli Yojana (₹78,000 max residential rooftop subsidy for ≥3 kW).",
+    "MNRE National Biogas Programme / Deenbandhu & KVIC techno-economic benchmarks (25 kg fresh dung ≈ 1 m³ biogas/day ≈ 0.43 kg LPG).",
+    "Indicative 2025-2026 Udaipur market estimates for borewell drilling (₹95-155/ft rock slabs), precast vs local stone boundary walls, and house construction (₹1,800-2,600/sq ft)."
+  ]
+}

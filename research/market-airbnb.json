@@ -1,0 +1,1604 @@
+{
+  "metadata": {
+    "agent": "market-airbnb",
+    "as_of": "2025-2026",
+    "currency": "INR",
+    "area_units_sqft": {
+      "kachcha_bigha": 17424,
+      "pucca_bigha": 27225,
+      "acre": 43560,
+      "hectare": 107639
+    },
+    "buyer_constraints": {
+      "total_budget_inr": 15000000,
+      "land_budget_low_inr": 10000000,
+      "land_budget_high_inr": 11500000,
+      "target_plot_sweet_spot_sqft": [
+        25000,
+        35000
+      ],
+      "target_plot_acceptable_sqft": [
+        20000,
+        40000
+      ],
+      "target_rate_sqft_inr": [
+        300,
+        450
+      ],
+      "radius_km": [
+        15,
+        30
+      ],
+      "airbnb_model": "Integrated 2-3 guest bedroom homestay wing inside main family house"
+    },
+    "honesty_disclaimer": "Market rates are indicative 2025-2026 range estimates synthesized from portal benchmarks (99acres, RealEstateIndia, MagicBricks, Housing.com, 1acre.in, ListItNow) for farmhouse-grade (20k-40k sq ft) General-Khatedar plots with motorable approach. Exact government DLC rates MUST be verified by Khasra number on epanjiyan.rajasthan.gov.in before signing any agreement."
+  },
+  "dlc_and_stamp_duty_rajasthan_2026": {
+    "portal": "https://epanjiyan.rajasthan.gov.in",
+    "august_2026_revision_note": "Rajasthan revised DLC rates in 2026 (typically 5%-49% across zones depending on highway/urban proximity). Agricultural land DLC is quoted per hectare (or per bigha) and remains significantly below retail farmhouse market rates (typically 12%-30% of market rate), whereas converted/abadi/residential DLC is 45%-75% of market rate.",
+    "valuation_rule": "Stamp duty and registration are charged on the HIGHER of agreed sale consideration or DLC value (Rule 58, Rajasthan Stamp Rules).",
+    "stamp_duty_and_registration_2026": {
+      "male_or_joint_buyer_total_pct": 8.98,
+      "male_breakdown": "6% stamp duty + 33% surcharge on stamp duty (20% cow/infra cess + 13% surcharge = 1.98%) + 1% registration fee",
+      "sole_female_buyer_total_pct": 7.65,
+      "female_breakdown": "5% stamp duty + 33% surcharge on stamp duty (1.65%) + 1% registration fee",
+      "estimated_registry_cost_on_1_05cr_male_inr": 942900,
+      "estimated_registry_cost_on_1_05cr_female_inr": 803250
+    },
+    "kaya_kavita_ring_road_status": "PROPOSAL / DPR STAGE ONLY. NHAI floated an open consultancy tender (NHAI/E-148279, Nov 2025 – Jan 2026) for Detailed Project Report (DPR) preparation for a new Udaipur Bypass from Kavita (NH-76) to Kaya (NH-48). No construction tender awarded or land acquisition notification finalized as of 2026. Treat Kaya/Kavita/Balicha ring-road appreciation claims as speculative."
+  },
+  "corridor_land_benchmarks": [
+    {
+      "corridor_id": "north_nh58",
+      "corridor_name": "North (NH-58 / Nathdwara Corridor)",
+      "character": "Hill-Valley Scenic & Heritage Tourism Spine",
+      "villages": [
+        {
+          "name": "Kailashpuri / Eklingji",
+          "tehsil_district": "Badgaon / Girwa, Udaipur",
+          "distance_km_city_center": "21-23",
+          "low": 350,
+          "mid": 475,
+          "high": 650,
+          "dlc_agri_sqft_inr": "55-120",
+          "dlc_converted_sqft_inr": "220-420",
+          "dlc_pct_of_market": "15%-28% (agri) / 50%-75% (converted)",
+          "liquidity": "High",
+          "appreciation_5yr_cagr_est": "10%-14%",
+          "notes": "Prime resort & temple tourism node (Bagela Lake, Eklingji). NH-58 frontage exceeds ₹800-1,200/sq ft; interior hill-view farmhouse plots fit ₹350-650/sq ft. At mid rate (₹475), ₹1.00-1.15 Cr buys ~21,050-24,210 sq ft (tight for 25k-35k sweet spot unless negotiating near ₹350-400/sq ft).",
+          "rates": {
+            "sqft_inr": {
+              "low": 350,
+              "mid": 475,
+              "high": 650
+            },
+            "kachcha_bigha_inr": {
+              "low": 6098400,
+              "mid": 8276400,
+              "high": 11325600
+            },
+            "pucca_bigha_inr": {
+              "low": 9528750,
+              "mid": 12931875,
+              "high": 17696250
+            },
+            "acre_inr": {
+              "low": 15246000,
+              "mid": 20691000,
+              "high": 28314000
+            },
+            "achievable_sqft_at_1cr_to_1_15cr": {
+              "at_mid_rate_low_budget": 21053,
+              "at_mid_rate_high_budget": 24211,
+              "conservative_at_high_rate_1cr": 15385,
+              "upside_at_low_rate_1_15cr": 32857
+            }
+          }
+        },
+        {
+          "name": "Chirwa (Outer Valley)",
+          "tehsil_district": "Badgaon, Udaipur",
+          "distance_km_city_center": "16-19",
+          "low": 400,
+          "mid": 550,
+          "high": 750,
+          "dlc_agri_sqft_inr": "75-160",
+          "dlc_converted_sqft_inr": "280-520",
+          "dlc_pct_of_market": "18%-30% (agri) / 55%-75% (converted)",
+          "liquidity": "High",
+          "appreciation_5yr_cagr_est": "11%-15%",
+          "notes": "Just beyond Chirwa Tunnel; fastest city access on NH-58. High demand from city commuters & boutique resorts pushes rates above the ₹300-450/sq ft sweet spot; only interior/sloping pockets approach ₹400/sq ft.",
+          "rates": {
+            "sqft_inr": {
+              "low": 400,
+              "mid": 550,
+              "high": 750
+            },
+            "kachcha_bigha_inr": {
+              "low": 6969600,
+              "mid": 9583200,
+              "high": 13068000
+            },
+            "pucca_bigha_inr": {
+              "low": 10890000,
+              "mid": 14973750,
+              "high": 20418750
+            },
+            "acre_inr": {
+              "low": 17424000,
+              "mid": 23958000,
+              "high": 32670000
+            },
+            "achievable_sqft_at_1cr_to_1_15cr": {
+              "at_mid_rate_low_budget": 18182,
+              "at_mid_rate_high_budget": 20909,
+              "conservative_at_high_rate_1cr": 13333,
+              "upside_at_low_rate_1_15cr": 28750
+            }
+          }
+        },
+        {
+          "name": "Delwara",
+          "tehsil_district": "Delwara / Nathdwara, Rajsamand (Udaipur border)",
+          "distance_km_city_center": "26-29",
+          "low": 280,
+          "mid": 380,
+          "high": 520,
+          "dlc_agri_sqft_inr": "40-95",
+          "dlc_converted_sqft_inr": "160-320",
+          "dlc_pct_of_market": "15%-25% (agri) / 45%-65% (converted)",
+          "liquidity": "Medium-High",
+          "appreciation_5yr_cagr_est": "10%-14%",
+          "notes": "Anchored by RAAS Devigarh & luxury hospitality spill-over. Crosses into Rajsamand district (verify Rajsamand e-Panjiyan DLC). Hits the ₹300-450/sq ft sweet spot cleanly: ₹1.00-1.15 Cr buys ~26,300-30,260 sq ft at mid rate.",
+          "rates": {
+            "sqft_inr": {
+              "low": 280,
+              "mid": 380,
+              "high": 520
+            },
+            "kachcha_bigha_inr": {
+              "low": 4878720,
+              "mid": 6621120,
+              "high": 9060480
+            },
+            "pucca_bigha_inr": {
+              "low": 7623000,
+              "mid": 10345500,
+              "high": 14157000
+            },
+            "acre_inr": {
+              "low": 12196800,
+              "mid": 16552800,
+              "high": 22651200
+            },
+            "achievable_sqft_at_1cr_to_1_15cr": {
+              "at_mid_rate_low_budget": 26316,
+              "at_mid_rate_high_budget": 30263,
+              "conservative_at_high_rate_1cr": 19231,
+              "upside_at_low_rate_1_15cr": 41071
+            }
+          }
+        },
+        {
+          "name": "Lakhawali / Kavita",
+          "tehsil_district": "Badgaon, Udaipur",
+          "distance_km_city_center": "14-18",
+          "low": 350,
+          "mid": 460,
+          "high": 650,
+          "dlc_agri_sqft_inr": "65-140",
+          "dlc_converted_sqft_inr": "240-450",
+          "dlc_pct_of_market": "18%-30% (agri) / 55%-75% (converted)",
+          "liquidity": "High",
+          "appreciation_5yr_cagr_est": "10%-15% (speculative upside)",
+          "notes": "Lake-proximity (Lakhawali Lake) + Kavita is the proposed northern terminus of the Kaya-Kavita Ring Road (NHAI DPR tender floated Nov 2025/Jan 2026; NO construction tender awarded as of 2026 — speculative premium already partially priced in).",
+          "rates": {
+            "sqft_inr": {
+              "low": 350,
+              "mid": 460,
+              "high": 650
+            },
+            "kachcha_bigha_inr": {
+              "low": 6098400,
+              "mid": 8015040,
+              "high": 11325600
+            },
+            "pucca_bigha_inr": {
+              "low": 9528750,
+              "mid": 12523500,
+              "high": 17696250
+            },
+            "acre_inr": {
+              "low": 15246000,
+              "mid": 20037600,
+              "high": 28314000
+            },
+            "achievable_sqft_at_1cr_to_1_15cr": {
+              "at_mid_rate_low_budget": 21739,
+              "at_mid_rate_high_budget": 25000,
+              "conservative_at_high_rate_1cr": 15385,
+              "upside_at_low_rate_1_15cr": 32857
+            }
+          }
+        }
+      ]
+    },
+    {
+      "corridor_id": "nw_west_outer",
+      "corridor_name": "NW / West-Outer (NH-27 Gogunda & SH-50 Jhadol / Alsigarh)",
+      "character": "Hill-Valley Scenic, Retreat & Emerging Farmhouse Belt",
+      "villages": [
+        {
+          "name": "Iswal",
+          "tehsil_district": "Badgaon, Udaipur",
+          "distance_km_city_center": "20-23",
+          "low": 280,
+          "mid": 370,
+          "high": 480,
+          "dlc_agri_sqft_inr": "45-100",
+          "dlc_converted_sqft_inr": "180-340",
+          "dlc_pct_of_market": "15%-27% (agri) / 50%-70% (converted)",
+          "liquidity": "High",
+          "appreciation_5yr_cagr_est": "11%-15%",
+          "notes": "Sweet-spot leader on 4-lane NH-27. Bulk 20-100 bigha tracts list at ₹75-150/sq ft, while 1.5-2 bigha farmhouse-ready plots with road/power trade at ₹280-480/sq ft (e.g., 2 bigha listings ~₹1.30 Cr / ₹373/sq ft). ₹1.00-1.15 Cr buys ~27,000-31,080 sq ft at mid rate.",
+          "rates": {
+            "sqft_inr": {
+              "low": 280,
+              "mid": 370,
+              "high": 480
+            },
+            "kachcha_bigha_inr": {
+              "low": 4878720,
+              "mid": 6446880,
+              "high": 8363520
+            },
+            "pucca_bigha_inr": {
+              "low": 7623000,
+              "mid": 10073250,
+              "high": 13068000
+            },
+            "acre_inr": {
+              "low": 12196800,
+              "mid": 16117200,
+              "high": 20908800
+            },
+            "achievable_sqft_at_1cr_to_1_15cr": {
+              "at_mid_rate_low_budget": 27027,
+              "at_mid_rate_high_budget": 31081,
+              "conservative_at_high_rate_1cr": 20833,
+              "upside_at_low_rate_1_15cr": 41071
+            }
+          }
+        },
+        {
+          "name": "Ghasiyar",
+          "tehsil_district": "Badgaon, Udaipur",
+          "distance_km_city_center": "22-25",
+          "low": 220,
+          "mid": 310,
+          "high": 420,
+          "dlc_agri_sqft_inr": "30-75",
+          "dlc_converted_sqft_inr": "140-260",
+          "dlc_pct_of_market": "14%-25% (agri) / 45%-65% (converted)",
+          "liquidity": "Medium",
+          "appreciation_5yr_cagr_est": "9%-13%",
+          "notes": "Scenic hill-cradled pocket off NH-27 near Shri Nathji Ghasiyar temple. Quieter than Iswal highway belt; ₹1.00-1.15 Cr yields ~32,260-37,100 sq ft at mid rate.",
+          "rates": {
+            "sqft_inr": {
+              "low": 220,
+              "mid": 310,
+              "high": 420
+            },
+            "kachcha_bigha_inr": {
+              "low": 3833280,
+              "mid": 5401440,
+              "high": 7318080
+            },
+            "pucca_bigha_inr": {
+              "low": 5989500,
+              "mid": 8439750,
+              "high": 11434500
+            },
+            "acre_inr": {
+              "low": 9583200,
+              "mid": 13503600,
+              "high": 18295200
+            },
+            "achievable_sqft_at_1cr_to_1_15cr": {
+              "at_mid_rate_low_budget": 32258,
+              "at_mid_rate_high_budget": 37097,
+              "conservative_at_high_rate_1cr": 23810,
+              "upside_at_low_rate_1_15cr": 52273
+            }
+          }
+        },
+        {
+          "name": "Loshing",
+          "tehsil_district": "Badgaon, Udaipur",
+          "distance_km_city_center": "23-26",
+          "low": 200,
+          "mid": 290,
+          "high": 390,
+          "dlc_agri_sqft_inr": "28-70",
+          "dlc_converted_sqft_inr": "120-230",
+          "dlc_pct_of_market": "14%-24% (agri) / 42%-60% (converted)",
+          "liquidity": "Medium",
+          "appreciation_5yr_cagr_est": "9%-12%",
+          "notes": "Agricultural-valley pocket off NH-27. Good value for larger 34,000-40,000 sq ft homesteads; verify approach road width and water table.",
+          "rates": {
+            "sqft_inr": {
+              "low": 200,
+              "mid": 290,
+              "high": 390
+            },
+            "kachcha_bigha_inr": {
+              "low": 3484800,
+              "mid": 5052960,
+              "high": 6795360
+            },
+            "pucca_bigha_inr": {
+              "low": 5445000,
+              "mid": 7895250,
+              "high": 10617750
+            },
+            "acre_inr": {
+              "low": 8712000,
+              "mid": 12632400,
+              "high": 16988400
+            },
+            "achievable_sqft_at_1cr_to_1_15cr": {
+              "at_mid_rate_low_budget": 34483,
+              "at_mid_rate_high_budget": 39655,
+              "conservative_at_high_rate_1cr": 25641,
+              "upside_at_low_rate_1_15cr": 57500
+            }
+          }
+        },
+        {
+          "name": "Kathar / Majawad",
+          "tehsil_district": "Gogunda / Badgaon, Udaipur",
+          "distance_km_city_center": "27-32",
+          "low": 150,
+          "mid": 230,
+          "high": 330,
+          "dlc_agri_sqft_inr": "20-55",
+          "dlc_converted_sqft_inr": "95-190",
+          "dlc_pct_of_market": "13%-24% (agri) / 40%-60% (converted)",
+          "liquidity": "Low-Medium",
+          "appreciation_5yr_cagr_est": "8%-11%",
+          "notes": "Outer edge of 30 km radius. Strong value for 1+ acre (~43,560+ sq ft) retreats, but longer daily school/hospital commute for Years 2-5 full-time living.",
+          "rates": {
+            "sqft_inr": {
+              "low": 150,
+              "mid": 230,
+              "high": 330
+            },
+            "kachcha_bigha_inr": {
+              "low": 2613600,
+              "mid": 4007520,
+              "high": 5749920
+            },
+            "pucca_bigha_inr": {
+              "low": 4083750,
+              "mid": 6261750,
+              "high": 8984250
+            },
+            "acre_inr": {
+              "low": 6534000,
+              "mid": 10018800,
+              "high": 14374800
+            },
+            "achievable_sqft_at_1cr_to_1_15cr": {
+              "at_mid_rate_low_budget": 43478,
+              "at_mid_rate_high_budget": 50000,
+              "conservative_at_high_rate_1cr": 30303,
+              "upside_at_low_rate_1_15cr": 76667
+            }
+          }
+        },
+        {
+          "name": "Alsigarh",
+          "tehsil_district": "Girwa, Udaipur",
+          "distance_km_city_center": "24-28",
+          "low": 320,
+          "mid": 420,
+          "high": 560,
+          "dlc_agri_sqft_inr": "35-85",
+          "dlc_converted_sqft_inr": "160-320",
+          "dlc_pct_of_market": "12%-22% (agri) / 40%-60% (converted)",
+          "liquidity": "Medium-High (hospitality)",
+          "appreciation_5yr_cagr_est": "10%-14%",
+          "notes": "Most dramatic Aravalli valley & dam scenery (active boutique resorts; resort parcels list ~₹440/sq ft). Warning: winding hilly approach road, lower fiber/medical proximity, and strict Section 42B (SC/ST land) & forest-boundary checks mandatory.",
+          "rates": {
+            "sqft_inr": {
+              "low": 320,
+              "mid": 420,
+              "high": 560
+            },
+            "kachcha_bigha_inr": {
+              "low": 5575680,
+              "mid": 7318080,
+              "high": 9757440
+            },
+            "pucca_bigha_inr": {
+              "low": 8712000,
+              "mid": 11434500,
+              "high": 15246000
+            },
+            "acre_inr": {
+              "low": 13939200,
+              "mid": 18295200,
+              "high": 24393600
+            },
+            "achievable_sqft_at_1cr_to_1_15cr": {
+              "at_mid_rate_low_budget": 23810,
+              "at_mid_rate_high_budget": 27381,
+              "conservative_at_high_rate_1cr": 17857,
+              "upside_at_low_rate_1_15cr": 35938
+            }
+          }
+        },
+        {
+          "name": "Popalti",
+          "tehsil_district": "Girwa, Udaipur",
+          "distance_km_city_center": "20-24",
+          "low": 220,
+          "mid": 310,
+          "high": 420,
+          "dlc_agri_sqft_inr": "28-68",
+          "dlc_converted_sqft_inr": "130-250",
+          "dlc_pct_of_market": "13%-22% (agri) / 42%-60% (converted)",
+          "liquidity": "Medium",
+          "appreciation_5yr_cagr_est": "9%-12%",
+          "notes": "Scenic SH-50 Jhadol corridor pocket, closer to city than Alsigarh with gentler access. Verify non-ST General Khatedar title and UDA/forest buffers.",
+          "rates": {
+            "sqft_inr": {
+              "low": 220,
+              "mid": 310,
+              "high": 420
+            },
+            "kachcha_bigha_inr": {
+              "low": 3833280,
+              "mid": 5401440,
+              "high": 7318080
+            },
+            "pucca_bigha_inr": {
+              "low": 5989500,
+              "mid": 8439750,
+              "high": 11434500
+            },
+            "acre_inr": {
+              "low": 9583200,
+              "mid": 13503600,
+              "high": 18295200
+            },
+            "achievable_sqft_at_1cr_to_1_15cr": {
+              "at_mid_rate_low_budget": 32258,
+              "at_mid_rate_high_budget": 37097,
+              "conservative_at_high_rate_1cr": 23810,
+              "upside_at_low_rate_1_15cr": 52273
+            }
+          }
+        },
+        {
+          "name": "Pai",
+          "tehsil_district": "Girwa, Udaipur",
+          "distance_km_city_center": "25-29",
+          "low": 160,
+          "mid": 240,
+          "high": 340,
+          "dlc_agri_sqft_inr": "20-55",
+          "dlc_converted_sqft_inr": "100-190",
+          "dlc_pct_of_market": "12%-23% (agri) / 40%-58% (converted)",
+          "liquidity": "Low-Medium",
+          "appreciation_5yr_cagr_est": "7%-10%",
+          "notes": "Deep green Aravalli valley on Jhadol Road; affordable for 40,000+ sq ft, but tribal/ST land prevalence is high (Section 42B restricts non-ST purchase) and daily school/hospital commute is weakest.",
+          "rates": {
+            "sqft_inr": {
+              "low": 160,
+              "mid": 240,
+              "high": 340
+            },
+            "kachcha_bigha_inr": {
+              "low": 2787840,
+              "mid": 4181760,
+              "high": 5924160
+            },
+            "pucca_bigha_inr": {
+              "low": 4356000,
+              "mid": 6534000,
+              "high": 9256500
+            },
+            "acre_inr": {
+              "low": 6969600,
+              "mid": 10454400,
+              "high": 14810400
+            },
+            "achievable_sqft_at_1cr_to_1_15cr": {
+              "at_mid_rate_low_budget": 41667,
+              "at_mid_rate_high_budget": 47917,
+              "conservative_at_high_rate_1cr": 29412,
+              "upside_at_low_rate_1_15cr": 71875
+            }
+          }
+        }
+      ]
+    },
+    {
+      "corridor_id": "south_sw",
+      "corridor_name": "South / SW (NH-48 Ahmedabad & SH-32 Salumber Corridors)",
+      "character": "Highway-Connected Mixed Valley & Speculative Growth Fringe",
+      "villages": [
+        {
+          "name": "Kaya",
+          "tehsil_district": "Girwa, Udaipur",
+          "distance_km_city_center": "17-20",
+          "low": 340,
+          "mid": 450,
+          "high": 620,
+          "dlc_agri_sqft_inr": "60-135",
+          "dlc_converted_sqft_inr": "240-440",
+          "dlc_pct_of_market": "18%-30% (agri) / 55%-72% (converted)",
+          "liquidity": "High",
+          "appreciation_5yr_cagr_est": "10%-14% (speculative ring-road)",
+          "notes": "Direct 6-lane NH-48 access & closest to Geetanjali Hospital (15-20 min). Southern terminus of proposed Kaya-Kavita Ring Road (DPR stage only, NOT awarded — treat ring-road upside as speculative).",
+          "rates": {
+            "sqft_inr": {
+              "low": 340,
+              "mid": 450,
+              "high": 620
+            },
+            "kachcha_bigha_inr": {
+              "low": 5924160,
+              "mid": 7840800,
+              "high": 10802880
+            },
+            "pucca_bigha_inr": {
+              "low": 9256500,
+              "mid": 12251250,
+              "high": 16879500
+            },
+            "acre_inr": {
+              "low": 14810400,
+              "mid": 19602000,
+              "high": 27007200
+            },
+            "achievable_sqft_at_1cr_to_1_15cr": {
+              "at_mid_rate_low_budget": 22222,
+              "at_mid_rate_high_budget": 25556,
+              "conservative_at_high_rate_1cr": 16129,
+              "upside_at_low_rate_1_15cr": 33824
+            }
+          }
+        },
+        {
+          "name": "Barapal",
+          "tehsil_district": "Girwa, Udaipur",
+          "distance_km_city_center": "22-25",
+          "low": 260,
+          "mid": 350,
+          "high": 460,
+          "dlc_agri_sqft_inr": "40-95",
+          "dlc_converted_sqft_inr": "180-320",
+          "dlc_pct_of_market": "15%-27% (agri) / 50%-70% (converted)",
+          "liquidity": "Medium-High",
+          "appreciation_5yr_cagr_est": "9%-13%",
+          "notes": "Active 2026 resale listings around ₹350/sq ft for 40,000 sq ft converted/farmhouse plots. Strong NH-48 connectivity, quick Geetanjali Hospital access, and fits 28,500-32,850 sq ft at mid rate.",
+          "rates": {
+            "sqft_inr": {
+              "low": 260,
+              "mid": 350,
+              "high": 460
+            },
+            "kachcha_bigha_inr": {
+              "low": 4530240,
+              "mid": 6098400,
+              "high": 8015040
+            },
+            "pucca_bigha_inr": {
+              "low": 7078500,
+              "mid": 9528750,
+              "high": 12523500
+            },
+            "acre_inr": {
+              "low": 11325600,
+              "mid": 15246000,
+              "high": 20037600
+            },
+            "achievable_sqft_at_1cr_to_1_15cr": {
+              "at_mid_rate_low_budget": 28571,
+              "at_mid_rate_high_budget": 32857,
+              "conservative_at_high_rate_1cr": 21739,
+              "upside_at_low_rate_1_15cr": 44231
+            }
+          }
+        },
+        {
+          "name": "Paduna",
+          "tehsil_district": "Girwa, Udaipur",
+          "distance_km_city_center": "25-28",
+          "low": 200,
+          "mid": 280,
+          "high": 380,
+          "dlc_agri_sqft_inr": "30-70",
+          "dlc_converted_sqft_inr": "130-240",
+          "dlc_pct_of_market": "14%-25% (agri) / 45%-65% (converted)",
+          "liquidity": "Medium",
+          "appreciation_5yr_cagr_est": "8%-12%",
+          "notes": "Beyond Paduna toll plaza on NH-48 (factor daily toll cost if commuting!). Lower entry rate lets ₹1.00-1.15 Cr buy 35,700-41,070 sq ft.",
+          "rates": {
+            "sqft_inr": {
+              "low": 200,
+              "mid": 280,
+              "high": 380
+            },
+            "kachcha_bigha_inr": {
+              "low": 3484800,
+              "mid": 4878720,
+              "high": 6621120
+            },
+            "pucca_bigha_inr": {
+              "low": 5445000,
+              "mid": 7623000,
+              "high": 10345500
+            },
+            "acre_inr": {
+              "low": 8712000,
+              "mid": 12196800,
+              "high": 16552800
+            },
+            "achievable_sqft_at_1cr_to_1_15cr": {
+              "at_mid_rate_low_budget": 35714,
+              "at_mid_rate_high_budget": 41071,
+              "conservative_at_high_rate_1cr": 26316,
+              "upside_at_low_rate_1_15cr": 57500
+            }
+          }
+        },
+        {
+          "name": "Tidi",
+          "tehsil_district": "Girwa / Sarada border, Udaipur",
+          "distance_km_city_center": "28-32",
+          "low": 160,
+          "mid": 240,
+          "high": 340,
+          "dlc_agri_sqft_inr": "22-58",
+          "dlc_converted_sqft_inr": "100-190",
+          "dlc_pct_of_market": "13%-24% (agri) / 42%-60% (converted)",
+          "liquidity": "Low-Medium",
+          "appreciation_5yr_cagr_est": "8%-11%",
+          "notes": "Near Tidi Dam; scenic water-adjacent pockets exist, though outer edge of 30 km radius and beyond Paduna toll. Check ST/tribal title restrictions.",
+          "rates": {
+            "sqft_inr": {
+              "low": 160,
+              "mid": 240,
+              "high": 340
+            },
+            "kachcha_bigha_inr": {
+              "low": 2787840,
+              "mid": 4181760,
+              "high": 5924160
+            },
+            "pucca_bigha_inr": {
+              "low": 4356000,
+              "mid": 6534000,
+              "high": 9256500
+            },
+            "acre_inr": {
+              "low": 6969600,
+              "mid": 10454400,
+              "high": 14810400
+            },
+            "achievable_sqft_at_1cr_to_1_15cr": {
+              "at_mid_rate_low_budget": 41667,
+              "at_mid_rate_high_budget": 47917,
+              "conservative_at_high_rate_1cr": 29412,
+              "upside_at_low_rate_1_15cr": 71875
+            }
+          }
+        },
+        {
+          "name": "Keora / Kewda",
+          "tehsil_district": "Girwa, Udaipur",
+          "distance_km_city_center": "22-26",
+          "low": 170,
+          "mid": 250,
+          "high": 350,
+          "dlc_agri_sqft_inr": "24-60",
+          "dlc_converted_sqft_inr": "110-210",
+          "dlc_pct_of_market": "14%-24% (agri) / 44%-62% (converted)",
+          "liquidity": "Low-Medium",
+          "appreciation_5yr_cagr_est": "8%-11%",
+          "notes": "Forested Keora Ki Nal pass on SH-32 Salumber Road. Lush monsoon greenery & value pricing, but check forest/eco-sensitive boundaries and narrower ghat commute.",
+          "rates": {
+            "sqft_inr": {
+              "low": 170,
+              "mid": 250,
+              "high": 350
+            },
+            "kachcha_bigha_inr": {
+              "low": 2962080,
+              "mid": 4356000,
+              "high": 6098400
+            },
+            "pucca_bigha_inr": {
+              "low": 4628250,
+              "mid": 6806250,
+              "high": 9528750
+            },
+            "acre_inr": {
+              "low": 7405200,
+              "mid": 10890000,
+              "high": 15246000
+            },
+            "achievable_sqft_at_1cr_to_1_15cr": {
+              "at_mid_rate_low_budget": 40000,
+              "at_mid_rate_high_budget": 46000,
+              "conservative_at_high_rate_1cr": 28571,
+              "upside_at_low_rate_1_15cr": 67647
+            }
+          }
+        },
+        {
+          "name": "Umarda (Outer)",
+          "tehsil_district": "Girwa, Udaipur",
+          "distance_km_city_center": "15-19",
+          "low": 320,
+          "mid": 430,
+          "high": 600,
+          "dlc_agri_sqft_inr": "60-130",
+          "dlc_converted_sqft_inr": "230-420",
+          "dlc_pct_of_market": "18%-30% (agri) / 55%-70% (converted)",
+          "liquidity": "High",
+          "appreciation_5yr_cagr_est": "10%-14%",
+          "notes": "Near PIMS Medical College & Umarda Growth Centre (MP 2031). Small SDO-converted plots list ₹900-1,000/sq ft; larger 14k-35k sq ft outer tracts trade ₹320-500/sq ft. Verify UDA Umarda Growth Centre zoning rules.",
+          "rates": {
+            "sqft_inr": {
+              "low": 320,
+              "mid": 430,
+              "high": 600
+            },
+            "kachcha_bigha_inr": {
+              "low": 5575680,
+              "mid": 7492320,
+              "high": 10454400
+            },
+            "pucca_bigha_inr": {
+              "low": 8712000,
+              "mid": 11706750,
+              "high": 16335000
+            },
+            "acre_inr": {
+              "low": 13939200,
+              "mid": 18730800,
+              "high": 26136000
+            },
+            "achievable_sqft_at_1cr_to_1_15cr": {
+              "at_mid_rate_low_budget": 23256,
+              "at_mid_rate_high_budget": 26744,
+              "conservative_at_high_rate_1cr": 16667,
+              "upside_at_low_rate_1_15cr": 35938
+            }
+          }
+        }
+      ]
+    },
+    {
+      "corridor_id": "east_ne_clean",
+      "corridor_name": "East / NE-Clean (Airport / Mavli / Chittorgarh — Excl. Debari, Madri, Kaladwas)",
+      "character": "Fertile-Flat Agricultural Plains & High-Yield Farming Belt",
+      "villages": [
+        {
+          "name": "Khemli",
+          "tehsil_district": "Mavli, Udaipur",
+          "distance_km_city_center": "24-28",
+          "low": 180,
+          "mid": 240,
+          "high": 320,
+          "dlc_agri_sqft_inr": "25-60",
+          "dlc_converted_sqft_inr": "115-210",
+          "dlc_pct_of_market": "14%-25% (agri) / 48%-65% (converted)",
+          "liquidity": "Medium",
+          "appreciation_5yr_cagr_est": "8%-11%",
+          "notes": "Fertile flat loam, railhead (Khemli station), 15-20 min to Dabok Airport. Bulk 15+ bigha agri lists ~₹75-120/sq ft; 1.5-2.5 bigha road-touch farm plots trade ₹180-320/sq ft (₹1.00-1.15 Cr buys ~41,670-47,920 sq ft — ~1 acre!).",
+          "rates": {
+            "sqft_inr": {
+              "low": 180,
+              "mid": 240,
+              "high": 320
+            },
+            "kachcha_bigha_inr": {
+              "low": 3136320,
+              "mid": 4181760,
+              "high": 5575680
+            },
+            "pucca_bigha_inr": {
+              "low": 4900500,
+              "mid": 6534000,
+              "high": 8712000
+            },
+            "acre_inr": {
+              "low": 7840800,
+              "mid": 10454400,
+              "high": 13939200
+            },
+            "achievable_sqft_at_1cr_to_1_15cr": {
+              "at_mid_rate_low_budget": 41667,
+              "at_mid_rate_high_budget": 47917,
+              "conservative_at_high_rate_1cr": 31250,
+              "upside_at_low_rate_1_15cr": 63889
+            }
+          }
+        },
+        {
+          "name": "Ghasa",
+          "tehsil_district": "Mavli, Udaipur",
+          "distance_km_city_center": "26-30",
+          "low": 150,
+          "mid": 210,
+          "high": 280,
+          "dlc_agri_sqft_inr": "20-50",
+          "dlc_converted_sqft_inr": "95-180",
+          "dlc_pct_of_market": "13%-24% (agri) / 45%-64% (converted)",
+          "liquidity": "Low-Medium",
+          "appreciation_5yr_cagr_est": "7%-10%",
+          "notes": "Classic fertile Mewar plain (Manduthal/Ghasa Road). Excellent for cow-fodder & orchard productivity, weak scenic/Airbnb pull.",
+          "rates": {
+            "sqft_inr": {
+              "low": 150,
+              "mid": 210,
+              "high": 280
+            },
+            "kachcha_bigha_inr": {
+              "low": 2613600,
+              "mid": 3659040,
+              "high": 4878720
+            },
+            "pucca_bigha_inr": {
+              "low": 4083750,
+              "mid": 5717250,
+              "high": 7623000
+            },
+            "acre_inr": {
+              "low": 6534000,
+              "mid": 9147600,
+              "high": 12196800
+            },
+            "achievable_sqft_at_1cr_to_1_15cr": {
+              "at_mid_rate_low_budget": 47619,
+              "at_mid_rate_high_budget": 54762,
+              "conservative_at_high_rate_1cr": 35714,
+              "upside_at_low_rate_1_15cr": 76667
+            }
+          }
+        },
+        {
+          "name": "Palana / Mavli Periphery",
+          "tehsil_district": "Mavli, Udaipur",
+          "distance_km_city_center": "28-34",
+          "low": 130,
+          "mid": 185,
+          "high": 260,
+          "dlc_agri_sqft_inr": "18-45",
+          "dlc_converted_sqft_inr": "85-165",
+          "dlc_pct_of_market": "13%-24% (agri) / 45%-63% (converted)",
+          "liquidity": "Low-Medium",
+          "appreciation_5yr_cagr_est": "7%-10%",
+          "notes": "Deep agricultural value (1+ acre easily under ₹1 Cr), but 40-50 min to city schools/hospitals and minimal tourist Airbnb demand.",
+          "rates": {
+            "sqft_inr": {
+              "low": 130,
+              "mid": 185,
+              "high": 260
+            },
+            "kachcha_bigha_inr": {
+              "low": 2265120,
+              "mid": 3223440,
+              "high": 4530240
+            },
+            "pucca_bigha_inr": {
+              "low": 3539250,
+              "mid": 5036625,
+              "high": 7078500
+            },
+            "acre_inr": {
+              "low": 5662800,
+              "mid": 8058600,
+              "high": 11325600
+            },
+            "achievable_sqft_at_1cr_to_1_15cr": {
+              "at_mid_rate_low_budget": 54054,
+              "at_mid_rate_high_budget": 62162,
+              "conservative_at_high_rate_1cr": 38462,
+              "upside_at_low_rate_1_15cr": 88462
+            }
+          }
+        },
+        {
+          "name": "Bhatewar",
+          "tehsil_district": "Vallabhnagar, Udaipur",
+          "distance_km_city_center": "26-30",
+          "low": 180,
+          "mid": 250,
+          "high": 350,
+          "dlc_agri_sqft_inr": "28-65",
+          "dlc_converted_sqft_inr": "125-230",
+          "dlc_pct_of_market": "15%-26% (agri) / 50%-66% (converted)",
+          "liquidity": "Medium-High",
+          "appreciation_5yr_cagr_est": "9%-12%",
+          "notes": "On NH-48/NH-27 Chittorgarh Highway (~12-15 min east of Airport). Bulk 6-15 bigha agri lists ₹92-200/sq ft; highway-front commercial reaches ₹1,000-1,250/sq ft; clean interior/link-road farmhouse plots fit ₹180-350/sq ft.",
+          "rates": {
+            "sqft_inr": {
+              "low": 180,
+              "mid": 250,
+              "high": 350
+            },
+            "kachcha_bigha_inr": {
+              "low": 3136320,
+              "mid": 4356000,
+              "high": 6098400
+            },
+            "pucca_bigha_inr": {
+              "low": 4900500,
+              "mid": 6806250,
+              "high": 9528750
+            },
+            "acre_inr": {
+              "low": 7840800,
+              "mid": 10890000,
+              "high": 15246000
+            },
+            "achievable_sqft_at_1cr_to_1_15cr": {
+              "at_mid_rate_low_budget": 40000,
+              "at_mid_rate_high_budget": 46000,
+              "conservative_at_high_rate_1cr": 28571,
+              "upside_at_low_rate_1_15cr": 63889
+            }
+          }
+        },
+        {
+          "name": "Sakroda",
+          "tehsil_district": "Girwa, Udaipur",
+          "distance_km_city_center": "19-23",
+          "low": 170,
+          "mid": 235,
+          "high": 320,
+          "dlc_agri_sqft_inr": "25-60",
+          "dlc_converted_sqft_inr": "115-210",
+          "dlc_pct_of_market": "14%-25% (agri) / 48%-66% (converted)",
+          "liquidity": "Medium",
+          "appreciation_5yr_cagr_est": "9%-12%",
+          "notes": "Clean east-southeast pocket (~15-20 min to Airport & Pratap Nagar). Raw interior 2-bigha listings appear near ₹92-120/sq ft; road-ready farmhouse plots ₹170-320/sq ft.",
+          "rates": {
+            "sqft_inr": {
+              "low": 170,
+              "mid": 235,
+              "high": 320
+            },
+            "kachcha_bigha_inr": {
+              "low": 2962080,
+              "mid": 4094640,
+              "high": 5575680
+            },
+            "pucca_bigha_inr": {
+              "low": 4628250,
+              "mid": 6397875,
+              "high": 8712000
+            },
+            "acre_inr": {
+              "low": 7405200,
+              "mid": 10236600,
+              "high": 13939200
+            },
+            "achievable_sqft_at_1cr_to_1_15cr": {
+              "at_mid_rate_low_budget": 42553,
+              "at_mid_rate_high_budget": 48936,
+              "conservative_at_high_rate_1cr": 31250,
+              "upside_at_low_rate_1_15cr": 67647
+            }
+          }
+        },
+        {
+          "name": "Kurabad",
+          "tehsil_district": "Kurabad (Girwa), Udaipur",
+          "distance_km_city_center": "24-28",
+          "low": 150,
+          "mid": 215,
+          "high": 290,
+          "dlc_agri_sqft_inr": "22-52",
+          "dlc_converted_sqft_inr": "100-185",
+          "dlc_pct_of_market": "14%-24% (agri) / 46%-64% (converted)",
+          "liquidity": "Low-Medium",
+          "appreciation_5yr_cagr_est": "7%-10%",
+          "notes": "Fertile agri-village belt with affordable pricing (bulk 80 bigha lists ~₹126/sq ft; smaller farmhouse plots ₹150-290/sq ft). Quiet rural living; weak Airbnb ADR.",
+          "rates": {
+            "sqft_inr": {
+              "low": 150,
+              "mid": 215,
+              "high": 290
+            },
+            "kachcha_bigha_inr": {
+              "low": 2613600,
+              "mid": 3746160,
+              "high": 5052960
+            },
+            "pucca_bigha_inr": {
+              "low": 4083750,
+              "mid": 5853375,
+              "high": 7895250
+            },
+            "acre_inr": {
+              "low": 6534000,
+              "mid": 9365400,
+              "high": 12632400
+            },
+            "achievable_sqft_at_1cr_to_1_15cr": {
+              "at_mid_rate_low_budget": 46512,
+              "at_mid_rate_high_budget": 53488,
+              "conservative_at_high_rate_1cr": 34483,
+              "upside_at_low_rate_1_15cr": 76667
+            }
+          }
+        },
+        {
+          "name": "Dabok (Outer Clean Pockets)",
+          "tehsil_district": "Mavli / Girwa, Udaipur",
+          "distance_km_city_center": "20-24",
+          "low": 260,
+          "mid": 350,
+          "high": 480,
+          "dlc_agri_sqft_inr": "48-110",
+          "dlc_converted_sqft_inr": "190-350",
+          "dlc_pct_of_market": "18%-30% (agri) / 54%-73% (converted)",
+          "liquidity": "High",
+          "appreciation_5yr_cagr_est": "10%-13%",
+          "notes": "Airport-adjacent convenience (5-12 min to Maharana Pratap Airport). Strictly select clean outer pockets away from Debari/Gudli industrial zone & runway flight-path noise. Note Umarda Growth Centre DCRs apply to parts of Dabok.",
+          "rates": {
+            "sqft_inr": {
+              "low": 260,
+              "mid": 350,
+              "high": 480
+            },
+            "kachcha_bigha_inr": {
+              "low": 4530240,
+              "mid": 6098400,
+              "high": 8363520
+            },
+            "pucca_bigha_inr": {
+              "low": 7078500,
+              "mid": 9528750,
+              "high": 13068000
+            },
+            "acre_inr": {
+              "low": 11325600,
+              "mid": 15246000,
+              "high": 20908800
+            },
+            "achievable_sqft_at_1cr_to_1_15cr": {
+              "at_mid_rate_low_budget": 28571,
+              "at_mid_rate_high_budget": 32857,
+              "conservative_at_high_rate_1cr": 20833,
+              "upside_at_low_rate_1_15cr": 44231
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "airbnb_market_benchmarks_udaipur_2026": {
+    "airroi_12m_to_oct_2026": {
+      "active_listings": 908,
+      "yoy_listing_growth_pct": 64,
+      "yoy_avg_revenue_change_pct": -9,
+      "avg_annual_gross_revenue_inr": 374773,
+      "avg_adr_inr": 8029,
+      "median_adr_inr": 4935,
+      "top_25pct_adr_inr": 9270,
+      "top_10pct_adr_inr": 17000,
+      "bottom_25pct_adr_inr": 2965,
+      "avg_occupancy_pct": 24,
+      "monthly_adr_samples_inr": {
+        "Oct_2025": 8549,
+        "Nov_2025": 8472,
+        "Dec_2025": 8955,
+        "Jan_2026": 8642,
+        "Feb_2026": 8430,
+        "Mar_2026": 8219,
+        "Apr_2026": 7933,
+        "May_2026": 7865,
+        "Jun_2026": 7290,
+        "Jul_Sep_low": 7450
+      },
+      "source_url": "https://www.airroi.com/airbnb-data/india/rajasthan/udaipur"
+    },
+    "airdna_nov_2026": {
+      "active_listings": 2073,
+      "avg_annual_gross_revenue_usd": 8800,
+      "avg_adr_usd": 75,
+      "avg_occupancy_pct": 34,
+      "revpar_usd": 26,
+      "source_url": "https://www.airdna.co/vacation-rental-data/app/in/default/udaipur/overview"
+    }
+  },
+  "integrated_homestay_revenue_model": {
+    "hill_valley_scenic": {
+      "pockets": [
+        "Delwara",
+        "Kailashpuri / Eklingji",
+        "Iswal",
+        "Alsigarh",
+        "Ghasiyar",
+        "Chirwa Outer"
+      ],
+      "scenarios": [
+        {
+          "scenario": "Conservative",
+          "pocket_type": "Hill-Valley Scenic",
+          "blended_occupancy_pct": 20.5,
+          "total_occupied_nights_yr": 74.7,
+          "blended_adr_inr": 5812,
+          "gross_annual_revenue_inr": 434150,
+          "ota_commission_pct": 17.0,
+          "ota_commission_inr": 73806,
+          "variable_turnover_costs_inr": 82170,
+          "fixed_hospitality_overhead_inr": 54000,
+          "net_annual_income_inr": 224174,
+          "net_monthly_avg_inr": 18681,
+          "seasons": [
+            {
+              "season": "Peak Winter / Wedding / NY",
+              "months": "Oct-Feb",
+              "available_nights": 151,
+              "occupancy_pct": 30.0,
+              "occupied_nights": 45.3,
+              "adr_inr": 6500,
+              "gross_revenue_inr": 294450
+            },
+            {
+              "season": "Shoulder / Monsoon",
+              "months": "Mar, Jul-Sep",
+              "available_nights": 123,
+              "occupancy_pct": 18.0,
+              "occupied_nights": 22.1,
+              "adr_inr": 5000,
+              "gross_revenue_inr": 110500
+            },
+            {
+              "season": "Off-Peak Summer",
+              "months": "Apr-Jun",
+              "available_nights": 91,
+              "occupancy_pct": 8.0,
+              "occupied_nights": 7.3,
+              "adr_inr": 4000,
+              "gross_revenue_inr": 29200
+            }
+          ]
+        },
+        {
+          "scenario": "Base",
+          "pocket_type": "Hill-Valley Scenic",
+          "blended_occupancy_pct": 29.1,
+          "total_occupied_nights_yr": 106.3,
+          "blended_adr_inr": 6951,
+          "gross_annual_revenue_inr": 738840,
+          "ota_commission_pct": 16.0,
+          "ota_commission_inr": 118214,
+          "variable_turnover_costs_inr": 127560,
+          "fixed_hospitality_overhead_inr": 54000,
+          "net_annual_income_inr": 439066,
+          "net_monthly_avg_inr": 36589,
+          "seasons": [
+            {
+              "season": "Peak Winter / Wedding / NY",
+              "months": "Oct-Feb",
+              "available_nights": 151,
+              "occupancy_pct": 42.0,
+              "occupied_nights": 63.4,
+              "adr_inr": 7800,
+              "gross_revenue_inr": 494520
+            },
+            {
+              "season": "Shoulder / Monsoon",
+              "months": "Mar, Jul-Sep",
+              "available_nights": 123,
+              "occupancy_pct": 26.0,
+              "occupied_nights": 32.0,
+              "adr_inr": 6000,
+              "gross_revenue_inr": 192000
+            },
+            {
+              "season": "Off-Peak Summer",
+              "months": "Apr-Jun",
+              "available_nights": 91,
+              "occupancy_pct": 12.0,
+              "occupied_nights": 10.9,
+              "adr_inr": 4800,
+              "gross_revenue_inr": 52320
+            }
+          ]
+        },
+        {
+          "scenario": "Upside",
+          "pocket_type": "Hill-Valley Scenic",
+          "blended_occupancy_pct": 39.0,
+          "total_occupied_nights_yr": 142.5,
+          "blended_adr_inr": 8346,
+          "gross_annual_revenue_inr": 1189250,
+          "ota_commission_pct": 15.0,
+          "ota_commission_inr": 178388,
+          "variable_turnover_costs_inr": 185250,
+          "fixed_hospitality_overhead_inr": 60000,
+          "net_annual_income_inr": 765612,
+          "net_monthly_avg_inr": 63801,
+          "seasons": [
+            {
+              "season": "Peak Winter / Wedding / NY",
+              "months": "Oct-Feb",
+              "available_nights": 151,
+              "occupancy_pct": 55.0,
+              "occupied_nights": 83.1,
+              "adr_inr": 9500,
+              "gross_revenue_inr": 789450
+            },
+            {
+              "season": "Shoulder / Monsoon",
+              "months": "Mar, Jul-Sep",
+              "available_nights": 123,
+              "occupancy_pct": 35.0,
+              "occupied_nights": 43.0,
+              "adr_inr": 7200,
+              "gross_revenue_inr": 309600
+            },
+            {
+              "season": "Off-Peak Summer",
+              "months": "Apr-Jun",
+              "available_nights": 91,
+              "occupancy_pct": 18.0,
+              "occupied_nights": 16.4,
+              "adr_inr": 5500,
+              "gross_revenue_inr": 90200
+            }
+          ]
+        }
+      ]
+    },
+    "fertile_flat_agri": {
+      "pockets": [
+        "Khemli",
+        "Bhatewar",
+        "Ghasa",
+        "Palana / Mavli",
+        "Sakroda",
+        "Kurabad"
+      ],
+      "scenarios": [
+        {
+          "scenario": "Conservative",
+          "pocket_type": "Fertile-Flat Agricultural",
+          "blended_occupancy_pct": 11.8,
+          "total_occupied_nights_yr": 43.1,
+          "blended_adr_inr": 3855,
+          "gross_annual_revenue_inr": 166140,
+          "ota_commission_pct": 17.0,
+          "ota_commission_inr": 28244,
+          "variable_turnover_costs_inr": 40945,
+          "fixed_hospitality_overhead_inr": 42000,
+          "net_annual_income_inr": 54951,
+          "net_monthly_avg_inr": 4579,
+          "seasons": [
+            {
+              "season": "Peak Winter / Wedding / NY",
+              "months": "Oct-Feb",
+              "available_nights": 151,
+              "occupancy_pct": 18.0,
+              "occupied_nights": 27.2,
+              "adr_inr": 4200,
+              "gross_revenue_inr": 114240
+            },
+            {
+              "season": "Shoulder / Monsoon",
+              "months": "Mar, Jul-Sep",
+              "available_nights": 123,
+              "occupancy_pct": 10.0,
+              "occupied_nights": 12.3,
+              "adr_inr": 3400,
+              "gross_revenue_inr": 41820
+            },
+            {
+              "season": "Off-Peak Summer",
+              "months": "Apr-Jun",
+              "available_nights": 91,
+              "occupancy_pct": 4.0,
+              "occupied_nights": 3.6,
+              "adr_inr": 2800,
+              "gross_revenue_inr": 10080
+            }
+          ]
+        },
+        {
+          "scenario": "Base",
+          "pocket_type": "Fertile-Flat Agricultural",
+          "blended_occupancy_pct": 17.2,
+          "total_occupied_nights_yr": 62.6,
+          "blended_adr_inr": 4522,
+          "gross_annual_revenue_inr": 283080,
+          "ota_commission_pct": 16.0,
+          "ota_commission_inr": 45293,
+          "variable_turnover_costs_inr": 62600,
+          "fixed_hospitality_overhead_inr": 42000,
+          "net_annual_income_inr": 133187,
+          "net_monthly_avg_inr": 11099,
+          "seasons": [
+            {
+              "season": "Peak Winter / Wedding / NY",
+              "months": "Oct-Feb",
+              "available_nights": 151,
+              "occupancy_pct": 25.0,
+              "occupied_nights": 37.8,
+              "adr_inr": 5000,
+              "gross_revenue_inr": 189000
+            },
+            {
+              "season": "Shoulder / Monsoon",
+              "months": "Mar, Jul-Sep",
+              "available_nights": 123,
+              "occupancy_pct": 15.0,
+              "occupied_nights": 18.4,
+              "adr_inr": 4000,
+              "gross_revenue_inr": 73600
+            },
+            {
+              "season": "Off-Peak Summer",
+              "months": "Apr-Jun",
+              "available_nights": 91,
+              "occupancy_pct": 7.0,
+              "occupied_nights": 6.4,
+              "adr_inr": 3200,
+              "gross_revenue_inr": 20480
+            }
+          ]
+        },
+        {
+          "scenario": "Upside",
+          "pocket_type": "Fertile-Flat Agricultural",
+          "blended_occupancy_pct": 24.0,
+          "total_occupied_nights_yr": 87.5,
+          "blended_adr_inr": 5400,
+          "gross_annual_revenue_inr": 472460,
+          "ota_commission_pct": 15.0,
+          "ota_commission_inr": 70869,
+          "variable_turnover_costs_inr": 96250,
+          "fixed_hospitality_overhead_inr": 48000,
+          "net_annual_income_inr": 257341,
+          "net_monthly_avg_inr": 21445,
+          "seasons": [
+            {
+              "season": "Peak Winter / Wedding / NY",
+              "months": "Oct-Feb",
+              "available_nights": 151,
+              "occupancy_pct": 34.0,
+              "occupied_nights": 51.3,
+              "adr_inr": 6000,
+              "gross_revenue_inr": 307800
+            },
+            {
+              "season": "Shoulder / Monsoon",
+              "months": "Mar, Jul-Sep",
+              "available_nights": 123,
+              "occupancy_pct": 22.0,
+              "occupied_nights": 27.1,
+              "adr_inr": 4800,
+              "gross_revenue_inr": 130080
+            },
+            {
+              "season": "Off-Peak Summer",
+              "months": "Apr-Jun",
+              "available_nights": 91,
+              "occupancy_pct": 10.0,
+              "occupied_nights": 9.1,
+              "adr_inr": 3800,
+              "gross_revenue_inr": 34580
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "farm_opex_vs_airbnb_offset": {
+    "lean_5_cows_monthly_inr": {
+      "caretaker_couple_salary_inr": 22000,
+      "cow_fodder_concentrate_vet_5_cows_inr": 20000,
+      "electricity_net_of_solar_inr": 2500,
+      "broadband_airfiber_5g_inr": 1500,
+      "garden_orchard_plunge_pool_upkeep_inr": 6000,
+      "property_maintenance_contingency_inr": 6000
+    },
+    "lean_5_cows_total_monthly_inr": 58000,
+    "lean_5_cows_total_annual_inr": 696000,
+    "full_10_cows_monthly_inr": {
+      "caretaker_couple_plus_part_time_helper_inr": 30000,
+      "cow_fodder_concentrate_vet_10_cows_inr": 42000,
+      "electricity_net_of_solar_inr": 4000,
+      "broadband_airfiber_5g_inr": 2000,
+      "garden_orchard_plunge_pool_upkeep_inr": 9000,
+      "property_maintenance_contingency_inr": 9000
+    },
+    "full_10_cows_total_monthly_inr": 96000,
+    "full_10_cows_total_annual_inr": 1152000,
+    "airbnb_offset_summary": {
+      "hill_valley_vs_lean_5_cows": {
+        "conservative_offset_pct": 32.2,
+        "base_offset_pct": 63.1,
+        "upside_offset_pct": 110.0,
+        "base_net_monthly_out_of_pocket_inr": 21411
+      },
+      "hill_valley_vs_full_10_cows": {
+        "conservative_offset_pct": 19.5,
+        "base_offset_pct": 38.1,
+        "upside_offset_pct": 66.5,
+        "base_net_monthly_out_of_pocket_inr": 59411
+      },
+      "fertile_flat_vs_lean_5_cows": {
+        "conservative_offset_pct": 7.9,
+        "base_offset_pct": 19.1,
+        "upside_offset_pct": 37.0,
+        "base_net_monthly_out_of_pocket_inr": 46901
+      },
+      "fertile_flat_vs_full_10_cows": {
+        "conservative_offset_pct": 4.8,
+        "base_offset_pct": 11.6,
+        "upside_offset_pct": 22.3,
+        "base_net_monthly_out_of_pocket_inr": 84901
+      }
+    },
+    "note_dairy_self_consumption": "5-10 desi cows provide household A2 milk/ghee/compost value (~₹12,000-25,000/mo imputed value) and farmyard manure, which is not counted as cash revenue above."
+  },
+  "livability_infrastructure_matrix": [
+    {
+      "corridor": "North (NH-58: Chirwa Outer / Kailashpuri / Delwara)",
+      "city_center_min": "25-40",
+      "airport_dabok_min": "35-50",
+      "nearest_major_hospitals": "Pacific Medical College Bhilo Ka Bedla (10-20 min), Paras JK Shobhagpura (20-32 min), GBH American Bhatt Ji Ki Bari (25-38 min)",
+      "nearest_top_schools": "Seedling Modern Public School Sapetia/Bedla (15-25 min), Rockwoods High School Chitrakoot Nagar (18-30 min), DPS Udaipur Bhuwana (20-32 min), St. Paul's Bhupalpura (25-38 min)",
+      "road_quality": "Excellent (4-lane NH-58 highway; check last-mile 0.5-2 km village link road)",
+      "internet_5g_fiber": "Jio/Airtel 5G strong along NH-58; JioAirFiber & Airtel Xstream AirFiber available in Chirwa/Eklingji/Delwara; wired FTTH near Amberi/Chirwa only",
+      "full_time_living_score_10": 8.6
+    },
+    {
+      "corridor": "North-NW (Lakhawali / Kavita)",
+      "city_center_min": "22-30",
+      "airport_dabok_min": "38-48",
+      "nearest_major_hospitals": "Pacific Medical College Bhilo Ka Bedla (12-18 min), Paras JK Shobhagpura (18-25 min), GBH American (22-28 min)",
+      "nearest_top_schools": "Seedling Sapetia/Badgaon (12-20 min), Rockwoods Chitrakoot Nagar (18-25 min), DPS Bhuwana (20-26 min)",
+      "road_quality": "Good (NH-27 / Badgaon-Lakhawali MDR; some narrow village lanes)",
+      "internet_5g_fiber": "Jio/Airtel 5G good; JioAirFiber/Airtel AirFiber feasible; wired fiber expanding toward Badgaon/Bhuwana",
+      "full_time_living_score_10": 8.4
+    },
+    {
+      "corridor": "NW (NH-27: Iswal / Ghasiyar / Loshing)",
+      "city_center_min": "28-40",
+      "airport_dabok_min": "42-55",
+      "nearest_major_hospitals": "Pacific Medical College Bhilo Ka Bedla (18-25 min), Paras JK Shobhagpura (25-35 min), GBH American (28-38 min)",
+      "nearest_top_schools": "Seedling Sapetia (20-28 min), Rockwoods Chitrakoot Nagar (24-34 min), DPS Bhuwana (25-35 min)",
+      "road_quality": "Very Good (4-lane NH-27 Gogunda Highway; Ghasiyar/Loshing add 3-6 km rural spur)",
+      "internet_5g_fiber": "Jio/Airtel 5G reliable on NH-27 (Iswal); AirFiber feasible on highway belt; patchy in interior hill pockets (Ghasiyar/Loshing — test on-site)",
+      "full_time_living_score_10": 8.1
+    },
+    {
+      "corridor": "NW-Outer (Kathar / Majawad)",
+      "city_center_min": "38-50",
+      "airport_dabok_min": "55-68",
+      "nearest_major_hospitals": "Pacific Medical College (28-38 min), Paras JK (36-46 min)",
+      "nearest_top_schools": "Seedling Sapetia (30-42 min), DPS Bhuwana (35-48 min)",
+      "road_quality": "Good on NH-27, hilly/narrower off-highway",
+      "internet_5g_fiber": "4G/5G on highway; AirFiber/BSNL FTTH spotty in interior valleys",
+      "full_time_living_score_10": 6.4
+    },
+    {
+      "corridor": "West-SW Valley (Alsigarh / Popalti / Pai)",
+      "city_center_min": "32-48",
+      "airport_dabok_min": "55-75",
+      "nearest_major_hospitals": "Geetanjali Medical College NH-48 (35-50 min), GBH American / MB Govt Hospital (35-48 min)",
+      "nearest_top_schools": "Maharana Mewar Public School City Palace (30-42 min), St. Paul's (35-48 min), DPS Bhuwana (42-55 min)",
+      "road_quality": "Moderate (winding 2-lane hill roads via Sisarma/Nai or SH-50 Jhadol Rd; slower in monsoon/night)",
+      "internet_5g_fiber": "4G/5G uneven in hill shadows; AirFiber requires clear line-of-sight to tower; no wired FTTH in deep valley",
+      "full_time_living_score_10": 6.2
+    },
+    {
+      "corridor": "South (NH-48: Kaya / Barapal / Paduna / Tidi)",
+      "city_center_min": "25-45",
+      "airport_dabok_min": "35-55",
+      "nearest_major_hospitals": "Geetanjali Medical College NH-48 Manwakhera (12-25 min — best south tertiary care!), PIMS Umarda (20-32 min), GBH American (25-40 min)",
+      "nearest_top_schools": "St. Anthony's Balicha (15-25 min), Central Academy Hiran Magri (18-30 min), St. Paul's (25-38 min), DPS Bhuwana (30-42 min)",
+      "road_quality": "Excellent (6-lane NH-48 Ahmedabad Highway; note Paduna Toll Plaza adds recurring cost for Paduna/Tidi)",
+      "internet_5g_fiber": "Strong Jio/Airtel 5G & AirFiber along NH-48 (Kaya/Barapal); weaker off-highway in Tidi",
+      "full_time_living_score_10": 7.9
+    },
+    {
+      "corridor": "South-East (Umarda Outer / Keora)",
+      "city_center_min": "25-40",
+      "airport_dabok_min": "30-45",
+      "nearest_major_hospitals": "PIMS Medical College Umarda (5-18 min), Geetanjali Medical College (15-25 min)",
+      "nearest_top_schools": "Central Academy Hiran Magri (18-28 min), DPS Bhuwana (25-35 min), St. Paul's (25-35 min)",
+      "road_quality": "Good (SH-32 / Umarda Road; Keora Ki Nal has ghat curves)",
+      "internet_5g_fiber": "Good 5G & AirFiber in Umarda; patchy in Keora forest valley",
+      "full_time_living_score_10": 7.3
+    },
+    {
+      "corridor": "East / NE-Clean (Dabok Outer / Sakroda / Khemli / Bhatewar / Ghasa / Kurabad / Mavli)",
+      "city_center_min": "30-50",
+      "airport_dabok_min": "8-25",
+      "nearest_major_hospitals": "Geetanjali Medical College (22-38 min via bypass), Paras JK Shobhagpura (25-42 min), GBH Bedwas / Pacific Dental Debari (15-28 min)",
+      "nearest_top_schools": "DPS Udaipur Bhuwana/Pratap Nagar Bypass (20-35 min), MDS Pratap Nagar (18-32 min), Rockwoods (25-40 min)",
+      "road_quality": "Very Good (6-lane NH-48/NH-27 Chittorgarh Highway for Dabok/Bhatewar; 2-lane SH-9 for Khemli/Mavli/Ghasa)",
+      "internet_5g_fiber": "Strong Jio/Airtel 5G & AirFiber in Dabok, Khemli, Bhatewar, Mavli; wired FTTH in Dabok/Mavli towns",
+      "full_time_living_score_10": 7.5
+    }
+  ],
+  "sources": [
+    {
+      "name": "AirROI Udaipur Airbnb Data (12m to Oct 2026)",
+      "url": "https://www.airroi.com/airbnb-data/india/rajasthan/udaipur"
+    },
+    {
+      "name": "AirDNA Udaipur Short-Term Rental Data (Nov 2026)",
+      "url": "https://www.airdna.co/vacation-rental-data/app/in/default/udaipur/overview"
+    },
+    {
+      "name": "Airbnb Udaipur Farmstays Category",
+      "url": "https://www.airbnb.com/udaipur-india/stays/farmstays"
+    },
+    {
+      "name": "1acre.in Udaipur Master Plan & Kaya-Kavita Ring Road Analysis (2026)",
+      "url": "https://1acre.in/map-layers/rajasthan/udaipur-masterplan"
+    },
+    {
+      "name": "NHAI DPR Consultancy Tender NHAI/E-148279 (Kavita NH-76 to Kaya NH-48 Bypass)",
+      "url": "https://www.tendershark.com/details/delhi-tender/national-highways-authority-of-india/bab57a45-89f6-46ed-868c-28a55a3b2d53"
+    },
+    {
+      "name": "RealEstateIndia Udaipur Agricultural Land Benchmarks (Eklingji, Iswal, Khemli, Sakroda, Bhatewar, Kurabad, Dabok)",
+      "url": "https://www.realestateindia.com/udaipur-property/farm-land-for-sale.htm"
+    },
+    {
+      "name": "99acres Udaipur Plots & Agricultural Land Benchmarks (Barapal, Umarda, Kaya, Mavli)",
+      "url": "https://www.99acres.com/agricultural-land-in-udaipur-ffid"
+    },
+    {
+      "name": "Housing.com Alsigarh & Lakhawali Plot Benchmarks",
+      "url": "https://housing.com/in/buy/udaipur/alsigarh-gid/plots-fid/"
+    },
+    {
+      "name": "ListItNow Udaipur 2026 Agricultural & Plot Price Ranges",
+      "url": "https://listitnow.in/agriculture-land-for-sale-in-udaipur"
+    },
+    {
+      "name": "1acre.in Sare Khurd (Badgaon) Plot & Stamp Duty Benchmark",
+      "url": "https://1acre.in/lands-for-sale/24517.8-sqyd-plot-in-sare-khurd-badgaon-udaipur-rajasthan-3975"
+    },
+    {
+      "name": "HousePartner Rajasthan DLC Rate 2026 & Stamp Duty Guide",
+      "url": "https://housepartner.in/dlc-rate-rajasthan/"
+    },
+    {
+      "name": "Sankalp Builders Rajasthan Registry & Stamp Duty 2026",
+      "url": "https://sankalpbuilders.com/stamp-duty-and-registration-charges-in-rajasthan"
+    },
+    {
+      "name": "UdaipurProperty DLC Rates in Udaipur Guide (2026)",
+      "url": "https://udaipurproperty.com/dlc-rates-in-udaipur-what-they-are-and-how-to-check-them-2026/"
+    },
+    {
+      "name": "DudhHisaab & KrishiSewa Cattle Feed Cost Benchmarks (2026)",
+      "url": "https://dudhhisaab.com/tools/feed-cost-calculator"
+    },
+    {
+      "name": "Geetanjali Hospital / Pacific Medical College / Paras JK / GBH American Official Sites",
+      "url": "https://www.geetanjalihospital.co.in/"
+    },
+    {
+      "name": "JioFiber / JioAirFiber & Airtel Xstream AirFiber Udaipur Availability",
+      "url": "https://www.airtel.in/plans/airfiber/udaipur-rajasthan/"
+    }
+  ]
+}

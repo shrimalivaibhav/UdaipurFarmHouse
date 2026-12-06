@@ -1,0 +1,908 @@
+{
+  "metadata": {
+    "agent": "zoning-legal",
+    "generated_date": "2026-12-06",
+    "scope": "Udaipur 15-30 km farmhouse zoning, UDA Master Plan 2031 & 2025-2026 updates, 2026 Rural & Urban conversion rules, Model Building Regulations 2025, Section 42 Tenancy Act, ESZ/Lake/AAI zones, Rajasthan Homestay Scheme 2026, Income Tax Section 54/82 LTCG caution, Mewar area units, and hard auto-reject list",
+    "center_reference": {
+      "name": "Udaipur City Center (Surajpole / Clock Tower)",
+      "lat": 24.5854,
+      "lng": 73.7125
+    },
+    "buyer_profile": {
+      "category": "General/OBC (Section 42 SC/ST bar applies)",
+      "target_plot_sqft": {
+        "sweet_spot_min": 25000,
+        "sweet_spot_max": 35000,
+        "acceptable_min": 20000,
+        "acceptable_max": 40000,
+        "uda_single_farmhouse_min_sqft": 26910
+      },
+      "funding_note": "Selling 3BHK flat in Cyberzon — triggers Income Tax Section 54 (1961 Act) / Section 82 (2025 Act) LTCG 3-year construction & CGAS compliance"
+    },
+    "disclaimer": "Statutory/judicial provisions are cited from official gazettes, court orders, and 2026 rules; parcel-level Khasra status must be verified on Apna Khata, BhuNaksha, UDA Town Planning, Sub-Registrar Form 15 EC, and with a local Udaipur revenue advocate and Chartered Accountant before paying any token."
+  },
+  "uda_framework_timeline": {
+    "authority_name": "Udaipur Development Authority (UDA)",
+    "replaced_uit_date": "2023-10",
+    "enabling_act": "Udaipur Development Authority Act, 2023",
+    "master_plan": {
+      "title": "Udaipur Master Development Plan 2011-2031",
+      "notified_date": "2013-09-24",
+      "notification_number": "p-10(18) naviyo/3/2012",
+      "baseline_villages_count": 136,
+      "pdf_url": "https://uitudaipur.org/uda/plan/plan.pdf",
+      "archive_map_url": "https://archive.org/details/UdaipurUrbanAreaMap2031"
+    },
+    "expansion_2025_2026": {
+      "added_villages_count": 70,
+      "expanded_total_before_removals": 206,
+      "statutory_provision": "Section 2(20) of Udaipur Development Authority Act, 2023",
+      "transitional_status_apr_2026": "No finalized Master Plan sheet for added ~70 villages as of April 2026 (Patrika, 29 Apr 2026); residential use entertained provisionally while commercial pattas held up. Mandatory written UDA Town Planning verification required.",
+      "notable_added_villages_by_tehsil": {
+        "Badgaon": [
+          "Bandarwada",
+          "Barodiya",
+          "Brahmanon Ki Hundar",
+          "Cheerwa (Chirwa)",
+          "Dangiyon Ki Hundar",
+          "Ghasiyar",
+          "Iswal",
+          "Zhindoli",
+          "Madar",
+          "Mohanpura",
+          "Nagda",
+          "Parayaki Bhagal",
+          "Rama",
+          "Raya",
+          "Khumanpura",
+          "Kailashpuri"
+        ],
+        "Girwa_Barapal_initial": [
+          "Chokidiya",
+          "Undari Khurd",
+          "Popalti",
+          "Phanda",
+          "Alsigarh"
+        ],
+        "Ghasa_Mavli": [
+          "Asna (Asana)",
+          "Vijanwas",
+          "Vikarni",
+          "Chandesara",
+          "Maruwas",
+          "Nandwel",
+          "Raiji Ka Guda",
+          "Gandoli"
+        ],
+        "Vallabhnagar_Kurabad": [
+          "Select villages adjoining Dabok airport periphery and Kurabad road"
+        ]
+      }
+    },
+    "removals_oct_2026": {
+      "date": "2026-10",
+      "source": "Rajasthan Patrika, 30 October 2026",
+      "reason": "Removed from UDA jurisdiction prior to panchayat elections; returned to Gram Panchayat",
+      "villages_removed": [
+        "Popalti",
+        "Fanda (Phanda)",
+        "Alsigarh",
+        "Undrikhurd",
+        "Bhadviguda",
+        "Nayaguda"
+      ]
+    },
+    "kaya_kavita_ring_road_status": "Proposal-stage only as of April-Dec 2026; no awarded contract. Do not treat as confirmed infrastructure.",
+    "binding_judgments": [
+      {
+        "case": "Gulab Kothari v. State of Rajasthan",
+        "court": "Rajasthan High Court (DB & 3-Judge Bench)",
+        "dates": ["2017-01-12", "2018-12-15"],
+        "holding": "Master plans are strictly binding; ecological zones, green belts, peripheral control belts, and Charagah cannot be altered for individual owners."
+      },
+      {
+        "case": "Bhanwar Singh v. State of Rajasthan",
+        "court": "Rajasthan High Court",
+        "dates": ["2022-02-09"],
+        "holding": "Regularization cannot contravene sanctioned Master Plans or lease reserved/public-utility land."
+      },
+      {
+        "case": "Vikas Modi v. State of Rajasthan",
+        "court": "Rajasthan High Court",
+        "dates": ["2026-07-17"],
+        "holding": "Section 90-A conversion and municipal patta issued on Master Plan green-belt land are void; neither registration, good faith, nor estoppel can validate them."
+      },
+      {
+        "case": "Durga Shankar / Ayub Maulana / Sulochana Kataria v. State of Rajasthan",
+        "court": "Rajasthan High Court, Jodhpur (2026:RJ-JD:42825)",
+        "dates": ["2026-09-01"],
+        "holding": "Upheld UDA sealing and demolition of hotels/resorts inside Sajjangarh Wildlife Sanctuary ESZ even where conversions/pattas predated the 2017 ESZ notification; deemed permission cannot override ESZ curbs."
+      },
+      {
+        "case": "Anil Mehta v. State of Rajasthan",
+        "court": "National Green Tribunal (NGT)",
+        "dates": ["2023-07-31"],
+        "holding": "Enforced Sajjangarh ESZ prohibitions and noise standards across Fateh Sagar Lake and its Zone of Influence."
+      }
+    ]
+  },
+  "corridor_jurisdiction_mapping": [
+    {
+      "corridor": "North (NH-58)",
+      "village": "Kailashpuri / Eklingji",
+      "tehsil": "Badgaon",
+      "legacy_tehsil": "Girwa",
+      "district": "Udaipur",
+      "authority_status": "UDA Expansion (70-village batch)",
+      "legal_risk_level": "High-Transitional",
+      "master_plan_zone_note": "Added to UDA without finalized MP sheet (commercial pattas held up; residential provisional — get written UDA TP letter).",
+      "environmental_aai_flags": ["Eklingji Reserve Forest boundary", "Lake Bagela catchment/HFL", "200m heritage temple monument buffer (Eklingji/Nagda)"],
+      "section_42_sc_st_risk": "Low-Moderate",
+      "conversion_route": "Urban 90-A (2026 Urban Rules via UDA SSO)",
+      "verdict": "Conditional (Written UDA TP & Forest/Heritage clearance required)"
+    },
+    {
+      "corridor": "North (NH-58)",
+      "village": "Chirwa (Cheerwa) outer",
+      "tehsil": "Badgaon",
+      "legacy_tehsil": "Girwa",
+      "district": "Udaipur",
+      "authority_status": "UDA Expansion (70-village batch)",
+      "legal_risk_level": "Moderate-High",
+      "master_plan_zone_note": "Added to UDA 70-village batch; verify against MP 2031 northern edge & hill-slope buffers.",
+      "environmental_aai_flags": ["Aravalli Chirwa Ghat hill slopes", "Purohiton Ka Talab watershed HFL"],
+      "section_42_sc_st_risk": "Low-Moderate",
+      "conversion_route": "Urban 90-A (2026 Urban Rules via UDA SSO)",
+      "verdict": "Conditional (Verify flat valley floor outside talab HFL & UDA TP sheet)"
+    },
+    {
+      "corridor": "North (NH-58)",
+      "village": "Delwara",
+      "tehsil": "Delwara",
+      "legacy_tehsil": "Khamnor / Nathdwara",
+      "district": "Rajsamand",
+      "authority_status": "Gram Panchayat / Census Town (Outside UDA)",
+      "legal_risk_level": "Low",
+      "master_plan_zone_note": "Outside UDA completely. Verify Khasra is outside Nathdwara Urban Planning limit (2026 Urban Rules Rule 3 requires prior State approval for Nathdwara).",
+      "environmental_aai_flags": ["Palera Talab HFL", "200m heritage fort/Jain temple buffer check", "Clear of Sajjangarh ESZ & Dabok AAI funnel"],
+      "section_42_sc_st_risk": "Low-Moderate",
+      "conversion_route": "Rural 2026 Rules (SDO Delwara/Nathdwara — up to 1,000 sq m residential @ 5% DLC + Rs 2,000)",
+      "verdict": "Favorable (Clean Rural SDO route; verify Rajsamand DLC & non-Nathdwara urban limit)"
+    },
+    {
+      "corridor": "North / NW",
+      "village": "Iswal",
+      "tehsil": "Badgaon",
+      "legacy_tehsil": "Girwa",
+      "district": "Udaipur",
+      "authority_status": "UDA Expansion (70-village batch)",
+      "legal_risk_level": "Moderate",
+      "master_plan_zone_note": "Explicitly in UDA 70-village Badgaon expansion; no finalized MP sheet yet — confirm residential/farmhouse eligibility in writing with UDA TP.",
+      "environmental_aai_flags": ["Outside Sajjangarh ESZ (>10 km NNW)", "Check NH-27/76 ROW setback & seasonal nullah"],
+      "section_42_sc_st_risk": "Low-Moderate",
+      "conversion_route": "Urban 90-A (2026 Urban Rules via UDA SSO; target >=2,500 sq m for single farmhouse)",
+      "verdict": "Conditional (Strong corridor; get written UDA TP zone confirmation)"
+    },
+    {
+      "corridor": "North / NW",
+      "village": "Lakhawali",
+      "tehsil": "Badgaon",
+      "legacy_tehsil": "Girwa",
+      "district": "Udaipur",
+      "authority_status": "UDA Master Plan 2031",
+      "legal_risk_level": "Moderate-High",
+      "master_plan_zone_note": "Inside MP 2031 planning boundary — verify Khasra is NOT in Fringe or Green Zone-1/2.",
+      "environmental_aai_flags": ["Lakhawali Talab (Gair Mumkin Talab) catchment/HFL", "Outside Sajjangarh ESZ"],
+      "section_42_sc_st_risk": "Low",
+      "conversion_route": "Urban 90-A (2026 Urban Rules via UDA SSO)",
+      "verdict": "Conditional (Strict MP 2031 sheet & talab HFL check required)"
+    },
+    {
+      "corridor": "North / NW",
+      "village": "Kavita",
+      "tehsil": "Badgaon",
+      "legacy_tehsil": "Girwa",
+      "district": "Udaipur",
+      "authority_status": "UDA Master Plan 2031",
+      "legal_risk_level": "Moderate-High",
+      "master_plan_zone_note": "Northern anchor of proposed (unawarded) Kaya-Kavita Ring Road; check Fringe/Highway Control/proposed ROW acquisition risk.",
+      "environmental_aai_flags": ["NH-27/76 ROW & proposed ring road alignment", "Outside Sajjangarh ESZ"],
+      "section_42_sc_st_risk": "Low",
+      "conversion_route": "Urban 90-A (2026 Urban Rules via UDA SSO)",
+      "verdict": "Caution (Speculative ring-road hype; check MP 2031 sheet)"
+    },
+    {
+      "corridor": "NW / West-Outer",
+      "village": "Ghasiyar",
+      "tehsil": "Badgaon",
+      "legacy_tehsil": "Girwa",
+      "district": "Udaipur",
+      "authority_status": "UDA Expansion (70-village batch)",
+      "legal_risk_level": "Moderate",
+      "master_plan_zone_note": "Included in UDA 70-village Badgaon list (with Khumanpura). Confirm permitted residential/farmhouse use with UDA TP in writing.",
+      "environmental_aai_flags": ["Aravalli foothills & forest boundary check", "Verify >5 km outside Sajjangarh ESZ Makreda ridge"],
+      "section_42_sc_st_risk": "Low-Moderate",
+      "conversion_route": "Urban 90-A (2026 Urban Rules via UDA SSO)",
+      "verdict": "Conditional (Scenic; verify UDA TP status & forest boundary)"
+    },
+    {
+      "corridor": "NW / West-Outer",
+      "village": "Kathar",
+      "tehsil": "Badgaon",
+      "legacy_tehsil": "Gogunda / Girwa",
+      "district": "Udaipur",
+      "authority_status": "Gram Panchayat (Verify vs. full 70-village gazette)",
+      "legal_risk_level": "Low-Moderate",
+      "master_plan_zone_note": "Rural valley belt beyond Iswal; outside MP 2031.",
+      "environmental_aai_flags": ["Kathar Ka Bada Ki Nedi Protected Forest boundary", "Clear of Sajjangarh ESZ & AAI funnel"],
+      "section_42_sc_st_risk": "Moderate",
+      "conversion_route": "Rural 2026 Rules (SDO Badgaon — up to 1,000 sq m residential @ 5% DLC)",
+      "verdict": "Favorable (Verify outside P/F & clean General/OBC title)"
+    },
+    {
+      "corridor": "NW / West-Outer",
+      "village": "Majawad",
+      "tehsil": "Gogunda",
+      "legacy_tehsil": "Gogunda",
+      "district": "Udaipur",
+      "authority_status": "Gram Panchayat (Outside UDA)",
+      "legal_risk_level": "High-Title-Forest",
+      "master_plan_zone_note": "Outside UDA, BUT Rajasthan HC (LRs of Kanhiya Lal v. BOR, 11 Oct 2022) confirmed 1945/1946 Mewar State Forest notifications cover disputed Jagirdar lands in Majawad.",
+      "environmental_aai_flags": ["1945/1946 Mewar State Forest notification hazard — mandatory Forest Dept NOC", "Clear of Sajjangarh ESZ"],
+      "section_42_sc_st_risk": "Moderate",
+      "conversion_route": "Rural 2026 Rules (SDO Gogunda — ONLY after Forest NOC)",
+      "verdict": "High Caution (Mandatory Forest Dept non-forest clearance before token)"
+    },
+    {
+      "corridor": "NW / West-Outer",
+      "village": "Loshing (Losing / Lauseeng)",
+      "tehsil": "Badgaon",
+      "legacy_tehsil": "Girwa",
+      "district": "Udaipur",
+      "authority_status": "Gram Panchayat (Verify vs. full 70-village gazette)",
+      "legal_risk_level": "Low-Moderate",
+      "master_plan_zone_note": "Outer rural valley (~25-30 km NW); outside MP 2031.",
+      "environmental_aai_flags": ["Check adjacent Protected Forest compartments", "Clear of Sajjangarh ESZ & AAI funnel"],
+      "section_42_sc_st_risk": "Moderate",
+      "conversion_route": "Rural 2026 Rules (SDO Badgaon)",
+      "verdict": "Favorable (Verify Katan Rasta & non-ST title)"
+    },
+    {
+      "corridor": "NW / West-Outer",
+      "village": "Alsigarh",
+      "tehsil": "Barapal",
+      "legacy_tehsil": "Girwa",
+      "district": "Udaipur",
+      "authority_status": "Gram Panchayat (REMOVED from UDA Oct 2026)",
+      "legal_risk_level": "Moderate",
+      "master_plan_zone_note": "Added to UDA in Aug 2025, removed in Oct 2026 (Patrika, 30 Oct 2026); returned to Gram Panchayat. Confirm official gazette exit.",
+      "environmental_aai_flags": ["Alsigarh Dam catchment & Gair Mumkin Talab/Nadi", "Dense Aravalli forest slopes", "Outside Sajjangarh ESZ (~15+ km SW)"],
+      "section_42_sc_st_risk": "High (Tribal/ST belt — strict 30-yr chain check)",
+      "conversion_route": "Rural 2026 Rules (SDO Girwa/Barapal — up to 1,000 sq m residential)",
+      "verdict": "Conditional (High scenic value, but strict Sec 42 ST & dam catchment checks)"
+    },
+    {
+      "corridor": "NW / West-Outer",
+      "village": "Popalti",
+      "tehsil": "Barapal",
+      "legacy_tehsil": "Girwa",
+      "district": "Udaipur",
+      "authority_status": "Gram Panchayat (REMOVED from UDA Oct 2026)",
+      "legal_risk_level": "Moderate",
+      "master_plan_zone_note": "Removed from UDA in Oct 2026 along with Alsigarh & Fanda; returned to Gram Panchayat.",
+      "environmental_aai_flags": ["Aravalli hills & seasonal streams", "Outside Sajjangarh ESZ"],
+      "section_42_sc_st_risk": "High (Tribal/ST belt — strict 30-yr chain check)",
+      "conversion_route": "Rural 2026 Rules (SDO Girwa/Barapal)",
+      "verdict": "Conditional (Verify General/OBC title & >=30 ft Katan Rasta)"
+    },
+    {
+      "corridor": "NW / West-Outer",
+      "village": "Pai",
+      "tehsil": "Barapal",
+      "legacy_tehsil": "Girwa / Jhadol border",
+      "district": "Udaipur",
+      "authority_status": "Gram Panchayat (Outside UDA)",
+      "legal_risk_level": "Moderate-High (Title)",
+      "master_plan_zone_note": "Outside UDA; rural hilly village (LGD 106548).",
+      "environmental_aai_flags": ["Hilly forest blocks", "Clear of Sajjangarh ESZ"],
+      "section_42_sc_st_risk": "Very High (Predominantly ST holdings)",
+      "conversion_route": "Rural 2026 Rules (SDO)",
+      "verdict": "Caution (High Section 42 title scarcity & narrow hill roads)"
+    },
+    {
+      "corridor": "South / SW",
+      "village": "Kaya",
+      "tehsil": "Barapal",
+      "legacy_tehsil": "Girwa",
+      "district": "Udaipur",
+      "authority_status": "UDA Fringe / Expansion Corridor",
+      "legal_risk_level": "Moderate-High",
+      "master_plan_zone_note": "Southern anchor of proposed (unawarded) Kaya-Kavita Ring Road; verify UDA MP 2031 Fringe vs. Gram Panchayat Khasra line.",
+      "environmental_aai_flags": ["NH-48 6-lane highway ROW setback", "Outside Sajjangarh & Jaisamand ESZ"],
+      "section_42_sc_st_risk": "High",
+      "conversion_route": "Urban 90-A (UDA) if inside UDA; else Rural 2026 Rules (SDO)",
+      "verdict": "Conditional (Verify UDA boundary, NH-48 ROW, & non-ST title)"
+    },
+    {
+      "corridor": "South / SW",
+      "village": "Paduna (Padoona)",
+      "tehsil": "Barapal",
+      "legacy_tehsil": "Girwa",
+      "district": "Udaipur",
+      "authority_status": "Gram Panchayat (Outside UDA)",
+      "legal_risk_level": "Low-Moderate",
+      "master_plan_zone_note": "Outside UDA along NH-48 South.",
+      "environmental_aai_flags": ["NH-48 ROW setback", "Seasonal stream HFL", "Clear of Sajjangarh & Jaisamand ESZ"],
+      "section_42_sc_st_risk": "High",
+      "conversion_route": "Rural 2026 Rules (SDO)",
+      "verdict": "Conditional (Clean rural conversion if General/OBC Khatedari verified)"
+    },
+    {
+      "corridor": "South / SW",
+      "village": "Barapal",
+      "tehsil": "Barapal",
+      "legacy_tehsil": "Girwa",
+      "district": "Udaipur",
+      "authority_status": "Gram Panchayat (Verify outer village vs. UDA 2025/26 churn)",
+      "legal_risk_level": "Moderate",
+      "master_plan_zone_note": "Some Barapal sub-division villages (e.g., Chokidiya) joined UDA while 6 exited Oct 2026 — verify exact Khasra authority.",
+      "environmental_aai_flags": ["NH-48 ROW & hills", "Clear of Sajjangarh & Jaisamand ESZ"],
+      "section_42_sc_st_risk": "High",
+      "conversion_route": "Rural 2026 Rules (SDO)",
+      "verdict": "Conditional (Strict Sec 42 ST check)"
+    },
+    {
+      "corridor": "South / SW",
+      "village": "Tidi",
+      "tehsil": "Girwa / Barapal",
+      "legacy_tehsil": "Girwa (Sarada border)",
+      "district": "Udaipur",
+      "authority_status": "Gram Panchayat (Outside UDA)",
+      "legal_risk_level": "Moderate",
+      "master_plan_zone_note": "Outside UDA (~28-30 km South on NH-48).",
+      "environmental_aai_flags": ["Tidi Dam catchment & Gair Mumkin Talab/Nadi check", "Verified outside Jaisamand ESZ"],
+      "section_42_sc_st_risk": "High",
+      "conversion_route": "Rural 2026 Rules (SDO)",
+      "verdict": "Conditional (Avoid Tidi Dam submergence/catchment; strict Sec 42 check)"
+    },
+    {
+      "corridor": "South / SW",
+      "village": "Kewda / Keora (Kewda Khurd & Kalan)",
+      "tehsil": "Girwa",
+      "legacy_tehsil": "Girwa",
+      "district": "Udaipur",
+      "authority_status": "Gram Panchayat (Outside UDA)",
+      "legal_risk_level": "Moderate",
+      "master_plan_zone_note": "Outside UDA on SH-32 Jaisamand Road.",
+      "environmental_aai_flags": ["Kewda Ki Nal Reserve Forest proximity", "Verified OUTSIDE Jaisamand WLS ESZ (S.O. 2631(E), 6 Aug 2020 — nearest Girwa ESZ village is Basu ~15+ km further SE)"],
+      "section_42_sc_st_risk": "High",
+      "conversion_route": "Rural 2026 Rules (SDO Girwa)",
+      "verdict": "Conditional (Keep clear of Kewda Ki Nal forest; strict Sec 42 check)"
+    },
+    {
+      "corridor": "South / SW",
+      "village": "Umarda outer",
+      "tehsil": "Girwa",
+      "legacy_tehsil": "Girwa",
+      "district": "Udaipur",
+      "authority_status": "UDA Master Plan 2031 (Ch. 8 Umarda Growth Centre)",
+      "legal_risk_level": "High",
+      "master_plan_zone_note": "Umarda Growth Centre (MP 2031 Ch. 8) = mixed residential & service industries with special DCRs, NOT plain residential.",
+      "environmental_aai_flags": ["PROXIMITY ALERT: Adjacent to RIICO Kaladwas Industrial Area & Jhamarkotra rock-phosphate mining belt"],
+      "section_42_sc_st_risk": "Moderate",
+      "conversion_route": "Urban 90-A (UDA Ch. 8 DCRs)",
+      "verdict": "Not Recommended (Industrial spillover & growth-centre zoning)"
+    },
+    {
+      "corridor": "East / NE-Clean",
+      "village": "Khemli",
+      "tehsil": "Ghasa",
+      "legacy_tehsil": "Mavli",
+      "district": "Udaipur",
+      "authority_status": "Gram Panchayat (Verify vs. UDA Ghasa/Mavli 70-village edge)",
+      "legal_risk_level": "Low",
+      "master_plan_zone_note": "Clean rural agricultural pocket (LGD 105400); note neighboring Asana/Chandesara/Nandwel joined UDA 70-village expansion, so confirm Khemli Khasra status.",
+      "environmental_aai_flags": ["Clear of Debari Smelter (~10+ km NE/upgradient) & Udaisagar outflow", "AAI CCZM check (~8-10 km NNW of Dabok ARP, perpendicular to RWY 08/26 — minimal noise)"],
+      "section_42_sc_st_risk": "Low (Predominantly General/OBC farming belt)",
+      "conversion_route": "Rural 2026 Rules (SDO Mavli/Ghasa) — fast online Form-A/B up to 1,000 sq m residential",
+      "verdict": "Highly Favorable (Cleanest title + rural conversion + low noise)"
+    },
+    {
+      "corridor": "East / NE-Clean",
+      "village": "Ghasa",
+      "tehsil": "Ghasa",
+      "legacy_tehsil": "Mavli",
+      "district": "Udaipur",
+      "authority_status": "Gram Panchayat (Outside UDA)",
+      "legal_risk_level": "Low",
+      "master_plan_zone_note": "Tehsil HQ (~26-28 km NE); outside MP 2031.",
+      "environmental_aai_flags": ["Clear of industrial plumes, ESZs, & Dabok RWY 08/26 flight path (>12 km N of ARP)"],
+      "section_42_sc_st_risk": "Low",
+      "conversion_route": "Rural 2026 Rules (SDO)",
+      "verdict": "Highly Favorable (Clean rural conversion & General/OBC titles)"
+    },
+    {
+      "corridor": "East / NE-Clean",
+      "village": "Palana (Palana Kalan / Khurd) & Mavli periphery",
+      "tehsil": "Ghasa / Mavli",
+      "legacy_tehsil": "Mavli",
+      "district": "Udaipur",
+      "authority_status": "Gram Panchayat (Outside UDA)",
+      "legal_risk_level": "Low",
+      "master_plan_zone_note": "Outside UDA (Palana Kalan LGD 105404; Palana Khurd LGD 105405); deep fertile agricultural plains.",
+      "environmental_aai_flags": ["Clear of all industrial zones, ESZs, & airport noise funnel (>12 km N/NE of ARP)"],
+      "section_42_sc_st_risk": "Low",
+      "conversion_route": "Rural 2026 Rules (SDO Mavli/Ghasa)",
+      "verdict": "Highly Favorable (Cleanest legal & title pathway)"
+    },
+    {
+      "corridor": "East / NE-Clean",
+      "village": "Bhatewar",
+      "tehsil": "Vallabhnagar",
+      "legacy_tehsil": "Vallabhnagar",
+      "district": "Udaipur",
+      "authority_status": "Gram Panchayat (Outside UDA)",
+      "legal_risk_level": "Low",
+      "master_plan_zone_note": "Elected Gram Panchayat (Oct 2026; LGD 106730); outside UDA.",
+      "environmental_aai_flags": ["AAI FUNNEL/NOISE CHECK: ~8-10 km ESE of Dabok RWY 26 threshold — check approach noise on-site & AAI CCZM", "NH-27/76 highway setback", "Clear of Debari/Ayad"],
+      "section_42_sc_st_risk": "Low",
+      "conversion_route": "Rural 2026 Rules (SDO Vallabhnagar)",
+      "verdict": "Favorable (Verify RWY 26 approach noise on-site)"
+    },
+    {
+      "corridor": "East / NE-Clean",
+      "village": "Sakroda",
+      "tehsil": "Kurabad",
+      "legacy_tehsil": "Girwa",
+      "district": "Udaipur",
+      "authority_status": "Gram Panchayat (Outside UDA)",
+      "legal_risk_level": "Low",
+      "master_plan_zone_note": "Elected Gram Panchayat (Oct 2026; LGD 106454); outside UDA.",
+      "environmental_aai_flags": ["Perpendicular (~7-10 km S/SSE) to Dabok RWY 08/26 (low jet noise; check CCZM)", "Verify clear of Udaisagar/Berach downstream drainage", "Outside Jaisamand ESZ"],
+      "section_42_sc_st_risk": "Low-Moderate",
+      "conversion_route": "Rural 2026 Rules (SDO Kurabad/Girwa)",
+      "verdict": "Favorable (Verify drainage separation from Udaisagar outflow)"
+    },
+    {
+      "corridor": "East / NE-Clean",
+      "village": "Kurabad (Kurabar)",
+      "tehsil": "Kurabad",
+      "legacy_tehsil": "Girwa",
+      "district": "Udaipur",
+      "authority_status": "Gram Panchayat (Western road fringe touched by UDA 2025/26 expansion)",
+      "legal_risk_level": "Low",
+      "master_plan_zone_note": "Tehsil HQ (LGD sub-district 7156); Kurabad proper is Gram Panchayat outside MP 2031.",
+      "environmental_aai_flags": ["Clear of Sajjangarh ESZ, Jaisamand ESZ, & Debari smelter", ">12 km SE of Dabok ARP"],
+      "section_42_sc_st_risk": "Low-Moderate",
+      "conversion_route": "Rural 2026 Rules (SDO Kurabad)",
+      "verdict": "Favorable (Clean rural conversion)"
+    },
+    {
+      "corridor": "East (AAI/Industrial Caution)",
+      "village": "Dabok / Gudli outer",
+      "tehsil": "Mavli",
+      "legacy_tehsil": "Mavli",
+      "district": "Udaipur",
+      "authority_status": "UDA Master Plan 2031 (Ch. 7 Gudli-Dabok & Ch. 8 Umarda)",
+      "legal_risk_level": "High",
+      "master_plan_zone_note": "Gudli-Dabok Growth Centre = industrial/mixed-use; Dabok = airport/growth-centre DCRs.",
+      "environmental_aai_flags": ["HIGH AAI FLAG: Direct Runway 08/26 funnel & severe jet noise zone", "Mandatory AAI NOCAS", "Gudli borders Debari Zinc Smelter belt"],
+      "section_42_sc_st_risk": "Low",
+      "conversion_route": "Urban 90-A (UDA) + AAI NOC",
+      "verdict": "Auto-Reject / Avoid (Aircraft noise + industrial corridor)"
+    },
+    {
+      "corridor": "EXCLUDED BELTS",
+      "village": "Debari / Madri / Kaladwas / Ayad-Udaisagar / Jhamarkotra",
+      "tehsil": "Girwa / Mavli",
+      "legacy_tehsil": "Girwa / Mavli",
+      "district": "Udaipur",
+      "authority_status": "UDA MP 2031 (Industrial / Mining / Effluent)",
+      "legal_risk_level": "Auto-Reject",
+      "master_plan_zone_note": "Hindustan Zinc Smelter (Debari), RIICO Madri & Kaladwas, Ayad/Berach effluent channel, RSMML Jhamarkotra mines.",
+      "environmental_aai_flags": ["Severe groundwater/soil/air contamination & hard environmental veto"],
+      "section_42_sc_st_risk": "N/A",
+      "conversion_route": "DO NOT EVALUATE",
+      "verdict": "HARD AUTO-REJECT"
+    }
+  ],
+  "conversion_rules_2026": {
+    "rural_rules_2026": {
+      "official_name": "Rajasthan Land Revenue (Use of Agricultural Land for Non-Agricultural Purposes in Rural Areas) Rules, 2026",
+      "notified_date": "2026-09-29",
+      "effective_date": "2026-11-02",
+      "repealed_rules": "Rajasthan Land Revenue (Conversion of Agricultural Land for Non-Agricultural Purposes in Rural Areas) Rules, 2007",
+      "competent_authority": "Sub-Divisional Officer (SDO) — sole authority",
+      "application_mechanism": "Online Form-A + self-assessed DLC premium -> instant system-generated Form-B Non-Agricultural Land Use Order",
+      "post_permission_audit_days": 30,
+      "third_party_rights_lock_in_days": 30,
+      "automatic_mutation_rule": "Rule 13: Automatic revenue record land-class update 1 month after Form-B order (title preserved under Rule 8)",
+      "application_fees_inr": {
+        "residential_unit": 2000,
+        "other_purposes": 20000
+      },
+      "residential_unit_max_area_sqm": 1000,
+      "residential_unit_max_area_sqft": 10764,
+      "previous_2007_residential_cap_sqm": 4000,
+      "conversion_premium_percent_of_dlc": {
+        "residential_unit_upto_1000sqm": 5.0,
+        "residential_colony_over_1000sqm": 10.0,
+        "commercial": 10.0,
+        "institutional_medical": 10.0,
+        "industrial_public_utility": 5.0,
+        "food_processing": 2.5,
+        "renewable_energy": 0.5,
+        "tourism_units_sports": "Exempt subject to conditions"
+      },
+      "enforcement_and_penalties": {
+        "patwari_inspection_frequency": "At least 2 times per year (Form-E)",
+        "unauthorized_use_penalty_multiplier": "4x applicable premium (Rule 7; up from 25% under 2007 Rules)",
+        "fraudulent_declaration_penalty_multiplier": "Cancellation + 2x premium (Rule 14)",
+        "renewable_energy_rule_6b_intimation": "Abolished — commercial RE now requires Form-A + 0.5% DLC + Rs 20,000"
+      },
+      "buyer_strategy_tip": "In Gram Panchayat villages, convert ONLY 800-1,000 sq m (8,611-10,764 sq ft) as a single Residential Unit (5% DLC + Rs 2,000) to house the main residence, integrated Airbnb wing, caretaker room, and swimming pool; retain remaining 15,000-30,000 sq ft as agricultural land for organic farming, orchard, and domestic 5-10 cow shed."
+    },
+    "urban_rules_2026": {
+      "official_name": "Rajasthan Urban Areas (Use of Agricultural Land for Non-agricultural Purposes and Allotment) Rules, 2026",
+      "notification_number": "F.17(2) UDH/Rules/2026",
+      "gazette_date": "2026-11-12",
+      "repealed_rules": "Rajasthan Urban Areas (Permission for Use of Agricultural Land for Non-agricultural Purposes and Allotment) Rules, 2012",
+      "competent_authority": "Udaipur Development Authority (UDA) / Urban Local Body via unified UDH online portal",
+      "application_mechanism": "Online Form A self-declaration -> automated provisional permission -> 10-day scrutiny (10-day cure) -> 30-day automatic mutation if undecided",
+      "lease_tenure_years": 99,
+      "annual_urban_assessment_percent_of_prescribed_res_price": {
+        "residential": 2.5,
+        "mixed_use": 3.5,
+        "commercial": 5.0
+      },
+      "freehold_patta_one_time_multiplier": "10x annual urban assessment (8x waives ongoing lease rent)",
+      "special_prior_state_approval_cities": ["Mount Abu", "Jaisalmer", "Nathdwara", "Pushkar"]
+    }
+  },
+  "farmhouse_bylaws_2025": {
+    "regulation_title": "Model Rajasthan (Urban Area) Building Regulations, 2025",
+    "order_date": "2025-05-12",
+    "uda_statutory_link": "Implemented under Section 88 of Udaipur Development Authority Act, 2023",
+    "farmhouse_clause": "Regulation 4.3.7 & Regulation 4.2 Table-1 (Serial No. 2)",
+    "min_single_farmhouse_plot_sqm": 2500,
+    "min_single_farmhouse_plot_sqft": 26910,
+    "max_ground_coverage_rule": "10% of plot area OR 500 sq m (5,382 sq ft), whichever is less",
+    "max_ground_coverage_30k_sqft_plot_sqft": 3000,
+    "max_height_m": 10.0,
+    "max_floors": "Ground + 1 (G+1)",
+    "additional_plinth_height_m": 1.2,
+    "terrace_permissible_structures_reg_4_16": {
+      "stair_mumty_m": 3.0,
+      "water_tank_m": 3.0,
+      "rooftop_swimming_pool_m": 2.0,
+      "solar_energy_plant_m": 4.5
+    },
+    "bar_far": "Whatever available (effectively <=0.20 within 10% coverage x G+1)",
+    "setbacks_2025_m": {
+      "side_1": 3.0,
+      "side_2": 3.0,
+      "rear": 3.0,
+      "note": "Relaxed from 9.0 m in 2020 Jaipur Bylaws; verify UDA Gazette adoption & front setback per road width"
+    },
+    "min_approach_road_width": {
+      "single_farmhouse_residential_m": 9.0,
+      "single_farmhouse_residential_ft": 30,
+      "commercial_resort_m": 18.0,
+      "commercial_resort_ft": 60,
+      "mandatory_record_requirement": "Must be a recorded public revenue road (Katan Rasta / Gair Mumkin Rasta) on BhuNaksha/Sajra"
+    },
+    "mandatory_open_area_use": "Open land outside residential building must be used for agriculture, agri-based use, plantation, nursery, or orchard (Reg 4.3.7(ii))"
+  },
+  "specific_use_legality": {
+    "domestic_cowshed_5_to_10_cows": {
+      "status": "Permitted as allied agricultural use",
+      "placement_rule": "Locate on unconverted agricultural balance (Gram Panchayat) or open agro-use zone (UDA farmhouse Reg 4.3.7(ii)), downwind of house/pool/Airbnb",
+      "cpcb_rspcb_guidelines_july_2020": {
+        "commercial_dairy_category": "Orange (commercial dairy) / Green (Gaushala) under Water Act 1974 & Air Act 1981",
+        "best_practice_siting": "500 m outside municipal limits, 200 m from NH, 100 m from SH, non-flood-prone, impervious floor, biogas digester + vermicompost pit, wastewater <=100 L/bovine/day, zero discharge to public drains"
+      }
+    },
+    "swimming_pool_300_to_450_sqft": {
+      "status": "Non-agricultural residential recreational amenity",
+      "placement_rule": "MUST be built inside the converted residential/farmhouse footprint (within 1,000 sq m SDO converted block or UDA 90-A site plan). Never build on raw unconverted agricultural khasra (4x penalty risk)."
+    },
+    "solar_3_to_5_kw": {
+      "rooftop_status": "Permitted as integral building utility (up to 4.5 m above terrace per Reg 4.16 Table-10); eligible for AVVNL net metering.",
+      "ground_mount_caution": "2026 Rural Rules abolished Rule 6B intimation-only route for commercial RE projects; mount domestic solar on converted house/caretaker roof or inside converted residential block (or PM-KUSUM for agri pump)."
+    }
+  },
+  "section_42_and_title_audit": {
+    "statute": "Section 42(b) & Section 175, Rajasthan Tenancy Act, 1955",
+    "prohibition": "Sale, gift, bequest, GPA, or compromise transfer of SC khatedari land to non-SC, ST khatedari land to non-ST, or Saharia ST land to non-Saharia is VOID ab initio.",
+    "high_court_reaffirmation": "Rajasthan HC (Feb 2025): Non-SC/ST purchaser gets no khatedari rights and cannot claim adverse possession; State ejectment & vesting under Section 175.",
+    "land_class_filter": {
+      "safe_to_buy": ["Khatedar (General/OBC caste with clean 30-year chain)"],
+      "auto_reject_classes": [
+        "SC/ST Khatedar (for General/OBC buyer)",
+        "Gair Khatedar",
+        "Siwai Chak / Bilanaam / Sarkari",
+        "Charagah / Gochar (pasture)",
+        "Gair Mumkin Talab / Nadi / Nala / Johad / Peta",
+        "Van Bhumi / Reserve or Protected Forest / 1945-46 Mewar Forest",
+        "Mandir Mafi / Doli / Deity (Murti Mandir) / Waqf"
+      ]
+    },
+    "land_ceiling_act_1973": {
+      "irrigated_two_crop_limit_acres": 18,
+      "irrigated_one_crop_limit_acres": 27,
+      "buyer_compliance": "20,000-40,000 sq ft (0.46-0.92 acres) is far below ceiling; execute mandatory Sec 17(2) declaration at registry."
+    },
+    "mandatory_9_step_checklist": [
+      "Certified Jamabandi (<7 days old) via Apna Khata / Patwari checking Khatedar status, caste, Hectares, and zero KCC/bank mortgage",
+      "30-year title & Namantaran (mutation) chain ruling out any historical Sec 42 SC/ST transfer or pending Takseem (partition) / daughter succession claims",
+      "3-5 year Khasra Girdawari verifying actual possession",
+      "30-year Form 15 Non-Encumbrance Certificate (EC) from Sub-Registrar / e-Panjiyan",
+      "BhuNaksha / Sajra / Tarmeem verifying >=30 ft (9 m) recorded Katan Rasta / Gair Mumkin Rasta touching plot",
+      "Written UDA Town Planning zone confirmation (if UDA) or SDO/Forest clearance confirming outside Green Zone-1/2, ESZ, waterbody HFL, Forest, & acquisition",
+      "Physical Paimaish (demarcation) by Patwari/Revenue Inspector with boundary pillars before registration",
+      "Section 17(2) Land Ceiling declaration at Sub-Registrar",
+      "Respect 30-day audit lock-in under 2026 Rural/Urban Conversion Rules (no third-party transfer during audit)"
+    ]
+  },
+  "environmental_and_aai_zones": {
+    "sajjangarh_wls_esz": {
+      "notification_number": "S.O. 435(E)",
+      "gazette_date": "2017-02-14",
+      "draft_notification": "S.O. 2807(E) dated 2015-10-13",
+      "protected_area_sqkm": 5.19,
+      "esz_area_sqkm": 28.7,
+      "extent_description": "250 meters to 5 kilometers from Sajjangarh Wildlife Sanctuary boundary",
+      "notified_villages_annexure_iv": [
+        {"name": "Bari", "lat": 24.6157, "lng": 73.6437},
+        {"name": "Sanatorium", "lat": 24.6289, "lng": 73.6370},
+        {"name": "Chhota Hawala", "lat": 24.6059, "lng": 73.6562},
+        {"name": "Bara Hawala", "lat": 24.5974, "lng": 73.6562},
+        {"name": "Sajjangarh", "lat": 24.5930, "lng": 73.6401},
+        {"name": "Golera", "lat": 24.5873, "lng": 73.6306},
+        {"name": "Darara", "lat": 24.5949, "lng": 73.6244},
+        {"name": "Ratakhet", "lat": 24.5823, "lng": 73.6524},
+        {"name": "Odi", "lat": 24.5939, "lng": 73.6036}
+      ],
+      "esz_boundary_polygon_annexure_iii": [
+        {"id": "E01", "lat": 24.6726, "lng": 73.6364},
+        {"id": "E02", "lat": 24.6421, "lng": 73.6233},
+        {"id": "E03", "lat": 24.6323, "lng": 73.6142},
+        {"id": "E04", "lat": 24.6228, "lng": 73.6171},
+        {"id": "E05", "lat": 24.6144, "lng": 73.6159},
+        {"id": "E06", "lat": 24.6040, "lng": 73.6029},
+        {"id": "E07", "lat": 24.5909, "lng": 73.6026},
+        {"id": "E08", "lat": 24.5786, "lng": 73.6015},
+        {"id": "E09", "lat": 24.5812, "lng": 73.6092},
+        {"id": "E10", "lat": 24.5922, "lng": 73.6081},
+        {"id": "E11", "lat": 24.5921, "lng": 73.6130},
+        {"id": "E12", "lat": 24.5747, "lng": 73.6180},
+        {"id": "E13", "lat": 24.5821, "lng": 73.6407},
+        {"id": "E14", "lat": 24.5717, "lng": 73.6541},
+        {"id": "E15", "lat": 24.5838, "lng": 73.6536},
+        {"id": "E16", "lat": 24.5840, "lng": 73.6602},
+        {"id": "E17", "lat": 24.6006, "lng": 73.6626},
+        {"id": "E18", "lat": 24.6114, "lng": 73.6728},
+        {"id": "E19", "lat": 24.6238, "lng": 73.6512},
+        {"id": "E20", "lat": 24.6299, "lng": 73.6321}
+      ],
+      "key_prohibitions": "Zero new commercial hotels/resorts or commercial construction within 1 km of PA boundary (or ESZ edge); strict Zonal/Tourism Master Plan control beyond 1 km; tree felling barred without State permission; commercial groundwater extraction banned. Upheld by Raj HC on 1 Sept 2026 (2026:RJ-JD:42825)."
+    },
+    "jaisamand_wls_esz": {
+      "notification_number": "S.O. 2631(E)",
+      "gazette_date": "2020-08-06",
+      "protected_area_sqkm": 52.342,
+      "esz_area_sqkm": 220.118,
+      "extent_description": "1.60 km to 8.90 km across Girwa, Sarada, and Salumbar tehsils",
+      "impact_on_15_30km_shortlist": "Verified via official Annexure list that all 15-30 km South/SE candidates (Kewda, Kurabad, Sakroda, Umarda, Tidi, Barapal, Paduna) lie OUTSIDE Jaisamand ESZ. Nearest Girwa ESZ village is Basu (24.3769°N, 73.8631°E, >40 km SSE)."
+    },
+    "uda_lake_conservation_green_zones": {
+      "green_zone_1": "Fateh Sagar, Pichola, Badi, Swaroop Sagar, Udaisagar/Purohiton Ka Talab catchments — ZERO construction, plantation only; 90-A conversions void (Vikas Modi, July 2026).",
+      "green_zone_2": "Peripheral ecological buffer — severely restricted; special clearances required; avoid for farmhouse conversion."
+    },
+    "maharana_pratap_airport_dabok_aai": {
+      "icao": "VAUD",
+      "iata": "UDR",
+      "arp_lat": 24.6183,
+      "arp_lng": 73.8928,
+      "arp_dms": "24°37'06\"N 073°53'34\"E",
+      "elevation_ft": 1684,
+      "elevation_m_amsl": 513,
+      "runway": "08 / 26",
+      "runway_length_m": 2281,
+      "runway_orientation": "WSW-ENE (~072°/252° magnetic)",
+      "regulatory_basis": "MoCA G.S.R. 751(E), AAI CCZM / NOCAS (20 km ARP radius; UDA Building Plan Approval Doc A9 requires AAI NOC where applicable)",
+      "direct_funnel_noise_auto_reject": ["Dabok", "Gudli", "Immediate WSW/ENE runway centerline <6 km of ARP"],
+      "moderate_check_pockets": ["Bhatewar (~8-10 km ESE of RWY 26 threshold — verify on-site jet approach noise & CCZM)"],
+      "low_noise_perpendicular_pockets": ["Khemli", "Ghasa", "Palana", "Mavli (8-15 km N/NNE of ARP)", "Sakroda", "Kurabad (8-14 km S/SSE of ARP)"]
+    }
+  },
+  "homestay_scheme_2026": {
+    "official_name": "Rajasthan Homestay (Paying Guest House) Scheme, 2026",
+    "notified_month": "2026-02",
+    "repealed_schemes": "Rajasthan Paying Guest House Scheme 2012 / 2021",
+    "max_lettable_rooms": 8,
+    "max_beds": 24,
+    "owner_residency_mandatory": false,
+    "eligible_operators": ["Owner", "Registered Lessee (>=3-year lease)", "Disclosed Caretaker"],
+    "premises_requirement": "Must operate inside a fully residential premises (no commercial resort conversion required)",
+    "categories_and_fees_inr": {
+      "silver": {
+        "registration_renewal_fee_inr": 1000,
+        "min_room_sqft": 60,
+        "min_bath_sqft": 30
+      },
+      "gold": {
+        "registration_renewal_fee_inr": 2000,
+        "min_room_sqft": 120,
+        "min_bath_sqft": 60,
+        "key_extras": ["Mandatory attached bathroom", "AC/heating", "Wi-Fi", "Smoke detectors", "Security & parking"]
+      }
+    },
+    "registration_portal": "Rajasthan SSO (sso.rajasthan.gov.in) or Tourist Reception Centre (TRC)",
+    "temporary_certificate_working_days": 7,
+    "physical_inspection_window_months": 3,
+    "permanent_validity_years": 2,
+    "deemed_approval": true,
+    "foreign_guest_reporting": {
+      "statute": "Immigration and Foreigners Act, 2025 & Rules, 2025 (Rule 17), effective 2025-09-01",
+      "form": "Form III (replaces old Form C) on indianfrro.gov.in",
+      "deadline": "Within 24 hours of check-in AND within 24 hours of check-out (includes OCI cardholders)",
+      "non_compliance_compounding_fine_inr": 50000
+    },
+    "gst_and_tds": {
+      "gst_registration_threshold_inr": 2000000,
+      "gst_rate_above_threshold": "5% without ITC for non-specified premises (tariff <= Rs 7,500/night); 18% with ITC if specified premises > Rs 7,500/night",
+      "ota_reverse_charge": "CGST Section 9(5): OTAs (Airbnb/MMT) handle GST on bookings for unregistered hosts",
+      "ota_tds": "1% TDS under Income Tax Section 194-O",
+      "fssai_note": "Basic FSSAI registration required if serving paid meals beyond complimentary breakfast"
+    }
+  },
+  "ltcg_section_54_82_caution": {
+    "mandatory_disclaimer": "VERIFY WITH A CHARTERED ACCOUNTANT BEFORE SIGNING THE CYBERZON FLAT SALE DEED.",
+    "statute_mapping": {
+      "sales_before_2026_04_01": "Section 54, Income-tax Act, 1961",
+      "sales_on_or_after_2026_04_01": "Section 82, Income-tax Act, 2025 (with Section 536 savings)",
+      "ltcg_rate_regime": "Finance (No. 2) Act, 2024: 12.5% without indexation OR 20% with indexation tax-cap grandfathering for resident individuals on property acquired before 23 July 2024"
+    },
+    "key_rules": {
+      "reinvestment_quantum": "Only the LTCG amount (not full sale consideration), capped at Rs 10 Crore",
+      "section_54b_inapplicable": "Section 54B (buying agricultural land) ONLY applies when selling agricultural land — CANNOT be used when selling a Cyberzon residential flat",
+      "raw_land_only_ineligible": "Purchasing agricultural or vacant residential land alone gives ZERO Section 54/82 exemption",
+      "construction_deadline_years": 3,
+      "cgas_deposit_deadline": "Unspent LTCG must be deposited in a designated PSU bank Capital Gains Account Scheme (CGAS) account BEFORE filing ITR and strictly on/before Section 139(1) due date (normally 31 July). Regular FDs/savings accounts DO NOT qualify.",
+      "cgas_account_types": {
+        "type_a": "Savings account — for phased construction payments (Form C/D withdrawals; 60-day utilization rule)",
+        "type_b": "Term deposit — for lump-sum parking (must transfer to Type A before withdrawal)"
+      },
+      "new_house_lock_in_years": 3
+    },
+    "conflict_with_buyer_plan": "Buyer's 'Years 2-5 slow build' plan conflicts with the strict 36-month construction-completion deadline from flat sale date. Unspent CGAS balance becomes taxable as LTCG in Year 3.",
+    "litigation_risk_on_agricultural_land": "While courts (e.g., Smt. Asha George v. ITO, Kerala HC; Ashish Bhatia v. ITO, Apr 2026) allowed Section 54/54F on residential farmhouses + appurtenant land, AOs scrutinize agricultural plots without formal NA/residential conversion or genuine habitable house completion.",
+    "ca_verified_mitigation_options": [
+      "Option A: Convert 800-1,000 sq m residential block in Year 0-1, park unspent LTCG in CGAS Type A, and complete a habitable Phase 1 residential house (~1,200-1,500 sq ft with electricity/water/completion proof) within 30-34 months of flat sale; add pool & extra wings in Years 4-5.",
+      "Option B: Deploy up to Rs 50 Lakh of LTCG into Section 54EC bonds (5-year lock-in, within 6 months of sale) to reduce 3-year construction pressure.",
+      "Option C: Budget upfront for LTCG tax if strictly deferring house build past Year 3."
+    ]
+  },
+  "mewar_area_units": {
+    "critical_warning": "Official Apna Khata Jamabandi records use Hectares, while Udaipur/Mewar brokers simultaneously quote Kachcha Bigha (17,424 sq ft; ~17,452 sq ft on some portals) and Pucca Bigha (27,225 sq ft) — a 56.25% land area difference. Always contract in Hectares / sq m / sq ft from the Jamabandi.",
+    "conversion_factors": {
+      "kachcha_bigha_sqft": 17424,
+      "kachcha_bigha_sqyd": 1936,
+      "kachcha_bigha_sqm": 1618.74,
+      "kachcha_bigha_acres": 0.4,
+      "kachcha_bigha_hectares": 0.161874,
+      "pucca_bigha_sqft": 27225,
+      "pucca_bigha_sqyd": 3025,
+      "pucca_bigha_sqm": 2529.29,
+      "pucca_bigha_acres": 0.625,
+      "pucca_bigha_hectares": 0.252929,
+      "biswa_per_bigha": 20,
+      "kachcha_biswa_sqft": 871.2,
+      "pucca_biswa_sqft": 1361.25,
+      "acre_sqft": 43560,
+      "acre_sqm": 4046.86,
+      "acre_kachcha_bigha": 2.5,
+      "acre_pucca_bigha": 1.6,
+      "hectare_sqft": 107639.1,
+      "hectare_sqm": 10000,
+      "hectare_acres": 2.47105,
+      "hectare_kachcha_bigha": 6.1776,
+      "hectare_pucca_bigha": 3.9537
+    },
+    "tehsil_conventions": [
+      {"tehsil": "Girwa", "district": "Udaipur", "official_record": "Hectare", "local_broker_practice": "Both Kachcha (17,424/~17,452 sq ft) & Pucca (27,225 sq ft); Kachcha very common in South/SW Girwa"},
+      {"tehsil": "Badgaon", "district": "Udaipur", "official_record": "Hectare", "local_broker_practice": "Both Pucca (27,225 sq ft) & Kachcha (17,424 sq ft); Pucca/sq ft common in Amberi-Chirwa-Iswal resort belt"},
+      {"tehsil": "Barapal", "district": "Udaipur", "official_record": "Hectare", "local_broker_practice": "Predominantly Kachcha (17,424 sq ft) in rural speech; sq ft on highway/resort pockets"},
+      {"tehsil": "Mavli & Ghasa", "district": "Udaipur", "official_record": "Hectare", "local_broker_practice": "Both Pucca (27,225 sq ft) & Kachcha (17,424 sq ft); Pucca/Hectare common in larger plains deals"},
+      {"tehsil": "Gogunda", "district": "Udaipur", "official_record": "Hectare", "local_broker_practice": "Kachcha (17,424 sq ft) & Pucca (27,225 sq ft) — verify village settlement chain with Patwari"},
+      {"tehsil": "Vallabhnagar", "district": "Udaipur", "official_record": "Hectare", "local_broker_practice": "Pucca (27,225 sq ft) & Hectare common on Bhatewar plains; Kachcha also heard"},
+      {"tehsil": "Kurabad (Kurabar)", "district": "Udaipur", "official_record": "Hectare", "local_broker_practice": "Both Kachcha (17,424 sq ft) & Pucca (27,225 sq ft)"},
+      {"tehsil": "Khamnor / Delwara", "district": "Rajsamand", "official_record": "Hectare", "local_broker_practice": "Pucca (27,225 sq ft), Kachcha (17,424 sq ft), and sq ft; note separate Rajsamand e-Panjiyan DLC schedule"}
+    ]
+  },
+  "hard_auto_reject_list": [
+    {
+      "id": "REJECT-01",
+      "category": "UDA Green Zone-1 (Lake Conservation & Catchments)",
+      "pockets": ["Fateh Sagar catchment", "Pichola catchment", "Badi Lake catchment", "Swaroop Sagar catchment", "Udaisagar HFL", "Purohiton Ka Talab HFL", "Hawala", "Sisarma lakeside", "Rani Road"],
+      "citation": "UDA Master Plan 2031; Gulab Kothari (Raj HC 2017/2018); Vikas Modi v. State (Raj HC, 17 July 2026); Abdul Rahman v. State",
+      "severity": "HARD_VETO",
+      "reason": "Zero construction permitted; any 90-A order or patta on Green Zone-1 / Gair Mumkin Talab is void."
+    },
+    {
+      "id": "REJECT-02",
+      "category": "Sajjangarh Wildlife Sanctuary ESZ",
+      "pockets": ["Bari", "Sanatorium", "Chhota Hawala", "Bara Hawala", "Sajjangarh", "Golera", "Darara", "Ratakhet", "Odi", "Thoor Magra / Makreda / Kaler forest blocks", "Sanctuary-adjacent Sisarma / Kodiyat / Morwania slopes"],
+      "citation": "MoEFCC S.O. 435(E) (14 Feb 2017); NGT Anil Mehta (31 July 2023); Raj HC Jodhpur 1 Sept 2026 (2026:RJ-JD:42825)",
+      "severity": "HARD_VETO",
+      "reason": "Active UDA sealing & demolition zone; even pre-2017 conversions/pattas cannot authorize construction/expansion."
+    },
+    {
+      "id": "REJECT-03",
+      "category": "Industrial, Smelter, Mining & Effluent Belts",
+      "pockets": ["Debari (Hindustan Zinc Smelter)", "Madri Industrial Area (RIICO)", "Kaladwas Industrial Area (RIICO)", "Ayad/Berach downstream into Udaisagar", "Jhamarkotra rock-phosphate mines", "Inner Umarda Growth Centre industrial zone"],
+      "citation": "UDA MP 2031 (Ch. 7 & Ch. 8); Buyer Hard Environmental Veto",
+      "severity": "HARD_VETO",
+      "reason": "Groundwater/heavy-metal/sewage contamination, industrial air pollution, and industrial land-use conflict."
+    },
+    {
+      "id": "REJECT-04",
+      "category": "SC/ST Khatedari Land (Section 42 Violation)",
+      "pockets": ["Any SC/ST Khasra district-wide (highest incidence in Barapal, Alsigarh, Popalti, Pai, Kaya, Paduna, Tidi, Kewda, Gogunda)"],
+      "citation": "Section 42(b) & Section 175, Rajasthan Tenancy Act, 1955; Raj HC Feb 2025",
+      "severity": "HARD_VETO",
+      "reason": "Transfer to General/OBC buyer is void ab initio; no title or adverse possession; State eviction risk."
+    },
+    {
+      "id": "REJECT-05",
+      "category": "Notified Forest, Aravalli Slopes, Charagah & Non-Transferable Classes",
+      "pockets": ["Eklingji R/F", "Kewda Ki Nal R/F", "Kathar P/F", "Majawad 1945/46 Mewar Forest Khasras", "Any Charagah / Gair Khatedar / Siwai Chak / Mandir Mafi parcel"],
+      "citation": "Forest (Conservation) Act, 1980; Raj HC LRs of Kanhiya Lal v. BOR (2022); 2026 Rural/Urban Conversion Rules",
+      "severity": "HARD_VETO",
+      "reason": "Non-convertible and non-transferable; statutory demolition/eviction liability."
+    },
+    {
+      "id": "REJECT-06",
+      "category": "Landlocked / Unrecorded Approach Road (<30 ft Katan Rasta)",
+      "pockets": ["Any parcel lacking >=30 ft (9 m) recorded Katan Rasta / Gair Mumkin Rasta on BhuNaksha/Sajra"],
+      "citation": "Model Rajasthan Building Regulations, 2025 (Reg 4.2); UDA 90-A & 2026 Rural Rules",
+      "severity": "HARD_VETO",
+      "reason": "Blocks legal conversion, building permission, bank loans, and heavy construction/fodder truck access."
+    },
+    {
+      "id": "REJECT-07",
+      "category": "Dabok Airport Direct Runway 08/26 Funnel & Noise Cone",
+      "pockets": ["Dabok", "Gudli", "Immediate WSW/ENE runway 08/26 approach centerline <6 km of ARP (24.6183°N, 73.8928°E)"],
+      "citation": "MoCA G.S.R. 751(E); AAI eAIP VAUD; AAI CCZM / NOCAS; UDA Doc A9",
+      "severity": "HARD_VETO",
+      "reason": "Severe jet takeoff/landing noise destroys residence/Airbnb livability plus AAI obstacle height curbs."
+    },
+    {
+      "id": "REJECT-08",
+      "category": "Unverified UDA 70-Village Expansion Plots (Without Written TP Clearance)",
+      "pockets": ["Kailashpuri", "Chirwa", "Iswal", "Ghasiyar", "Asana", "Chandesara", "Nandwel (if bought without written UDA TP zone letter)"],
+      "citation": "UDA Act, 2023 Sec 2(20); Patrika 29 Apr 2026 (no finalized Master Plan sheet)",
+      "severity": "CONDITIONAL_HOLD",
+      "reason": "Risk of adverse future zoning (Green/Fringe/Road ROW) once expanded Master Plan is notified; require written UDA TP letter first."
+    }
+  ],
+  "sources": [
+    {"title": "MoEFCC Final Gazette S.O. 435(E) — Sajjangarh Wildlife Sanctuary ESZ (14 Feb 2017)", "url": "https://moef.gov.in/uploads/2017/06/Sajjangarh%20Wildlife%20Sanctuary%2C%20Rajasthan.pdf"},
+    {"title": "MoEFCC Final Gazette S.O. 2631(E) — Jaisamand Wildlife Sanctuary ESZ (6 Aug 2020)", "url": "https://moef.gov.in/uploads/2019/10/jaismund.pdf"},
+    {"title": "UDA Master Plan 2011-2031 & Online Services", "url": "https://uitudaipur.org/uda/onlineservices/"},
+    {"title": "UDA 70 New Villages Expansion Report (Oct 2026)", "url": "https://udaipurmirror.com/udaipur-news/udaipur-development-authority-uda-70-new-villages-expansion-master-plan/"},
+    {"title": "AgriZameen Udaipur Master Plan 2031 & Oct 2026 6-Village Removal", "url": "https://agrizameen.com/rajasthan/master-plans/udaipur/"},
+    {"title": "1acre.in Udaipur Master Plan 2031 Zone Guide", "url": "https://1acre.in/map-layers/rajasthan/udaipur-masterplan"},
+    {"title": "JSA Prism Real Estate Oct 2026 — Rajasthan Rural Land Conversion Rules 2026", "url": "https://www.jsalaw.com/newsletters-and-updates/jsa-prism-real-estate-october-2026/"},
+    {"title": "RentalGini — Rajasthan Urban Areas Land Conversion Rules 2026 (12 Nov 2026)", "url": "https://www.rentalgini.com/blogs/rajasthans-new-land-conversion-rules-2026"},
+    {"title": "FrontDesk Architects — Model Rajasthan Building Regulations 2025 (Reg 4.2 & 4.3.7)", "url": "https://frontdesk.co.in/building-bye-laws/regulation-4-2-standards-for-building-construction-building-bye-laws-2025/"},
+    {"title": "AgriZameen — Gulab Kothari, Vikas Modi (July 2026) & Sajjangarh ESZ (Sept 2026) Judgments", "url": "https://agrizameen.com/blogs/land-conversion-90a-master-plan-gulab-kothari-rajasthan.html"},
+    {"title": "Indian Kanoon — Sulochana Kataria v. State of Rajasthan (1 Sept 2026, 2026:RJ-JD:42825)", "url": "https://indiankanoon.org/doc/171545403/"},
+    {"title": "AAI eAIP India — Maharana Pratap Airport Udaipur (VAUD)", "url": "https://aim-india.aai.aero.in/eAIP_Archive/31-12-2020/eAIP/IN-AD%202.1VAUD-en-GB.html"},
+    {"title": "Swabha & Rudraleela — Rajasthan Homestay (Paying Guest House) Scheme 2026", "url": "https://rudraleela.in/resources/rajasthan-homestay-registration"},
+    {"title": "AssureOffice — Income Tax Section 54 / Section 82 (2025 Act) & CGAS Guide (Oct 2026)", "url": "https://assureoffice.in/indialaw/section-54-vs-54f-capital-gains-exemption-rules-cgas-timelines"},
+    {"title": "CPCB Guidelines for Environmental Management of Dairy Farms & Gaushalas (July 2020)", "url": "https://bspcb.bihar.gov.in/Guidelines_DairyFarms%20&%20Gaushalas_CPCB_July_2020.pdf"},
+    {"title": "Farmland India — Bigha & Biswa in Rajasthan (Pucca vs Kachcha)", "url": "https://www.farmlandindia.com/wiki/land-measurement-units/bigha-biswa-rajasthan"}
+  ]
+}

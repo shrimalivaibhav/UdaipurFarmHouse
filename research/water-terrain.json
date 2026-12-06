@@ -1,0 +1,2025 @@
+{
+  "metadata": {
+    "agent": "water-terrain",
+    "generated_date": "2026-12-06",
+    "city_center_reference": {
+      "name": "Surajpole / Clock Tower, Udaipur",
+      "lat": 24.5854,
+      "lng": 73.7125
+    },
+    "radius_km_target": {
+      "min": 15,
+      "max": 30
+    },
+    "candidate_counts": {
+      "total": 18,
+      "hill_valley": 12,
+      "fertile_flat": 6
+    },
+    "primary_data_baseline": "CGWB National Compilation on Dynamic Ground Water Resources of India 2025 (Nov 2025), CGWB Annual Ground Water Quality Report 2025, MoEFCC Sajjangarh WLS ESZ Gazette (Feb 2017), NIH Roorkee Udaipur Evaporation Study, Pareta (2024) Nature Scientific Reports Ayad Basin FEFLOW Model, OpenStreetMap Nominatim verified coordinates."
+  },
+  "district_summary": {
+    "assessment_source": "CGWB & Ministry of Jal Shakti \u2014 National Compilation on Dynamic Ground Water Resources of India, 2025 (Nov 2025) + Rajasthan GWRA 2023",
+    "udaipur_district_2025": {
+      "total_annual_recharge_ham": 33242.71,
+      "natural_discharges_ham": 3292.02,
+      "annual_extractable_resource_ham": 29950.69,
+      "current_annual_extraction_ham": {
+        "irrigation": 23941.4,
+        "industrial": 2059.79,
+        "domestic": 3972.54,
+        "total": 29973.72
+      },
+      "stage_of_extraction_pct_2025": 100.08,
+      "district_category_2025": "Over-Exploited",
+      "historical_trend_pct": {
+        "2013": 96.0,
+        "2017": 101.3,
+        "2020": 100.2,
+        "2022": 101.8,
+        "2023": 102.4,
+        "2024": 102.7,
+        "2025": 100.08
+      },
+      "assessment_units_breakdown_2025": {
+        "total_units": 18,
+        "safe": 0,
+        "semi_critical": 3,
+        "critical": 8,
+        "over_exploited": 7,
+        "saline": 0,
+        "semi_critical_units": [
+          "Jhalara",
+          "Salumbar (88.22%)",
+          "Sarada (88.08%)"
+        ],
+        "critical_units": [
+          "Girwa_Rural",
+          "Bhindar (Vallabhnagar)",
+          "Phalasiya",
+          "Gogunda",
+          "Kurawar (Kurabad)",
+          "Semari",
+          "Jhadol",
+          "Sayra"
+        ],
+        "over_exploited_units": [
+          "Kotra",
+          "Mavli",
+          "Kherwara",
+          "Rishabhdev",
+          "Bargaon (Badgaon)",
+          "Udaipur_Urban",
+          "Lasadiya"
+        ]
+      },
+      "average_annual_rainfall_mm": 627.8,
+      "monsoon_share_pct": 90,
+      "avg_rainy_days_per_year": 30,
+      "drought_return_note": "57.2% of years (1957-2020) recorded below-average rainfall (<628 mm); surplus recharge occurs only when annual rainfall exceeds ~700 mm (Shyam et al., Water 2022)."
+    },
+    "rajsamand_district_2025": {
+      "total_annual_recharge_ham": 12510.96,
+      "annual_extractable_resource_ham": 11259.85,
+      "current_annual_extraction_ham": 13586.56,
+      "stage_of_extraction_pct_2025": 120.66,
+      "district_category_2025": "Over-Exploited",
+      "assessment_units_breakdown_2025": {
+        "total_units": 7,
+        "safe": 0,
+        "semi_critical": 0,
+        "critical": 2,
+        "over_exploited": 5,
+        "critical_units": [
+          "Khamnor",
+          "Kumbhalgarh"
+        ],
+        "over_exploited_units": [
+          "Deogarh",
+          "Railmagra",
+          "Bhim",
+          "Rajsamand",
+          "Amet"
+        ]
+      }
+    }
+  },
+  "block_hydrogeology_audit": [
+    {
+      "block_cgwb_name": "Girwa_Rural",
+      "common_tehsils": "Girwa, Barapal (rural outer)",
+      "district": "Udaipur",
+      "cgwb_category_2025": "Critical",
+      "cgwb_category_2024": "Critical",
+      "stage_of_extraction_note": "90%\u2013100% (Critical in GWRA 2023, 2024 & 2025 after CGWB split Udaipur_Urban out of legacy Girwa which previously read 116.65% Over-Exploited; extractable 2,296.5 Ham in 2023).",
+      "stage_pct_estimate_or_verified": "90\u2013100% (Critical; legacy combined Girwa was 116.65%)",
+      "dominant_lithology": "Aravalli Supergroup \u2014 phyllite, dolomitic marble/limestone, quartzite, greywacke; thin Quaternary valley fill along Wakal/Sabarmati & seasonal nullahs.",
+      "aquifer_type": "Unconfined weathered zone (6\u201330 m) & semi-confined fractured hard-rock (30\u2013100 m); Sy ~0.015\u20130.04 in compact rock, 0.16 in weathered dolomite/phyllite.",
+      "typical_well_yield_m3_day": "20\u2013200 (dolomitic/valley fractures) / 10\u201340 (ridge quartzite/phyllite)",
+      "pre_monsoon_dtw_mbgl": "8\u201320 m (valley floors 6\u201314 m; hill slopes >20 m or dry)",
+      "post_monsoon_dtw_mbgl": "2\u20138 m (rapid 3\u20136 m seasonal rebound in valleys)",
+      "soil_type": "Clay loam to heavy clay in valleys; shallow gravelly lithosols on ridges (lime-dominated per KVK Udaipur).",
+      "chemical_quality_flags": {
+        "ec_tds": "Moderate in rural west/south (400\u20131,200 mg/L); SEVERE in east Girwa industrial/Ayad plume (up to 4,270 mg/L).",
+        "fluoride": "Low\u2013moderate in west/south (<1.0 mg/L); SEVERE around Umarda\u2013Lakkadwas\u2013Jhamarkotra rock-phosphate belt (>1.5\u20134.13 mg/L, documented bovine osteo-fluorosis).",
+        "nitrate": "Sporadic agricultural/sewage exceedances (>45 mg/L, up to 650 mg/L in Ayad/Baleecha/Titardi plumes).",
+        "heavy_metals": "Elevated Zn/Pb/Cd/H-acid legacy near Debari, Bichhri, Madri, Kaladwas & Zawar tailing dam; clean in SW/West Wakal valleys (Alsigarh, Pai, Barapal, Kaya)."
+      },
+      "farmhouse_hydro_verdict": "Viable ONLY in clean SW/West valley-floor pockets (Alsigarh, Pai, Popalti, Kaya, Barapal) with check-dam/stream recharge; STRICT VETO on Eastern industrial Girwa & rocky hilltops."
+    },
+    {
+      "block_cgwb_name": "Udaipur_Urban",
+      "common_tehsils": "Udaipur Municipal Core (Reference \u2014 Excluded by 15\u201330 km rule)",
+      "district": "Udaipur",
+      "cgwb_category_2025": "Over-Exploited",
+      "cgwb_category_2024": "Over-Exploited",
+      "stage_of_extraction_note": "99.9% Critical in 2023 (617.4 / 618.2 Ham); crossed >100% Over-Exploited in GWRA 2024 & 2025.",
+      "stage_pct_estimate_or_verified": ">100% (99.9% in 2023 \u2192 Over-Exploited in 2024\u20132025)",
+      "dominant_lithology": "Aravalli phyllite, greywacke, dolomitic limestone, urbanized Ayad valley fill.",
+      "aquifer_type": "Urbanized unconfined/fractured phyllite with high municipal pumping.",
+      "typical_well_yield_m3_day": "20\u201380 (heavily depleted in summer)",
+      "pre_monsoon_dtw_mbgl": "12\u201325 m",
+      "post_monsoon_dtw_mbgl": "4\u201312 m",
+      "soil_type": "Urbanized / clay loam",
+      "chemical_quality_flags": {
+        "ec_tds": "Elevated (800\u20132,500+ mg/L)",
+        "fluoride": "Sporadic >1.5 mg/L",
+        "nitrate": "High urban sewage nitrate (>45\u2013200+ mg/L)",
+        "heavy_metals": "Elevated along Ayad urban drain & MIA/Kaladwas fringe"
+      },
+      "farmhouse_hydro_verdict": "EXCLUDED (inside core municipal limits & Over-Exploited)."
+    },
+    {
+      "block_cgwb_name": "Bargaon",
+      "common_tehsils": "Badgaon (North & NW Corridor: Kailashpuri, Nagda, Iswal, Ghasiyar, Loshing)",
+      "district": "Udaipur",
+      "cgwb_category_2025": "Over-Exploited",
+      "cgwb_category_2024": "Over-Exploited",
+      "stage_of_extraction_note": "Over-Exploited (>100%) across GWRA 2023, 2024 & 2025 (2023 annual extractable = 1,033.9 Ham, total recharge = 1,148.7 Ham \u2014 smallest extractable base of major peri-urban blocks, heavily stressed by resort/villa & farm borewells!).",
+      "stage_pct_estimate_or_verified": ">100% (Over-Exploited in 2023, 2024 & 2025)",
+      "dominant_lithology": "Aravalli Supergroup \u2014 phyllite, mica-schist, dolomitic marble bands, quartzite ridges, plus localized intermontane valley fill.",
+      "aquifer_type": "Weathered phyllite/schist & karstified dolomitic marble contacts in valleys; fractured hard-rock below 30 m.",
+      "typical_well_yield_m3_day": "25\u2013150 in valley-fill/lake-recharged zones (e.g., CTAE well Manpura Lakhawali 654 m\u00b3/day, Bhilon Ka Bedla 639 m\u00b3/day); drops to <15 m\u00b3/day on ridges in May.",
+      "pre_monsoon_dtw_mbgl": "10\u201322 m (5\u201312 m near Bagela/Madar/Lakhawali recharge lenses; >22 m away from valleys)",
+      "post_monsoon_dtw_mbgl": "3\u201310 m",
+      "soil_type": "Lime-dominated clay loam in flat valleys; stony shallow soils on Aravalli hill flanks.",
+      "chemical_quality_flags": {
+        "ec_tds": "Generally fresh to moderately hard (400\u20131,100 mg/L); hard water (Ca-Mg-HCO3) in dolomitic pockets.",
+        "fluoride": "Low\u2013moderate (<1.5 mg/L in most valley wells; spot-test mandatory in deep >400 ft bores).",
+        "nitrate": "Low in rural north/NW; localized >45 mg/L near intensive farms/septic tanks.",
+        "heavy_metals": "Clean (zero major industrial/mining effluent in North/NW Badgaon)."
+      },
+      "farmhouse_hydro_verdict": "HIGH CAUTION despite premier Airbnb/livability appeal: because Bargaon block is Over-Exploited, buy ONLY valley-floor parcels anchored by perennial/anicut recharge (Nagda/Bagela lens, Iswal/Ghasiyar/Loshing valley floors) with mandatory VES survey + lined talai + recharge shaft."
+    },
+    {
+      "block_cgwb_name": "Mavli",
+      "common_tehsils": "Mavli, Ghasa (NE Corridor: Khemli, Ghasa, Palana Khurd/Kalan, Nahar Magra)",
+      "district": "Udaipur",
+      "cgwb_category_2025": "Over-Exploited",
+      "cgwb_category_2024": "Over-Exploited",
+      "stage_of_extraction_note": "Verified 131.47% Over-Exploited in CGWB Rajasthan GWRA 2023 (Extractable 3,000.3 Ham vs Extraction 3,944.5 Ham \u2014 92.6% irrigation draft); remained Over-Exploited in 2024 & 2025.",
+      "stage_pct_estimate_or_verified": "131.47% (Verified 2023; Over-Exploited in 2024\u20132025)",
+      "dominant_lithology": "Archaean Bhilwara Supergroup (Mangalwar Complex) \u2014 biotite gneiss, migmatite, mica schist, granitic intrusions with weathered pediment & clay-loam overburden.",
+      "aquifer_type": "Weathered & fractured gneiss/schist (20\u201360 m\u00b3/day typical) + buried pediment; slower transmissivity than valley dolomite.",
+      "typical_well_yield_m3_day": "20\u201360 (weathered gneiss/schist; higher near village tanks/buried paleochannels)",
+      "pre_monsoon_dtw_mbgl": "15\u201328 m (CGWB flags >20 m deep pre-monsoon water levels in parts of Mavli!)",
+      "post_monsoon_dtw_mbgl": "6\u201314 m",
+      "soil_type": "Deep fertile clay loam / black-brown lime-rich agricultural plains \u2014 best soil depth for organic farming & fodder.",
+      "chemical_quality_flags": {
+        "ec_tds": "Moderate to locally elevated (600\u20132,000+ mg/L; CGWB/Shyam 2022 flagged isolated NE pockets >1,500\u20133,000 \u00b5S/cm).",
+        "fluoride": "Moderate\u2013High geogenic risk in granitic/gneissic pockets (>1.5 mg/L sporadic \u2014 RO mandatory for drinking).",
+        "nitrate": "Moderate agricultural fertilizer nitrate risk (>45 mg/L in intensively farmed shallow wells).",
+        "heavy_metals": "Clean in Khemli/Ghasa/Palana (upgradient/north of Debari & Dabok; avoid Gudli/Debari fringe)."
+      },
+      "farmhouse_hydro_verdict": "Best deep fertile flat soil & cleanest titles in Udaipur, BUT highest block extraction (131.47% OE) & deeper water tables (>20 m pre-monsoon). Requires 400\u2013550 ft borewell + lined talai + borewell recharge shaft + NABL TDS/Fluoride lab test."
+    },
+    {
+      "block_cgwb_name": "Bhindar",
+      "common_tehsils": "Vallabhnagar, Bhindar (East Corridor: Karanpur, Bhatewar, Vallabhnagar Dam belt)",
+      "district": "Udaipur",
+      "cgwb_category_2025": "Critical",
+      "cgwb_category_2024": "Critical",
+      "stage_of_extraction_note": "Critical (90%\u2013100%) across GWRA 2023, 2024 & 2025 (2023 annual extractable = 3,150.3 Ham \u2014 largest extractable resource of our 7 target blocks, buoyed by Vallabhnagar Dam 30.46 MCM & Berach basin tanks).",
+      "stage_pct_estimate_or_verified": "90\u2013100% (Critical in 2023, 2024 & 2025)",
+      "dominant_lithology": "Bhilwara Supergroup \u2014 granite gneiss, schist, amphibolite, overlain by thicker weathered pediment & riverine valley fill around Vallabhnagar reservoir.",
+      "aquifer_type": "Weathered/fractured gneiss-schist + localized alluvial pockets near Vallabhnagar tank & Berach tributaries.",
+      "typical_well_yield_m3_day": "30\u2013100 near Vallabhnagar Dam/command tanks; 20\u201350 away from surface recharge.",
+      "pre_monsoon_dtw_mbgl": "12\u201325 m (shallower 8\u201314 m near Vallabhnagar reservoir/tanks; >20 m in eastern Bhindar)",
+      "post_monsoon_dtw_mbgl": "4\u201312 m",
+      "soil_type": "Deep fertile clay loam / alluvial plains (ideal for multi-crop organic vegetables, orchards & dairy fodder).",
+      "chemical_quality_flags": {
+        "ec_tds": "Moderate (600\u20131,600 mg/L; higher salinity >2,000 \u00b5S/cm possible near Berach/Udaisagar inflow \u2014 prefer north/NE of Berach channel like Karanpur!).",
+        "fluoride": "Moderate geogenic risk in gneissic pockets (1.0\u20132.0 mg/L sporadic \u2014 NABL test mandatory).",
+        "nitrate": "Moderate agricultural nitrate risk (>45 mg/L in shallow dug wells).",
+        "heavy_metals": "Clean away from direct Berach/Udaisagar outflow channel; avoid immediate Berach floodplain downstream of Udaisagar."
+      },
+      "farmhouse_hydro_verdict": "Strongest water-resource block for Archetype B (fertile-flat): Critical (NOT Over-Exploited), large extractable base (3,150 Ham), and Vallabhnagar Dam recharge influence (Karanpur & Bhatewar). Verify AAI airport noise & stay off direct Berach/Udaisagar outflow."
+    },
+    {
+      "block_cgwb_name": "Gogunda",
+      "common_tehsils": "Gogunda (NW/West-Outer Corridor: Majawad, Gogunda plateau fringes)",
+      "district": "Udaipur",
+      "cgwb_category_2025": "Critical",
+      "cgwb_category_2024": "Critical",
+      "stage_of_extraction_note": "Critical (90%\u2013100%) in GWRA 2023, 2024 & 2025 (2023 extractable = 1,385.8 Ham; irrigation draft 1,226.1 Ham).",
+      "stage_pct_estimate_or_verified": "90\u2013100% (Critical in 2023, 2024 & 2025)",
+      "dominant_lithology": "Delhi Supergroup (Gogunda Group) & Aravalli Jharol Group \u2014 calc-schist, calc-gneiss, biotite schist, quartzite, ultramafic bands.",
+      "aquifer_type": "Semi-confined joints & fractures in calc-schist/biotite-schist (CGWB reports yields 12\u2013250 m\u00b3/day along fractured calc-bands!).",
+      "typical_well_yield_m3_day": "25\u2013180 in fractured calc-schist valleys; low on steep quartzite ridges.",
+      "pre_monsoon_dtw_mbgl": "6\u201316 m (CGWB notes shallow 2\u20135 m post-monsoon levels in Gogunda valleys)",
+      "post_monsoon_dtw_mbgl": "2\u20136 m",
+      "soil_type": "Heavy clay to clay loam in valley bottoms (high moisture retention); thin rocky soils on plateau slopes.",
+      "chemical_quality_flags": {
+        "ec_tds": "Fresh (350\u2013900 mg/L \u2014 headwater zone with low residence-time salinity).",
+        "fluoride": "Generally low (<1.0 mg/L).",
+        "nitrate": "Low (low urban/industrial footprint).",
+        "heavy_metals": "Clean (pristine headwaters of Ayad, Banas & Wakal \u2014 zero industrial/mining plumes)."
+      },
+      "farmhouse_hydro_verdict": "Hydrogeologically cleaner & less stressed than Bargaon/Mavli (Critical, fresh headwater quality, calc-schist fracture yields). Main watch-outs: distance (27\u201333 km road) & 1945/46 Forest notification check in Majawad."
+    },
+    {
+      "block_cgwb_name": "Kurawar",
+      "common_tehsils": "Kurabad / Kurawar (ESE Corridor: Kurabad valley flats)",
+      "district": "Udaipur",
+      "cgwb_category_2025": "Critical",
+      "cgwb_category_2024": "Critical",
+      "stage_of_extraction_note": "Critical (90%\u2013100%) in GWRA 2023, 2024 & 2025 (historically lower pumping density than Mavli/Bargaon; active integrated watershed check-dam programs across 14+ villages).",
+      "stage_pct_estimate_or_verified": "90\u2013100% (Critical in 2023, 2024 & 2025)",
+      "dominant_lithology": "Aravalli phyllite/schist transitioning east into Bhilwara gneissic complex & dolomitic bands; broad intermontane alluvial flats.",
+      "aquifer_type": "Weathered phyllite-gneiss contact & watershed-recharged valley fill.",
+      "typical_well_yield_m3_day": "25\u201390 in valley flats near anicuts/tanks.",
+      "pre_monsoon_dtw_mbgl": "9\u201318 m",
+      "post_monsoon_dtw_mbgl": "3\u20138 m",
+      "soil_type": "Deep clay loam / alluvial valley soil (highly fertile for vegetables, maize, wheat, orchards).",
+      "chemical_quality_flags": {
+        "ec_tds": "Fresh to moderate (450\u20131,100 mg/L).",
+        "fluoride": "Low\u2013moderate (strictly verify separation from Jhamarkotra rock-phosphate watershed ~12+ km west across ridge!).",
+        "nitrate": "Low\u2013moderate (rural agricultural).",
+        "heavy_metals": "Clean east of the Jhamarkotra watershed divide."
+      },
+      "farmhouse_hydro_verdict": "Strong, clean Critical-category fertile-flat alternative ESE of Udaipur; clear of Debari/Udaisagar/Dabok Airport & across the ridge from Jhamarkotra. Sits right at ~28\u201330 km outer rim."
+    },
+    {
+      "block_cgwb_name": "Khamnor",
+      "common_tehsils": "Delwara, Khamnor (North NH-58 Corridor, Rajsamand District)",
+      "district": "Rajsamand",
+      "cgwb_category_2025": "Critical",
+      "cgwb_category_2024": "Critical",
+      "stage_of_extraction_note": "Verified 94.52% Critical in CGWB Rajasthan GWRA 2023 (Extractable 2,271.3 Ham vs Extraction 2,146.8 Ham; net future availability +162.9 Ham); remained Critical in 2024 & 2025 \u2014 one of only 2 non-OE blocks in Rajsamand!",
+      "stage_pct_estimate_or_verified": "94.52% (Verified 2023; Critical in 2024\u20132025)",
+      "dominant_lithology": "Aravalli Supergroup (Nathdwara Group) \u2014 dolomitic marble, calc-silicate, mica schist, phyllite, minor quartzite; upper Banas watershed tributaries.",
+      "aquifer_type": "Weathered/fractured schist & karstified dolomitic marble (high yield where calc-bands are interconnected, 40\u2013150 m\u00b3/day); seasonal check-dams & Palera/Devigarh tanks.",
+      "typical_well_yield_m3_day": "30\u2013150 in dolomitic/valley-fill pockets; 15\u201340 on upland schist.",
+      "pre_monsoon_dtw_mbgl": "8\u201316 m (CGWB Rajsamand mean pre-monsoon DTW ~12\u201316 m; shallower near tanks/streams)",
+      "post_monsoon_dtw_mbgl": "3\u20138 m",
+      "soil_type": "Fertile sandy-loam to clay-loam valley floor (good drainage for orchards & organic vegetables).",
+      "chemical_quality_flags": {
+        "ec_tds": "Fresh to moderately hard (450\u20131,200 mg/L; Rajsamand district has sporadic >3,000 \u00b5S/cm mostly in eastern Railmagra/Rajsamand blocks, less so in Delwara hill-valleys).",
+        "fluoride": "Low\u2013moderate in Delwara valley (<1.2 mg/L typical; test borewell as Rajsamand district has localized >1.5 mg/L wells).",
+        "nitrate": "Low\u2013moderate.",
+        "heavy_metals": "Clean (zero heavy industry; far upstream/SW of Rajpura-Dariba mines)."
+      },
+      "farmhouse_hydro_verdict": "TOP-TIER North Corridor choice: Critical (94.52% \u2014 better than Over-Exploited Bargaon/Mavli), dolomitic valley aquifers, clean Gram Panchayat (outside UDA), scenic heritage Aravalli hills & 4-lane NH-58 access."
+    }
+  ],
+  "exclusion_zones": [
+    {
+      "id": "excl_debari_bichhri",
+      "name": "Debari Zinc Smelter (HZL), Bichhri Legacy Chemical Zone, Maton Mine & Gudli RIICO",
+      "severity": "HARD_VETO",
+      "category": "industrial_heavy_metal",
+      "center": {
+        "lat": 24.595,
+        "lng": 73.812
+      },
+      "buffer_radius_km": 4.8,
+      "polygon_geojson": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.812,
+              24.63812
+            ],
+            [
+              73.82427,
+              24.63665
+            ],
+            [
+              73.83571,
+              24.63234
+            ],
+            [
+              73.84553,
+              24.62549
+            ],
+            [
+              73.85307,
+              24.61656
+            ],
+            [
+              73.85781,
+              24.60616
+            ],
+            [
+              73.85942,
+              24.595
+            ],
+            [
+              73.85781,
+              24.58384
+            ],
+            [
+              73.85307,
+              24.57344
+            ],
+            [
+              73.84553,
+              24.56451
+            ],
+            [
+              73.83571,
+              24.55766
+            ],
+            [
+              73.82427,
+              24.55335
+            ],
+            [
+              73.812,
+              24.55188
+            ],
+            [
+              73.79973,
+              24.55335
+            ],
+            [
+              73.78829,
+              24.55766
+            ],
+            [
+              73.77847,
+              24.56451
+            ],
+            [
+              73.77093,
+              24.57344
+            ],
+            [
+              73.76619,
+              24.58384
+            ],
+            [
+              73.76458,
+              24.595
+            ],
+            [
+              73.76619,
+              24.60616
+            ],
+            [
+              73.77093,
+              24.61656
+            ],
+            [
+              73.77847,
+              24.62549
+            ],
+            [
+              73.78829,
+              24.63234
+            ],
+            [
+              73.79973,
+              24.63665
+            ],
+            [
+              73.812,
+              24.63812
+            ]
+          ]
+        ]
+      },
+      "affected_villages_vetoed": [
+        "Debari",
+        "Bichhri",
+        "Rehta",
+        "Maton",
+        "Gudli",
+        "Dheekli (east)",
+        "Tulsidas Ji Ki Sarai (west)"
+      ],
+      "contamination_evidence": "Hindustan Zinc Smelter Debari (operating since 1968, 88,000 TPA Zn + sulphuric acid/cadmium; 2025 MoEFCC EC notes 3 seasonal nallahs draining through plant site ~1 km NNE of Udaisagar); Bichhri village (landmark 1996 Supreme Court Polluter-Pays case \u2014 H-acid & 2,400+ MT toxic sludge permanently stained & contaminated aquifers for 35+ years); Maton opencast rock phosphate mine (operating since 1970, expanding to 1 MTPA); Gudli RIICO Industrial Area (236.9 ha, 297 industrial plots).",
+      "citations": [
+        "MoEFCC Environmental Clearance Letter J-11011/479/2006-IA-II(I) Debari Zinc Smelter (July 2025)",
+        "Supreme Court of India \u2014 Indian Council for Enviro-Legal Action v. Union of India (Bichhri, 1996 & 2011)",
+        "MoEFCC Pre-Feasibility Report \u2014 Maton Rock Phosphate Mine Expansion"
+      ]
+    },
+    {
+      "id": "excl_madri_kaladwas",
+      "name": "Madri Industrial Area (MIA), Kaladwas RIICO / Bhamashah IID & Titardi\u2013Baleecha Landfill Corridor",
+      "severity": "HARD_VETO",
+      "category": "industrial_landfill",
+      "center": {
+        "lat": 24.558,
+        "lng": 73.738
+      },
+      "buffer_radius_km": 4.5,
+      "polygon_geojson": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.665,
+              24.518
+            ],
+            [
+              73.765,
+              24.518
+            ],
+            [
+              73.778,
+              24.565
+            ],
+            [
+              73.765,
+              24.595
+            ],
+            [
+              73.71,
+              24.595
+            ],
+            [
+              73.665,
+              24.55
+            ],
+            [
+              73.665,
+              24.518
+            ]
+          ]
+        ]
+      },
+      "affected_villages_vetoed": [
+        "Madri (Purohiton Ki Madri)",
+        "Kaladwas",
+        "Eklingpura",
+        "Manwakhera",
+        "Bedwas",
+        "Titardi",
+        "Baleecha"
+      ],
+      "contamination_evidence": "MIA (534.5 ha, 449 industrial plots) & Kaladwas RIICO + Bhamashah IID (410 ha) discharge chemical/mineral effluents into Ayad tributaries. Pareta (2024, Nature Scientific Reports FEFLOW model) proved eastward-migrating TDS (up to 4,270 mg/L), Nitrate (up to 650 mg/L), and Fluoride (up to 4.13 mg/L) plumes from the 40-year Titardi legacy dumpsite (32,000 m\u00b2 residual waste) and active post-2010 Baleecha municipal landfill.",
+      "citations": [
+        "Pareta, K. (2024). Groundwater contamination modelling in Ayad River Basin, Udaipur. Scientific Reports 14:16624 (PMC11258304)",
+        "Udaipur District Industrial Profile (RIICO MIA / Kaladwas / Bhamashah IID)"
+      ]
+    },
+    {
+      "id": "excl_ayad_udaisagar_berach",
+      "name": "Ayad River Downstream, Udaisagar Lake & Immediate Berach Outflow Plume",
+      "severity": "HARD_VETO",
+      "category": "sewage_industrial_runoff",
+      "center": {
+        "lat": 24.566,
+        "lng": 73.818
+      },
+      "buffer_radius_km": 5.0,
+      "polygon_geojson": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.73,
+              24.578
+            ],
+            [
+              73.79,
+              24.542
+            ],
+            [
+              73.875,
+              24.552
+            ],
+            [
+              73.88,
+              24.592
+            ],
+            [
+              73.815,
+              24.59
+            ],
+            [
+              73.73,
+              24.595
+            ],
+            [
+              73.73,
+              24.578
+            ]
+          ]
+        ]
+      },
+      "affected_villages_vetoed": [
+        "Udaisagar shore villages (Panwari, Kanpur-east)",
+        "Sakroda (3.5 km directly E/downstream of Udaisagar & 2.7 km SE of Bichhri \u2014 HIGH RISK VETO)",
+        "Daroli-south Berach floodplain"
+      ],
+      "contamination_evidence": "Ayad (Ahar) River carries Udaipur urban sewage & Madri/Kaladwas industrial effluents (Kalal et al. 2020 measured COD 480 mg/L, BOD 162 mg/L, negligible DO) straight into Udaisagar Lake (24\u00b032'30\"\u201324\u00b035'N, 73\u00b048'\u201373\u00b049'30\"E), causing chronic hyper-eutrophication, Microcystis algal blooms, elevated nitrates/phosphates/chlorides, and high-salinity/hardness groundwater migrating east along the Berach outflow (Vijayvergia 2012; Pareta 2024).",
+      "citations": [
+        "Vijayvergia, R.P. (2012). Ecological Studies of Lake Udaisagar. Nature Environment & Pollution Technology 11(1):257-259",
+        "Kalal et al. (2020) & Pareta (2024, Nature Scientific Reports PMC11258304)"
+      ]
+    },
+    {
+      "id": "excl_jhamarkotra_umarda",
+      "name": "Jhamarkotra Rock-Phosphate Mining & Umarda\u2013Lakkadwas Fertilizer/Fluoride Impact Zone",
+      "severity": "HARD_VETO",
+      "category": "mining_fluoride",
+      "center": {
+        "lat": 24.488,
+        "lng": 73.825
+      },
+      "buffer_radius_km": 6.0,
+      "polygon_geojson": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.76,
+              24.52
+            ],
+            [
+              73.875,
+              24.505
+            ],
+            [
+              73.89,
+              24.455
+            ],
+            [
+              73.825,
+              24.445
+            ],
+            [
+              73.76,
+              24.475
+            ],
+            [
+              73.76,
+              24.52
+            ]
+          ]
+        ]
+      },
+      "affected_villages_vetoed": [
+        "Jhamarkotra",
+        "Umarda (24.5011, 73.7732 \u2014 Rama Phosphate + 7 fertilizer plants!)",
+        "Lakkadwas",
+        "Jhamri River downstream hamlets",
+        "Sama / Kanpur (mining edge)"
+      ],
+      "contamination_evidence": "India's largest opencast rock-phosphate deposit (RSMML, operating since 1968, 16 km phosphorite strike between 24\u00b027'30\"\u201324\u00b029'30\"N & 73\u00b049'\u201373\u00b052'E) plus Rama Phosphate (1998) & 7 fertilizer factories at Umarda. Beneficiation tailings discharge into River Jhamri; peer-reviewed studies (Sheikh & Panchal / Choubisa 2021) documented severe anthropogenic fluoride contamination & osteo-fluorosis in cattle and residents across Umarda, Jhamarkotra, and Lakkadwas, alongside blasting dust & silicosis.",
+      "citations": [
+        "Sheikh & Panchal / Choubisa (2021). Anthropogenic Fluoride Contamination & Osteo-Fluorosis in Bovines Inhabiting Umarda, Jhamarkotra and Lakkadwas Villages, Udaipur",
+        "Mongabay India (2020) & India Water Portal \u2014 Jhamarkotra Phosphate Mine Water Threat"
+      ]
+    },
+    {
+      "id": "excl_sajjangarh_esz_lakes",
+      "name": "Sajjangarh Wildlife Sanctuary ESZ (MoEFCC 2017) & Lake Conservation Catchments (Green Zone-1)",
+      "severity": "HARD_VETO",
+      "category": "ecological_lake_catchment",
+      "center": {
+        "lat": 24.605,
+        "lng": 73.645
+      },
+      "buffer_radius_km": 5.5,
+      "polygon_geojson": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.63642,
+              24.67262
+            ],
+            [
+              73.62332,
+              24.64212
+            ],
+            [
+              73.61422,
+              24.63227
+            ],
+            [
+              73.6171,
+              24.62275
+            ],
+            [
+              73.61592,
+              24.61435
+            ],
+            [
+              73.60288,
+              24.604
+            ],
+            [
+              73.60255,
+              24.59087
+            ],
+            [
+              73.60145,
+              24.57855
+            ],
+            [
+              73.60915,
+              24.58118
+            ],
+            [
+              73.60805,
+              24.59223
+            ],
+            [
+              73.61297,
+              24.59213
+            ],
+            [
+              73.618,
+              24.57472
+            ],
+            [
+              73.64072,
+              24.58205
+            ],
+            [
+              73.65407,
+              24.57168
+            ],
+            [
+              73.65355,
+              24.58375
+            ],
+            [
+              73.66023,
+              24.58403
+            ],
+            [
+              73.66262,
+              24.60063
+            ],
+            [
+              73.67277,
+              24.6114
+            ],
+            [
+              73.65118,
+              24.62383
+            ],
+            [
+              73.63212,
+              24.6299
+            ],
+            [
+              73.63642,
+              24.67262
+            ]
+          ]
+        ]
+      },
+      "secondary_catchment_polygon_geojson": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.585,
+              24.69
+            ],
+            [
+              73.66,
+              24.69
+            ],
+            [
+              73.695,
+              24.615
+            ],
+            [
+              73.695,
+              24.55
+            ],
+            [
+              73.635,
+              24.548
+            ],
+            [
+              73.585,
+              24.62
+            ],
+            [
+              73.585,
+              24.69
+            ]
+          ]
+        ]
+      },
+      "affected_villages_vetoed": [
+        "Bari (Badi)",
+        "Sanatorium",
+        "Chhota Hawala",
+        "Bara Hawala",
+        "Sajjangarh",
+        "Golera",
+        "Darara",
+        "Ratakhet",
+        "Odi",
+        "Sisarma",
+        "Kodiyat (inner)",
+        "Bada Madar & Chhota Madar catchment (11,768 ha feeding Fateh Sagar)",
+        "Lakhawali (inside 15 km + Lakhawali Talab catchment)"
+      ],
+      "contamination_evidence": "Statutory prohibition: MoEFCC Gazette Notification (Feb 2017, exact 20-vertex GPS boundary E01\u2013E20 extracted) prohibits commercial/non-conforming conversions within Sajjangarh WLS ESZ (enforced via Rajasthan HC Jodhpur demolition orders, Sept 2026); UDA Master Plan 2031 Green Zone-1 + Gulab Kothari HC directions strictly bar construction in Pichola, Fateh Sagar, Swaroop Sagar, Badi, and Bada/Chhota Madar upper feeder catchments.",
+      "citations": [
+        "MoEFCC Gazette of India Extraordinary \u2014 Sajjangarh Wildlife Sanctuary ESZ Notification (Feb 2017, Annexures III & IV)",
+        "UDA Master Plan 2031 Green Zone-1 & Rajasthan HC (Sept 2026 ESZ orders)"
+      ]
+    },
+    {
+      "id": "excl_zawar_tidi_mining",
+      "name": "Zawar Underground Lead-Zinc Mining & Tailing Dam Impact Belt (South ~30\u201338 km)",
+      "severity": "ADVISORY_VETO",
+      "category": "mining_heavy_metal",
+      "center": {
+        "lat": 24.345,
+        "lng": 73.695
+      },
+      "buffer_radius_km": 6.5,
+      "polygon_geojson": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.695,
+              24.40339
+            ],
+            [
+              73.71159,
+              24.4014
+            ],
+            [
+              73.72704,
+              24.39557
+            ],
+            [
+              73.74032,
+              24.38629
+            ],
+            [
+              73.7505,
+              24.3742
+            ],
+            [
+              73.75691,
+              24.36011
+            ],
+            [
+              73.75909,
+              24.345
+            ],
+            [
+              73.75691,
+              24.32989
+            ],
+            [
+              73.7505,
+              24.3158
+            ],
+            [
+              73.74032,
+              24.30371
+            ],
+            [
+              73.72704,
+              24.29443
+            ],
+            [
+              73.71159,
+              24.2886
+            ],
+            [
+              73.695,
+              24.28661
+            ],
+            [
+              73.67841,
+              24.2886
+            ],
+            [
+              73.66296,
+              24.29443
+            ],
+            [
+              73.64968,
+              24.30371
+            ],
+            [
+              73.6395,
+              24.3158
+            ],
+            [
+              73.63309,
+              24.32989
+            ],
+            [
+              73.63091,
+              24.345
+            ],
+            [
+              73.63309,
+              24.36011
+            ],
+            [
+              73.6395,
+              24.3742
+            ],
+            [
+              73.64968,
+              24.38629
+            ],
+            [
+              73.66296,
+              24.39557
+            ],
+            [
+              73.67841,
+              24.4014
+            ],
+            [
+              73.695,
+              24.40339
+            ]
+          ]
+        ]
+      },
+      "affected_villages_vetoed": [
+        "Zawar",
+        "Kanpur (Zawar)",
+        "Tidi (inside HZL ML 03/89 + captive Tidi Dam 35 km road)",
+        "Padla",
+        "Kodiya Khet",
+        "Newa Talai"
+      ],
+      "contamination_evidence": "HZL Zawar Group of Lead-Zinc Mines (ML 03/89, 3,620 ha expanding to 6.5 MTPA ore + 7.3 MTPA beneficiation) & captive Tidi Dam (1976). Karki & Verma (2020, EQA/MLSU Udaipur) documented agricultural soil heavy-metal Pollution Load Index (PLI) of 10.80\u201317.78 downstream of the Zawar Tailing Dam.",
+      "citations": [
+        "Karki, D. & Verma, A. (2020). Pollution Assessment of Heavy Metals in Groundwater and Agricultural Soil in Tailing of Zawar Mines, Udaipur. EQA 38",
+        "HZL Zawar Mines Expansion Final EIA/EMP (2024, ML No. 03/89)"
+      ]
+    },
+    {
+      "id": "caution_dabok_airport_funnel",
+      "name": "Maharana Pratap Airport (Dabok) Runway 08/26 AAI Funnel & Noise Corridor",
+      "severity": "CAUTION_ZONE",
+      "category": "aai_noise_height",
+      "center": {
+        "lat": 24.6174,
+        "lng": 73.8942
+      },
+      "buffer_radius_km": 4.5,
+      "polygon_geojson": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              73.82,
+              24.633
+            ],
+            [
+              73.965,
+              24.633
+            ],
+            [
+              73.965,
+              24.602
+            ],
+            [
+              73.82,
+              24.602
+            ],
+            [
+              73.82,
+              24.633
+            ]
+          ]
+        ]
+      },
+      "affected_villages_vetoed": [
+        "Dabok (core)",
+        "Gudli (RWY 08 approach + RIICO)",
+        "Nandwel (close S of RWY)",
+        "Daroli (direct RWY 26 east approach \u2014 check noise)"
+      ],
+      "contamination_evidence": "Not a water-contamination zone, but direct East\u2013West Runway 08/26 jet approach/takeoff noise disrupts tranquil farmhouse/Airbnb living and requires AAI NOCAS height clearance. Candidate villages Karanpur (6.5 km NE) and Khemli (8.0 km NW) sit perpendicular/clear of the E-W axis; Bhatewar (11.6 km E) requires an on-site aircraft noise check.",
+      "citations": [
+        "AAI CCZM / NOCAS \u2014 Maharana Pratap Airport Udaipur (VAUD)"
+      ]
+    }
+  ],
+  "vetoed_peer_pockets": [
+    {
+      "pocket": "Umarda (Outer)",
+      "coords": {
+        "lat": 24.50111,
+        "lng": 73.77316
+      },
+      "sl_km": 11.2,
+      "reason": "HARD VETO \u2014 Rama Phosphate (1998) + 7 fertilizer plants; peer-reviewed bovine osteo-fluorosis & fluoride contamination (Sheikh & Panchal 2021) + adjacent to Kaladwas RIICO & Jhamarkotra mining corridor."
+    },
+    {
+      "pocket": "Sakroda",
+      "coords": {
+        "lat": 24.57135,
+        "lng": 73.8551
+      },
+      "sl_km": 14.5,
+      "reason": "HARD VETO \u2014 Verified coordinates place Sakroda only 3.5 km directly EAST/downstream of eutrophic Udaisagar Lake outflow (Berach River) and 2.7 km SE of Bichhri H-acid disaster plume."
+    },
+    {
+      "pocket": "Tidi",
+      "coords": {
+        "lat": 24.32616,
+        "lng": 73.63728
+      },
+      "sl_km": 29.81,
+      "reason": "EXCLUDED \u2014 ~35\u201336 km road distance (>30 km cap) AND explicitly listed inside HZL Zawar Lead-Zinc Mine ML 03/89 (2024 EIA) with Tidi Dam serving as captive industrial supply for Zawar Mines."
+    },
+    {
+      "pocket": "Dabok / Gudli",
+      "coords": {
+        "lat": 24.62638,
+        "lng": 73.86409
+      },
+      "sl_km": 15.99,
+      "reason": "EXCLUDED \u2014 Direct Maharana Pratap Airport RWY 08/26 jet approach/takeoff funnel + Gudli RIICO Industrial Area (237 ha) + proximity to Debari HZL smelter."
+    },
+    {
+      "pocket": "Lakhawali & Kavita",
+      "coords": {
+        "lat": 24.67293,
+        "lng": 73.68597
+      },
+      "sl_km": 10.1,
+      "reason": "EXCLUDED FROM 15\u201330 KM WATER SHORTLIST \u2014 Lakhawali (10.1 km SL / ~13 km road) & Kavita (12.2 km SL / ~15 km road) sit inside/on the inner 15 km UDA fringe + Lakhawali Talab catchment + speculative Kaya-Kavita ring road acquisition risk."
+    },
+    {
+      "pocket": "Paduna & Kathar",
+      "coords": {
+        "lat": 24.28177,
+        "lng": 73.67262
+      },
+      "sl_km": 34.0,
+      "reason": "EXCLUDED (DISTANCE >30 KM) \u2014 Verified coordinates place Paduna at 34.0 km SL (~38 km road) and Kathar at 35.5 km SL (~40 km road), exceeding the 30 km ceiling."
+    },
+    {
+      "pocket": "Madar (Bada/Chhota Madar)",
+      "coords": {
+        "lat": 24.67313,
+        "lng": 73.61112
+      },
+      "sl_km": 14.15,
+      "reason": "HARD VETO \u2014 Upper feeder lake catchment (11,768 ha) supplying Fateh Sagar Lake via Chikalwas/Madar Canal; strict Lake Conservation Green Zone restriction."
+    }
+  ],
+  "summer_water_budget_model": {
+    "climate_stress_parameters": {
+      "udaipur_may_max_temp_c": "40\u201343\u00b0C (extremes 44\u201345\u00b0C)",
+      "nih_roorkee_open_water_evaporation_mm_day": {
+        "annual_range": "2.30\u201310.77 mm/day",
+        "annual_mean": 5.95,
+        "may_peak_design": 10.5,
+        "source": "NIH Roorkee \u2014 Sensitivity of Open Water Evaporation to Temperature Rise (Udaipur Region)"
+      },
+      "udaipur_annual_rainfall_mm": {
+        "long_term_mean_1957_2020": 627.8,
+        "design_normal": 625,
+        "design_drought_year": 450,
+        "monsoon_concentration_jul_sep_pct": 90
+      }
+    },
+    "interactive_formulas": {
+      "family_and_caretaker_lpd": "family_people * 135 + caretakers * 100 (default 875 L/day)",
+      "airbnb_wing_lpd": "guests * 175 (0\u20134 guests; 700 L/day peak)",
+      "cowshed_lpd": "cows * 75 (50 L drinking in 42\u00b0C + 25 L shed/milking wash; slider 5\u201310 cows = 375\u2013750 L/day)",
+      "organic_farm_drip_lpd": "farm_sqft * 0.32 (mulched drip irrigation = 3.44 mm/day effective vs 0.85 L/sqft flood; slider 10,000\u201315,000 sq ft)",
+      "ornamental_lawn_lpd": "lawn_sqft * 0.42 (default 2,000 sq ft = 840 L/day; mostly offset by greywater)",
+      "swimming_pool_lpd": "(pool_sqft * 0.092903 * 10.5 * (0.40 if cover else 1.0)) + 85 backwash",
+      "greywater_offset_lpd": "min(0.65 * (family + airbnb), lawn + 0.25 * farm_drip)"
+    },
+    "scenarios": {
+      "lean_5_cows_conserved": {
+        "inputs": {
+          "family_people": 5,
+          "caretakers": 2,
+          "airbnb_guests": 2,
+          "cows": 5,
+          "farm_drip_sqft": 10000,
+          "lawn_sqft": 1500,
+          "pool_sqft": 320,
+          "use_greywater_recycling": true,
+          "use_pool_cover": true
+        },
+        "breakdown_lpd": {
+          "family_and_caretaker": 875,
+          "airbnb_wing": 350,
+          "cowshed_total": 375,
+          "cowshed_drinking": 250,
+          "cowshed_washing_cooling": 125,
+          "organic_farm_orchard_drip": 3200,
+          "ornamental_lawn": 630,
+          "swimming_pool_topup": 210
+        },
+        "gross_demand_lpd": 5640,
+        "greywater_recycled_offset_lpd": 796,
+        "net_fresh_borewell_demand_lpd": 4844,
+        "monthly_may_june_fresh_kl": 145.3,
+        "sixty_day_peak_summer_fresh_kl": 290.6
+      },
+      "balanced_8_cows_baseline": {
+        "inputs": {
+          "family_people": 5,
+          "caretakers": 2,
+          "airbnb_guests": 4,
+          "cows": 8,
+          "farm_drip_sqft": 12500,
+          "lawn_sqft": 2000,
+          "pool_sqft": 375,
+          "use_greywater_recycling": true,
+          "use_pool_cover": true
+        },
+        "breakdown_lpd": {
+          "family_and_caretaker": 875,
+          "airbnb_wing": 700,
+          "cowshed_total": 600,
+          "cowshed_drinking": 400,
+          "cowshed_washing_cooling": 200,
+          "organic_farm_orchard_drip": 4000,
+          "ornamental_lawn": 840,
+          "swimming_pool_topup": 231
+        },
+        "gross_demand_lpd": 7246,
+        "greywater_recycled_offset_lpd": 1024,
+        "net_fresh_borewell_demand_lpd": 6222,
+        "monthly_may_june_fresh_kl": 186.7,
+        "sixty_day_peak_summer_fresh_kl": 373.3
+      },
+      "stress_10_cows_uncovered": {
+        "inputs": {
+          "family_people": 5,
+          "caretakers": 2,
+          "airbnb_guests": 4,
+          "cows": 10,
+          "farm_drip_sqft": 15000,
+          "lawn_sqft": 2500,
+          "pool_sqft": 450,
+          "use_greywater_recycling": false,
+          "use_pool_cover": false
+        },
+        "breakdown_lpd": {
+          "family_and_caretaker": 875,
+          "airbnb_wing": 700,
+          "cowshed_total": 750,
+          "cowshed_drinking": 500,
+          "cowshed_washing_cooling": 250,
+          "organic_farm_orchard_drip": 4800,
+          "ornamental_lawn": 1050,
+          "swimming_pool_topup": 524
+        },
+        "gross_demand_lpd": 8699,
+        "greywater_recycled_offset_lpd": 0,
+        "net_fresh_borewell_demand_lpd": 8699,
+        "monthly_may_june_fresh_kl": 261.0,
+        "sixty_day_peak_summer_fresh_kl": 521.9
+      }
+    },
+    "supply_vs_demand_benchmarks": {
+      "veto_hardrock_ridge_borewell_may_lpd": "1,000\u20133,000 L/day (FAILS \u2014 dries up after 15\u201320 min pumping in May)",
+      "marginal_overexploited_plain_borewell_may_lpd": "5,000\u20139,000 L/day (TIGHT \u2014 requires lined talai + recharge shaft)",
+      "healthy_valley_anicut_borewell_may_lpd": "12,000\u201325,000 L/day (SAFE \u2014 1.9\u00d7\u20134.0\u00d7 buffer over 6,222 L/day balanced net demand)",
+      "traditional_open_dug_well_buffer_liters": "30,000\u201380,000 L static well-bore surge storage (4\u201312 days emergency buffer)",
+      "mandatory_pre_purchase_pump_test": "Minimum 4-hour continuous May/pre-monsoon yield test demonstrating \u22651.0 LPS (~3,600 L/hr \u2192 \u226510,000\u201314,000 L/day sustainable intermittent draft) with <50% recovery lag."
+    },
+    "rainwater_harvesting_and_talai_sizing_30k_sqft": {
+      "assumptions": {
+        "plot_area_sqft": 30000,
+        "rooftop_catchment_sqft": 3600,
+        "rooftop_catchment_sqm": 334.5,
+        "rooftop_runoff_coeff": 0.85,
+        "open_surface_catchment_sqm": 2452.6,
+        "surface_runoff_coeff": 0.35
+      },
+      "normal_year_625mm": {
+        "annual_rainfall_mm": 625,
+        "rooftop_harvest_liters": 177677,
+        "surface_runoff_harvest_liters": 536515,
+        "total_harvestable_liters": 714192
+      },
+      "drought_year_450mm": {
+        "annual_rainfall_mm": 450,
+        "rooftop_harvest_liters": 127927,
+        "surface_runoff_harvest_liters": 386291,
+        "total_harvestable_liters": 514218
+      },
+      "recommended_infrastructure": {
+        "potable_rooftop_cistern_liters": 30000,
+        "potable_cistern_role": "Zero-TDS, zero-fluoride monsoon drinking/cooking store for family + Airbnb (covers 6\u20138 months drinking/cooking water).",
+        "hdpe_lined_farm_pond_talai": {
+          "footprint_sqft": 1300,
+          "dimensions_m": "12m x 10m top, 3.5m deep, 1:1 side slopes, 500-micron HDPE geomembrane",
+          "gross_storage_liters": 265000,
+          "net_usable_after_evaporation_liters": 185000,
+          "evaporation_mitigation": "Deep 3.5m profile + 50% shade-net canopy / Vetiver windbreak reduces Oct\u2013May evaporation from ~45% to ~30%.",
+          "standalone_may_june_backup_days": "40 days of full farm drip + 8 cows (~4,600 L/day) with zero borewell pumping"
+        },
+        "borewell_recharge_shaft": {
+          "spec": "2m x 2m x 2.5m silt-trap + graded gravel/sand filter pit with 60\u2013120 ft slotted recharge bore (30\u201350 ft away from production borewell)",
+          "annual_aquifer_recharge_liters": "300,000\u2013450,000 L/year overflow diverted into weathered rock zone \u2014 dilutes TDS/Fluoride and creates a localized fresh-water lens."
+        }
+      }
+    }
+  },
+  "scoring_methodology": {
+    "may_june_stress_score_max_100": {
+      "block_cgwb_status": "max 25 pts (Safe 25, Semi-Critical 20, Critical 14-16, Over-Exploited 8-11)",
+      "lithology_and_valley_storage": "max 25 pts (dolomitic/alluvial valley 20-23, weathered phyllite/pediment 15-19, shallow hard-rock 9-14)",
+      "surface_water_recharge_anchor": "max 25 pts (perennial lake/dam lens 20-24, anicuts/tanks/streams 14-19, weak ephemeral nullah 9-13)",
+      "water_quality_and_cleanliness": "max 15 pts (pristine headwater 13-14, moderate geogenic/agri 9-12)",
+      "may_borewell_yield_margin": "max 10 pts (vs 6,222\u20137,246 L/day peak demand)"
+    },
+    "twelve_month_reliability_formula": "round(0.60 * may_june_stress_score + 0.25 * post_monsoon_abundance + 0.15 * soil_rwh_efficiency)",
+    "honesty_guardrail": "No village in a CGWB Critical or Over-Exploited block is awarded inflated >85 May-June scores; Over-Exploited blocks (Bargaon, Mavli) carry an explicit structural penalty unless anchored by a verified perennial lake lens (Nagda/Bagela)."
+  },
+  "candidate_villages": [
+    {
+      "id": "karanpur",
+      "name": "Karanpur (Vallabhnagar Dam Belt)",
+      "corridor": "East (Vallabhnagar)",
+      "archetype": "fertile-flat",
+      "coordinates": {
+        "lat": 24.65337,
+        "lng": 73.94537
+      },
+      "straight_line_km_from_surajpole": 24.72,
+      "estimated_road_km_from_surajpole": 28.0,
+      "tehsil": "Vallabhnagar",
+      "cgwb_block": "Bhindar",
+      "cgwb_status_2025": "Critical",
+      "cgwb_stage_note": "90\u2013100% Critical (2023\u20132025; large 3,150 Ham base)",
+      "terrain_and_aravalli_view": "Broad, deep flat fertile agricultural plain with distant low eastern Mewar horizon (minimal hill drama \u2014 pure farming/dairy powerhouse, lower Airbnb appeal).",
+      "soil_type_and_organic_farming": "Deep alluvial / clay-loam agricultural soil (2\u20134+ m depth) \u2014 Tier-1 organic vegetable, orchard, green fodder (berseem/lucerne/napier) & dairy productivity.",
+      "typical_borewell_depth_ft": "250\u2013380 ft",
+      "pre_monsoon_april_june_survival_risk": "Low (strongest May\u2013June agricultural water stability among flat belts thanks to Vallabhnagar Dam recharge influence & Critical Bhindar block)",
+      "nearby_surface_water_recharge": "Vallabhnagar Dam (30.46 MCM medium irrigation reservoir ~5.5 km NE) + canal/tank seepage network (positioned NORTH of Berach/Udaisagar outflow \u2014 clean!)",
+      "water_quality_risk": "Moderate (typical 600\u20131,300 mg/L TDS; test Fluoride & agricultural Nitrate before potable use; 14.2 km ENE of Debari & 6.5 km NE of Dabok Airport \u2014 clear of RWY axis)",
+      "twelve_month_water_reliability_score": 83,
+      "may_june_stress_score": 79,
+      "score_breakdown": {
+        "block_cgwb_pts_max25": 16,
+        "lithology_valley_pts_max25": 21,
+        "surface_recharge_pts_max25": 22,
+        "water_quality_pts_max15": 11,
+        "may_yield_margin_pts_max10": 9,
+        "post_monsoon_abundance_100": 88,
+        "soil_rwh_efficiency_100": 92
+      },
+      "hydrogeological_justification": "Highest-scoring Archetype B (fertile-flat) benchmark: Critical Bhindar/Vallabhnagar block (not Over-Exploited), direct regional recharge from 30.46 MCM Vallabhnagar reservoir, deep clay-loam soils, and clean separation north of Berach/Udaisagar outflow.",
+      "exclusion_clearance_audit": {
+        "passed_all_hard_exclusions": true,
+        "nearest_exclusion_zone": "Dabok_Airport",
+        "nearest_exclusion_km": 6.54,
+        "distance_to_debari_hzl_km": 14.15,
+        "distance_to_udaisagar_km": 16.75,
+        "distance_to_jhamarkotra_km": 21.87,
+        "distance_to_sajjangarh_esz_km": 31.93,
+        "distance_to_dabok_airport_km": 6.54
+      },
+      "water_rank_overall": 1
+    },
+    {
+      "id": "alsigarh",
+      "name": "Alsigarh",
+      "corridor": "NW / West-Outer (SH-50)",
+      "archetype": "hill-valley",
+      "coordinates": {
+        "lat": 24.47744,
+        "lng": 73.57035
+      },
+      "straight_line_km_from_surajpole": 18.73,
+      "estimated_road_km_from_surajpole": 26.0,
+      "tehsil": "Barapal (Girwa)",
+      "cgwb_block": "Girwa_Rural",
+      "cgwb_status_2025": "Critical",
+      "cgwb_stage_note": "90\u2013100% Critical (2023\u20132025)",
+      "terrain_and_aravalli_view": "Dramatic Aravalli gorge-and-valley ('Kashmir of Mewar') ringed by high forested hills and monsoon waterfalls; compact flat terraced valley strips along streams.",
+      "soil_type_and_organic_farming": "Rich dark valley clay-loam along stream terraces (shallow stony soil on slopes \u2014 strictly buy flat valley floor); excellent for fruit orchard & shaded organic vegetables.",
+      "typical_borewell_depth_ft": "200\u2013350 ft",
+      "pre_monsoon_april_june_survival_risk": "Low\u2013Moderate (strong in valley floor downstream/adjacent to Alsigarh Dam; high failure risk on upper hills)",
+      "nearby_surface_water_recharge": "Alsigarh Dam reservoir & perennial-to-semi-perennial Wakal/Sabarmati headwater streams",
+      "water_quality_risk": "Very Low (pristine forest-catchment water, low TDS 300\u2013700 mg/L, zero industrial/urban contamination)",
+      "twelve_month_water_reliability_score": 82,
+      "may_june_stress_score": 79,
+      "score_breakdown": {
+        "block_cgwb_pts_max25": 15,
+        "lithology_valley_pts_max25": 19,
+        "surface_recharge_pts_max25": 23,
+        "water_quality_pts_max15": 14,
+        "may_yield_margin_pts_max10": 8,
+        "post_monsoon_abundance_100": 92,
+        "soil_rwh_efficiency_100": 76
+      },
+      "hydrogeological_justification": "Girwa_Rural is Critical (not Over-Exploited), and Alsigarh Dam + forest-watershed streams create exceptional recharge and pristine water quality. Penalized slightly on soil/terrain uniformity because flat non-forest, non-HFL parcels are scarce.",
+      "exclusion_clearance_audit": {
+        "passed_all_hard_exclusions": true,
+        "nearest_exclusion_zone": "Baleecha_Landfill",
+        "nearest_exclusion_km": 12.08,
+        "distance_to_debari_hzl_km": 28.64,
+        "distance_to_udaisagar_km": 26.27,
+        "distance_to_jhamarkotra_km": 28.5,
+        "distance_to_sajjangarh_esz_km": 15.12,
+        "distance_to_dabok_airport_km": 36.26
+      },
+      "water_rank_overall": 2
+    },
+    {
+      "id": "nagda_bagela",
+      "name": "Nagda (Bagela Lake Valley)",
+      "corridor": "North (NH-58)",
+      "archetype": "hill-valley",
+      "coordinates": {
+        "lat": 24.72982,
+        "lng": 73.69464
+      },
+      "straight_line_km_from_surajpole": 16.16,
+      "estimated_road_km_from_surajpole": 21.0,
+      "tehsil": "Badgaon",
+      "cgwb_block": "Bargaon",
+      "cgwb_status_2025": "Over-Exploited",
+      "cgwb_stage_note": ">100% Over-Exploited (2023\u20132025)",
+      "terrain_and_aravalli_view": "Picturesque Aravalli bowl beside ancient Nagda & perennial Bagela Lake; lush wooded hills surrounding flat agricultural strips \u2014 ultra-high Airbnb ADR potential.",
+      "soil_type_and_organic_farming": "Clay-loam alluvial valley flats near lake periphery; strong moisture retention for orchards & vegetable beds (stay strictly outside lake HFL & 200m Sas-Bahu ASI buffer).",
+      "typical_borewell_depth_ft": "220\u2013350 ft",
+      "pre_monsoon_april_june_survival_risk": "Low (ONLY inside Bagela seepage lens; Moderate\u2013High >1.5 km uphill away from lake)",
+      "nearby_surface_water_recharge": "Bagela Lake (perennial recharge lens proven by year-round luxury pool resorts Sarasiruham & Yaan)",
+      "water_quality_risk": "Low (fresh water ~400\u2013850 mg/L TDS due to continuous lake dilution; standard RO for potable)",
+      "twelve_month_water_reliability_score": 82,
+      "may_june_stress_score": 78,
+      "score_breakdown": {
+        "block_cgwb_pts_max25": 10,
+        "lithology_valley_pts_max25": 21,
+        "surface_recharge_pts_max25": 24,
+        "water_quality_pts_max15": 14,
+        "may_yield_margin_pts_max10": 9,
+        "post_monsoon_abundance_100": 90,
+        "soil_rwh_efficiency_100": 82
+      },
+      "hydrogeological_justification": "Despite Bargaon block's Over-Exploited status (penalized honestly in block score), Nagda's immediate non-HFL valley sits directly on the perennial Bagela Lake seepage lens \u2014 providing the highest May\u2013June borewell survival in North Badgaon.",
+      "exclusion_clearance_audit": {
+        "passed_all_hard_exclusions": true,
+        "nearest_exclusion_zone": "Sajjangarh_ESZ",
+        "nearest_exclusion_km": 15.64,
+        "distance_to_debari_hzl_km": 18.26,
+        "distance_to_udaisagar_km": 21.92,
+        "distance_to_jhamarkotra_km": 32.4,
+        "distance_to_sajjangarh_esz_km": 15.64,
+        "distance_to_dabok_airport_km": 23.72
+      },
+      "water_rank_overall": 3
+    },
+    {
+      "id": "delwara",
+      "name": "Delwara",
+      "corridor": "North (NH-58)",
+      "archetype": "hill-valley",
+      "coordinates": {
+        "lat": 24.77456,
+        "lng": 73.74905
+      },
+      "straight_line_km_from_surajpole": 21.36,
+      "estimated_road_km_from_surajpole": 27.0,
+      "tehsil": "Delwara (Rajsamand)",
+      "cgwb_block": "Khamnor",
+      "cgwb_status_2025": "Critical",
+      "cgwb_stage_note": "94.52% (2023 verified; Critical 2025)",
+      "terrain_and_aravalli_view": "Broad scenic Aravalli heritage valley flanked by dramatic fort-crowned ridges (Devigarh); gently sloping cultivable floor with 270\u00b0 hill silhouettes \u2014 premier Airbnb appeal.",
+      "soil_type_and_organic_farming": "Fertile sandy-loam to clay-loam valley floor (1.5\u20133 m depth in valley pockets); excellent drainage for organic vegetables, pomegranate, guava, mango & dairy fodder.",
+      "typical_borewell_depth_ft": "250\u2013400 ft",
+      "pre_monsoon_april_june_survival_risk": "Low\u2013Moderate (valley floor near Palera tank/nullah holds up well; avoid upper fort slopes)",
+      "nearby_surface_water_recharge": "Palera Talab, Devigarh watershed check-dams & seasonal Banas headwater tributaries",
+      "water_quality_risk": "Low\u2013Moderate (fresh\u2013moderately hard Ca-Mg-HCO3, 450\u20131,000 mg/L TDS; spot-test Fluoride as Rajsamand has sporadic pockets; zero industrial/mining plumes)",
+      "twelve_month_water_reliability_score": 80,
+      "may_june_stress_score": 77,
+      "score_breakdown": {
+        "block_cgwb_pts_max25": 15,
+        "lithology_valley_pts_max25": 22,
+        "surface_recharge_pts_max25": 19,
+        "water_quality_pts_max15": 13,
+        "may_yield_margin_pts_max10": 8,
+        "post_monsoon_abundance_100": 86,
+        "soil_rwh_efficiency_100": 84
+      },
+      "hydrogeological_justification": "Top North-corridor water balance: sits in Khamnor block (Critical 94.52%, better than Over-Exploited Bargaon) with karstified dolomitic marble + schist valley aquifers recharged by Palera Talab & seasonal streams. Clean rural Gram Panchayat outside UDA.",
+      "exclusion_clearance_audit": {
+        "passed_all_hard_exclusions": true,
+        "nearest_exclusion_zone": "Debari_HZL",
+        "nearest_exclusion_km": 19.75,
+        "distance_to_debari_hzl_km": 19.75,
+        "distance_to_udaisagar_km": 24.26,
+        "distance_to_jhamarkotra_km": 34.79,
+        "distance_to_sajjangarh_esz_km": 22.57,
+        "distance_to_dabok_airport_km": 22.81
+      },
+      "water_rank_overall": 4
+    },
+    {
+      "id": "majawad",
+      "name": "Majawad",
+      "corridor": "NW / West-Outer (Gogunda)",
+      "archetype": "hill-valley",
+      "coordinates": {
+        "lat": 24.67007,
+        "lng": 73.51956
+      },
+      "straight_line_km_from_surajpole": 21.66,
+      "estimated_road_km_from_surajpole": 27.0,
+      "tehsil": "Gogunda",
+      "cgwb_block": "Gogunda",
+      "cgwb_status_2025": "Critical",
+      "cgwb_stage_note": "90\u2013100% Critical (2023\u20132025)",
+      "terrain_and_aravalli_view": "High-elevation lush Aravalli valley on Gogunda plateau flank; cool microclimate, rolling wooded hills & quiet rural charm.",
+      "soil_type_and_organic_farming": "Heavy clay to clay loam in valley depressions (high moisture retention, great for orchards & kharif/rabi organic crops; add organic compost for aeration).",
+      "typical_borewell_depth_ft": "220\u2013380 ft",
+      "pre_monsoon_april_june_survival_risk": "Low\u2013Moderate (calc-schist/biotite-schist fracture aquifers in Critical Gogunda block retain moisture better than eastern plains)",
+      "nearby_surface_water_recharge": "Upper Wakal / Sabarmati headwater streams & plateau check-dams (CGWB notes shallow 2\u20135 m post-monsoon levels)",
+      "water_quality_risk": "Very Low (pristine headwaters, 350\u2013800 mg/L TDS, low F/NO3; note legal Forest NOC mandatory re 1945/46 Mewar notification!)",
+      "twelve_month_water_reliability_score": 78,
+      "may_june_stress_score": 74,
+      "score_breakdown": {
+        "block_cgwb_pts_max25": 15,
+        "lithology_valley_pts_max25": 20,
+        "surface_recharge_pts_max25": 18,
+        "water_quality_pts_max15": 14,
+        "may_yield_margin_pts_max10": 7,
+        "post_monsoon_abundance_100": 86,
+        "soil_rwh_efficiency_100": 78
+      },
+      "hydrogeological_justification": "Hydrogeologically one of the strongest hill-valley pockets: Critical Gogunda block (not OE), Delhi-Supergroup calc-schist fracture aquifers (high localized yields), and pristine headwater quality. Legal caution: verify non-forest Jamabandi per `zoning-legal`.",
+      "exclusion_clearance_audit": {
+        "passed_all_hard_exclusions": true,
+        "nearest_exclusion_zone": "Sajjangarh_ESZ",
+        "nearest_exclusion_km": 14.03,
+        "distance_to_debari_hzl_km": 30.66,
+        "distance_to_udaisagar_km": 31.83,
+        "distance_to_jhamarkotra_km": 39.95,
+        "distance_to_sajjangarh_esz_km": 14.03,
+        "distance_to_dabok_airport_km": 38.31
+      },
+      "water_rank_overall": 5
+    },
+    {
+      "id": "pai",
+      "name": "Pai",
+      "corridor": "SW / West-Outer (Alsigarh belt)",
+      "archetype": "hill-valley",
+      "coordinates": {
+        "lat": 24.43658,
+        "lng": 73.57593
+      },
+      "straight_line_km_from_surajpole": 21.56,
+      "estimated_road_km_from_surajpole": 28.0,
+      "tehsil": "Barapal (Girwa)",
+      "cgwb_block": "Girwa_Rural",
+      "cgwb_status_2025": "Critical",
+      "cgwb_stage_note": "90\u2013100% Critical (2023\u20132025)",
+      "terrain_and_aravalli_view": "Deep, verdant Aravalli valley south of Alsigarh with dramatic steep mountain amphitheater and narrow flat valley benches.",
+      "soil_type_and_organic_farming": "Fertile stream-deposited valley loam in narrow flats; rocky on hillsides (parcel selection critical for cowshed & farm footprint).",
+      "typical_borewell_depth_ft": "220\u2013360 ft",
+      "pre_monsoon_april_june_survival_risk": "Low\u2013Moderate (valley floor near Wakal tributary anicuts survives May well; ridges dry up)",
+      "nearby_surface_water_recharge": "Wakal River upper tributaries, seasonal waterfalls & watershed check-dams",
+      "water_quality_risk": "Very Low (pristine forest watershed, low TDS 300\u2013750 mg/L, zero industrial load)",
+      "twelve_month_water_reliability_score": 77,
+      "may_june_stress_score": 74,
+      "score_breakdown": {
+        "block_cgwb_pts_max25": 15,
+        "lithology_valley_pts_max25": 18,
+        "surface_recharge_pts_max25": 20,
+        "water_quality_pts_max15": 14,
+        "may_yield_margin_pts_max10": 7,
+        "post_monsoon_abundance_100": 88,
+        "soil_rwh_efficiency_100": 72
+      },
+      "hydrogeological_justification": "Strong Critical-block water reliability and clean forest-catchment water; scored slightly below Alsigarh because narrower valley geometry and steeper terrain limit large flat organic farm layouts.",
+      "exclusion_clearance_audit": {
+        "passed_all_hard_exclusions": true,
+        "nearest_exclusion_zone": "Baleecha_Landfill",
+        "nearest_exclusion_km": 14.44,
+        "distance_to_debari_hzl_km": 30.74,
+        "distance_to_udaisagar_km": 27.77,
+        "distance_to_jhamarkotra_km": 28.29,
+        "distance_to_sajjangarh_esz_km": 19.13,
+        "distance_to_dabok_airport_km": 37.96
+      },
+      "water_rank_overall": 6
+    },
+    {
+      "id": "kurabad",
+      "name": "Kurabad (Kurawar Clean Flats)",
+      "corridor": "ESE (Kurabad)",
+      "archetype": "fertile-flat",
+      "coordinates": {
+        "lat": 24.45512,
+        "lng": 73.97548
+      },
+      "straight_line_km_from_surajpole": 30.29,
+      "estimated_road_km_from_surajpole": 34.0,
+      "tehsil": "Kurabad",
+      "cgwb_block": "Kurawar",
+      "cgwb_status_2025": "Critical",
+      "cgwb_stage_note": "90\u2013100% Critical (2023\u20132025)",
+      "terrain_and_aravalli_view": "Wide fertile flat valley plain with gentle low hills on the western horizon (slightly better visual relief than pure Mavli plains); outer 30 km rim.",
+      "soil_type_and_organic_farming": "Deep fertile clay-loam / alluvial valley soil; ideal for organic horticulture, orchards & dairy fodder (note: western Kurabad GP flats sit at ~27\u201330 km).",
+      "typical_borewell_depth_ft": "250\u2013400 ft",
+      "pre_monsoon_april_june_survival_risk": "Low\u2013Moderate (Critical Kurawar block + extensive integrated watershed check-dams sustain pre-monsoon dug/bore wells well)",
+      "nearby_surface_water_recharge": "Kurabad integrated watershed check-dams, village talabs & seasonal Gomti/Jaisamand-northern tributaries (12.7 km E of Jhamarkotra across Aravalli ridge \u2014 clean!)",
+      "water_quality_risk": "Low\u2013Moderate (450\u20131,050 mg/L TDS; strictly confirm parcel drains EAST away from Jhamarkotra/Jhamri basin; zero airport noise 19.8 km SE of Dabok)",
+      "twelve_month_water_reliability_score": 78,
+      "may_june_stress_score": 73,
+      "score_breakdown": {
+        "block_cgwb_pts_max25": 15,
+        "lithology_valley_pts_max25": 20,
+        "surface_recharge_pts_max25": 18,
+        "water_quality_pts_max15": 12,
+        "may_yield_margin_pts_max10": 8,
+        "post_monsoon_abundance_100": 84,
+        "soil_rwh_efficiency_100": 88
+      },
+      "hydrogeological_justification": "Clean Critical-block fertile-flat candidate ESE of Udaipur with active watershed check-dams, zero airport/Debari/Udaisagar overlap, and watershed-divide protection from Jhamarkotra.",
+      "exclusion_clearance_audit": {
+        "passed_all_hard_exclusions": true,
+        "nearest_exclusion_zone": "Jhamarkotra",
+        "nearest_exclusion_km": 12.71,
+        "distance_to_debari_hzl_km": 23.46,
+        "distance_to_udaisagar_km": 20.5,
+        "distance_to_jhamarkotra_km": 12.71,
+        "distance_to_sajjangarh_esz_km": 38.02,
+        "distance_to_dabok_airport_km": 19.83
+      },
+      "water_rank_overall": 7
+    },
+    {
+      "id": "barapal",
+      "name": "Barapal",
+      "corridor": "South (NH-48)",
+      "archetype": "hill-valley",
+      "coordinates": {
+        "lat": 24.38833,
+        "lng": 73.63689
+      },
+      "straight_line_km_from_surajpole": 23.21,
+      "estimated_road_km_from_surajpole": 25.0,
+      "tehsil": "Barapal (Girwa)",
+      "cgwb_block": "Girwa_Rural",
+      "cgwb_status_2025": "Critical",
+      "cgwb_stage_note": "90\u2013100% Critical (2023\u20132025)",
+      "terrain_and_aravalli_view": "Wide, open Aravalli valley along 6-lane NH-48 South framed by rounded green hills; easy flat topography for farmhouse/cowshed layout while keeping clear mountain backdrop.",
+      "soil_type_and_organic_farming": "Medium-deep clay loam & valley colluvium (lime-rich); well-suited for organic vegetables, citrus/guava orchard & fodder crops.",
+      "typical_borewell_depth_ft": "250\u2013400 ft",
+      "pre_monsoon_april_june_survival_risk": "Low\u2013Moderate (reliable in phyllite/valley-fill corridor near check-dams; verify away from rocky outcrops)",
+      "nearby_surface_water_recharge": "Seasonal hill-runoff nullahs, local watershed anicuts & Som/Wakal upper drainage divide (10+ km north of Zawar Mines \u2014 clean!)",
+      "water_quality_risk": "Low\u2013Moderate (fresh\u2013hard water 450\u20131,000 mg/L TDS; clear of Baleecha landfill 16.2 km N and Zawar tailings 10+ km S)",
+      "twelve_month_water_reliability_score": 76,
+      "may_june_stress_score": 72,
+      "score_breakdown": {
+        "block_cgwb_pts_max25": 15,
+        "lithology_valley_pts_max25": 20,
+        "surface_recharge_pts_max25": 17,
+        "water_quality_pts_max15": 13,
+        "may_yield_margin_pts_max10": 7,
+        "post_monsoon_abundance_100": 82,
+        "soil_rwh_efficiency_100": 82
+      },
+      "hydrogeological_justification": "Strong balanced South-corridor performer: Critical Girwa_Rural block (not OE), wide flat phyllite-valley floor with lower pumping density than Badgaon/Mavli, fast 6-lane NH-48 access, and clean watershed separation from both Baleecha and Zawar.",
+      "exclusion_clearance_audit": {
+        "passed_all_hard_exclusions": true,
+        "nearest_exclusion_zone": "Baleecha_Landfill",
+        "nearest_exclusion_km": 16.24,
+        "distance_to_debari_hzl_km": 30.29,
+        "distance_to_udaisagar_km": 26.37,
+        "distance_to_jhamarkotra_km": 23.86,
+        "distance_to_sajjangarh_esz_km": 23.54,
+        "distance_to_dabok_airport_km": 36.42
+      },
+      "water_rank_overall": 8
+    },
+    {
+      "id": "bhatewar",
+      "name": "Bhatewar",
+      "corridor": "East (NH-27)",
+      "archetype": "fertile-flat",
+      "coordinates": {
+        "lat": 24.61725,
+        "lng": 74.00893
+      },
+      "straight_line_km_from_surajpole": 30.18,
+      "estimated_road_km_from_surajpole": 33.0,
+      "tehsil": "Vallabhnagar",
+      "cgwb_block": "Bhindar",
+      "cgwb_status_2025": "Critical",
+      "cgwb_stage_note": "90\u2013100% Critical (2023\u20132025; outer 30 km rim)",
+      "terrain_and_aravalli_view": "Flat, open Mewar agricultural plain right on 4-lane NH-27/76 Chittorgarh highway; zero hills (fast highway access, weak Airbnb scenic appeal).",
+      "soil_type_and_organic_farming": "Deep fertile clay-loam plains (CGWB/Dharta watershed monitoring station exists directly at Bhatewar!) \u2014 top-grade farming & dairy land.",
+      "typical_borewell_depth_ft": "280\u2013420 ft",
+      "pre_monsoon_april_june_survival_risk": "Low\u2013Moderate (Critical Bhindar block + Vallabhnagar reservoir 7 km NW & village tanks sustain valley wells, though pre-monsoon DTW can reach 14\u201320 m)",
+      "nearby_surface_water_recharge": "Vallabhnagar Dam regional command (~7 km NW) + Bhatewar/Dharta watershed tanks",
+      "water_quality_risk": "Moderate (700\u20131,500 mg/L TDS; sporadic geogenic Fluoride & agricultural Nitrate \u2014 NABL test mandatory; check AAI RWY 26 aircraft noise 11.6 km E of Dabok)",
+      "twelve_month_water_reliability_score": 77,
+      "may_june_stress_score": 71,
+      "score_breakdown": {
+        "block_cgwb_pts_max25": 15,
+        "lithology_valley_pts_max25": 20,
+        "surface_recharge_pts_max25": 18,
+        "water_quality_pts_max15": 10,
+        "may_yield_margin_pts_max10": 8,
+        "post_monsoon_abundance_100": 82,
+        "soil_rwh_efficiency_100": 90
+      },
+      "hydrogeological_justification": "Proven CGWB/Dharta-watershed agricultural hub in Critical Bhindar block with 4-lane NH-27 access and deep fertile soils. Noted caveats: sits right on the 30 km outer boundary (~30.2 km SL) and aligns ~11.6 km east of Dabok RWY 26 (verify jet noise on-site).",
+      "exclusion_clearance_audit": {
+        "passed_all_hard_exclusions": true,
+        "nearest_exclusion_zone": "Dabok_Airport",
+        "nearest_exclusion_km": 11.6,
+        "distance_to_debari_hzl_km": 19.65,
+        "distance_to_udaisagar_km": 20.77,
+        "distance_to_jhamarkotra_km": 22.33,
+        "distance_to_sajjangarh_esz_km": 37.85,
+        "distance_to_dabok_airport_km": 11.6
+      },
+      "water_rank_overall": 9
+    },
+    {
+      "id": "popalti",
+      "name": "Popalti (Outer Valley)",
+      "corridor": "SW / West-Outer (Jhadol Rd)",
+      "archetype": "hill-valley",
+      "coordinates": {
+        "lat": 24.52708,
+        "lng": 73.5957
+      },
+      "straight_line_km_from_surajpole": 13.48,
+      "estimated_road_km_from_surajpole": 17.0,
+      "tehsil": "Barapal (Girwa)",
+      "cgwb_block": "Girwa_Rural",
+      "cgwb_status_2025": "Critical",
+      "cgwb_stage_note": "90\u2013100% Critical (2023\u20132025)",
+      "terrain_and_aravalli_view": "Scenic undulating Aravalli valley 17 km SW (removed from UDA Oct 2026); ~5.2 km SW of Sajjangarh ESZ southern tip \u2014 clean forested hills backdrop.",
+      "soil_type_and_organic_farming": "Variable: good clay-loam in narrow stream bottoms, but shallow rocky quartzite/phyllite on uplands (strictly reject elevated plots!).",
+      "typical_borewell_depth_ft": "250\u2013420 ft",
+      "pre_monsoon_april_june_survival_risk": "Moderate (strong along Nandeshwar\u2013Wakal seasonal stream valley; HIGH dry-bore risk on adjacent rocky hilltops)",
+      "nearby_surface_water_recharge": "Nandeshwar\u2013Wakal seasonal stream corridor & check-dams",
+      "water_quality_risk": "Low (clean rural watershed, 350\u2013850 mg/L TDS, clear of industrial belts)",
+      "twelve_month_water_reliability_score": 72,
+      "may_june_stress_score": 67,
+      "score_breakdown": {
+        "block_cgwb_pts_max25": 15,
+        "lithology_valley_pts_max25": 16,
+        "surface_recharge_pts_max25": 17,
+        "water_quality_pts_max15": 13,
+        "may_yield_margin_pts_max10": 6,
+        "post_monsoon_abundance_100": 82,
+        "soil_rwh_efficiency_100": 74
+      },
+      "hydrogeological_justification": "Attractive Critical-block Gram Panchayat with clean water and strong price fit, but highly micro-topography sensitive: valley-floor parcels near the seasonal stream perform well while nearby rocky slopes fail in May.",
+      "exclusion_clearance_audit": {
+        "passed_all_hard_exclusions": true,
+        "nearest_exclusion_zone": "Baleecha_Landfill",
+        "nearest_exclusion_km": 8.0,
+        "distance_to_debari_hzl_km": 23.89,
+        "distance_to_udaisagar_km": 22.26,
+        "distance_to_jhamarkotra_km": 26.55,
+        "distance_to_sajjangarh_esz_km": 9.03,
+        "distance_to_dabok_airport_km": 31.81
+      },
+      "water_rank_overall": 10
+    },
+    {
+      "id": "iswal",
+      "name": "Iswal",
+      "corridor": "NW (NH-27)",
+      "archetype": "hill-valley",
+      "coordinates": {
+        "lat": 24.73317,
+        "lng": 73.62331
+      },
+      "straight_line_km_from_surajpole": 18.74,
+      "estimated_road_km_from_surajpole": 22.0,
+      "tehsil": "Badgaon",
+      "cgwb_block": "Bargaon",
+      "cgwb_status_2025": "Over-Exploited",
+      "cgwb_stage_note": ">100% Over-Exploited (2023\u20132025)",
+      "terrain_and_aravalli_view": "Expansive, serene Aravalli intermontane valley right on 4-lane NH-27; flat fertile valley floor ringed by clean ridge silhouettes \u2014 top budget + livability leader.",
+      "soil_type_and_organic_farming": "Good medium-deep clay loam / calcareous valley soil (very workable for organic farming, kitchen garden & cattle fodder).",
+      "typical_borewell_depth_ft": "300\u2013450 ft",
+      "pre_monsoon_april_june_survival_risk": "Moderate (Bargaon OE drawdown means elevated slopes drop sharply in May; select valley floor near seasonal stream/anicut + mandatory lined talai)",
+      "nearby_surface_water_recharge": "Upper Ayad/Gogunda seasonal tributary nullahs & local Badgaon watershed anicuts (clean upstream of city!)",
+      "water_quality_risk": "Low\u2013Moderate (fresh upstream water 450\u20131,000 mg/L TDS; zero industrial pollution; spot-test nitrate/fluoride)",
+      "twelve_month_water_reliability_score": 73,
+      "may_june_stress_score": 66,
+      "score_breakdown": {
+        "block_cgwb_pts_max25": 10,
+        "lithology_valley_pts_max25": 20,
+        "surface_recharge_pts_max25": 16,
+        "water_quality_pts_max15": 13,
+        "may_yield_margin_pts_max10": 7,
+        "post_monsoon_abundance_100": 82,
+        "soil_rwh_efficiency_100": 84
+      },
+      "hydrogeological_justification": "Excellent terrain, soil, and clean upstream quality, but honestly capped in May\u2013June Stress Score (66/100) because Bargaon block is CGWB Over-Exploited and lacks a large perennial reservoir like Bagela or Alsigarh Dam. Fully viable with VES siting + 2.65L-liter HDPE talai + recharge shaft.",
+      "exclusion_clearance_audit": {
+        "passed_all_hard_exclusions": true,
+        "nearest_exclusion_zone": "Sajjangarh_ESZ",
+        "nearest_exclusion_km": 14.85,
+        "distance_to_debari_hzl_km": 23.89,
+        "distance_to_udaisagar_km": 26.79,
+        "distance_to_jhamarkotra_km": 36.77,
+        "distance_to_sajjangarh_esz_km": 14.85,
+        "distance_to_dabok_airport_km": 30.25
+      },
+      "water_rank_overall": 11
+    },
+    {
+      "id": "loshing",
+      "name": "Loshing (Losing)",
+      "corridor": "NW Outer (Badgaon)",
+      "archetype": "hill-valley",
+      "coordinates": {
+        "lat": 24.7957,
+        "lng": 73.62677
+      },
+      "straight_line_km_from_surajpole": 24.94,
+      "estimated_road_km_from_surajpole": 29.0,
+      "tehsil": "Badgaon",
+      "cgwb_block": "Bargaon",
+      "cgwb_status_2025": "Over-Exploited",
+      "cgwb_stage_note": ">100% Over-Exploited (2023\u20132025)",
+      "terrain_and_aravalli_view": "Peaceful outer Aravalli valley (~29 km NW) near the Badgaon\u2013Khamnor\u2013Gogunda watershed divide; broad tranquil hill vistas with minimal urban sprawl.",
+      "soil_type_and_organic_farming": "Medium-deep schist-derived loam/clay-loam on valley floor; well-suited for organic cultivation and grazing.",
+      "typical_borewell_depth_ft": "280\u2013420 ft",
+      "pre_monsoon_april_june_survival_risk": "Moderate (nominally inside Bargaon OE block, though local rural pumping density is much lower than peri-urban Badgaon)",
+      "nearby_surface_water_recharge": "Upper Banas-divide seasonal streams & rural village tanks/anicuts",
+      "water_quality_risk": "Low (clean rural watershed, 400\u2013900 mg/L TDS, zero industry)",
+      "twelve_month_water_reliability_score": 70,
+      "may_june_stress_score": 64,
+      "score_breakdown": {
+        "block_cgwb_pts_max25": 11,
+        "lithology_valley_pts_max25": 18,
+        "surface_recharge_pts_max25": 16,
+        "water_quality_pts_max15": 13,
+        "may_yield_margin_pts_max10": 6,
+        "post_monsoon_abundance_100": 80,
+        "soil_rwh_efficiency_100": 78
+      },
+      "hydrogeological_justification": "Lower local pumping pressure than inner Badgaon and clean upper Aravalli schist-phyllite fractures, though still bounded by Bargaon's block-level OE categorization and seasonal-only streams.",
+      "exclusion_clearance_audit": {
+        "passed_all_hard_exclusions": true,
+        "nearest_exclusion_zone": "Sajjangarh_ESZ",
+        "nearest_exclusion_km": 21.78,
+        "distance_to_debari_hzl_km": 28.29,
+        "distance_to_udaisagar_km": 31.84,
+        "distance_to_jhamarkotra_km": 42.21,
+        "distance_to_sajjangarh_esz_km": 21.78,
+        "distance_to_dabok_airport_km": 33.51
+      },
+      "water_rank_overall": 12
+    },
+    {
+      "id": "kailashpuri",
+      "name": "Kailashpuri (Eklingji Outer Valley)",
+      "corridor": "North (NH-58)",
+      "archetype": "hill-valley",
+      "coordinates": {
+        "lat": 24.74597,
+        "lng": 73.72226
+      },
+      "straight_line_km_from_surajpole": 17.88,
+      "estimated_road_km_from_surajpole": 22.0,
+      "tehsil": "Badgaon",
+      "cgwb_block": "Bargaon",
+      "cgwb_status_2025": "Over-Exploited",
+      "cgwb_stage_note": ">100% Over-Exploited (2023\u20132025)",
+      "terrain_and_aravalli_view": "Iconic Aravalli pass & temple valley on 4-lane NH-58; dramatic hill walls flanking narrow-to-medium valley flats (high Airbnb brand recognition).",
+      "soil_type_and_organic_farming": "Medium clay-loam in outer valley flats; rocky near Eklingji gorge & Reserve Forest edge.",
+      "typical_borewell_depth_ft": "280\u2013450 ft",
+      "pre_monsoon_april_june_survival_risk": "Moderate (Bargaon OE + heavy resort/hotel pumping along NH-58 creates localized May cones of depression; buy near Indrasagar/Bagela recharge drainage, avoid steep rock slopes)",
+      "nearby_surface_water_recharge": "Indra Sagar tank & seasonal Eklingji valley stream draining toward Bagela",
+      "water_quality_risk": "Low\u2013Moderate (fresh\u2013hard 500\u20131,000 mg/L TDS; check localized septic nitrate near dense highway resorts)",
+      "twelve_month_water_reliability_score": 69,
+      "may_june_stress_score": 63,
+      "score_breakdown": {
+        "block_cgwb_pts_max25": 10,
+        "lithology_valley_pts_max25": 18,
+        "surface_recharge_pts_max25": 17,
+        "water_quality_pts_max15": 12,
+        "may_yield_margin_pts_max10": 6,
+        "post_monsoon_abundance_100": 80,
+        "soil_rwh_efficiency_100": 76
+      },
+      "hydrogeological_justification": "Good visual appeal and NH-58 connectivity, but Bargaon block is Over-Exploited and resort pumping along the Eklingji strip stresses pre-monsoon fractures. Better water resilience 2\u20133 km west at Nagda (Bagela lens) or 5 km north at Delwara (Khamnor Critical).",
+      "exclusion_clearance_audit": {
+        "passed_all_hard_exclusions": true,
+        "nearest_exclusion_zone": "Debari_HZL",
+        "nearest_exclusion_km": 18.04,
+        "distance_to_debari_hzl_km": 18.04,
+        "distance_to_udaisagar_km": 22.17,
+        "distance_to_jhamarkotra_km": 32.76,
+        "distance_to_sajjangarh_esz_km": 18.47,
+        "distance_to_dabok_airport_km": 22.5
+      },
+      "water_rank_overall": 13
+    },
+    {
+      "id": "ghasiyar",
+      "name": "Ghasiyar",
+      "corridor": "NW (off NH-27)",
+      "archetype": "hill-valley",
+      "coordinates": {
+        "lat": 24.71401,
+        "lng": 73.64082
+      },
+      "straight_line_km_from_surajpole": 16.03,
+      "estimated_road_km_from_surajpole": 19.0,
+      "tehsil": "Badgaon",
+      "cgwb_block": "Bargaon",
+      "cgwb_status_2025": "Over-Exploited",
+      "cgwb_stage_note": ">100% Over-Exploited (2023\u20132025)",
+      "terrain_and_aravalli_view": "Quiet foothill valley tucked between Aravalli ridges just 19 km NW of Surajpole; rolling pastures and emerging luxury pool-villa pocket (Khumanpura\u2013Ghasiyar).",
+      "soil_type_and_organic_farming": "Medium clay-loam in valley flats; thinner stony soil near hills. Suitable for drip orchard + raised organic beds.",
+      "typical_borewell_depth_ft": "300\u2013450 ft",
+      "pre_monsoon_april_june_survival_risk": "Moderate (Bargaon OE block; relies on seasonal hill runoff & weathered phyllite pockets \u2014 mandatory VES survey + 2.65L-L talai)",
+      "nearby_surface_water_recharge": "Seasonal foothill nullahs & minor check-dams north of Madar ridge (strictly verify parcel drains AWAY from Bada Madar lake catchment!)",
+      "water_quality_risk": "Low\u2013Moderate (clean rural aquifer, 450\u2013950 mg/L TDS, zero industrial impact)",
+      "twelve_month_water_reliability_score": 69,
+      "may_june_stress_score": 62,
+      "score_breakdown": {
+        "block_cgwb_pts_max25": 10,
+        "lithology_valley_pts_max25": 18,
+        "surface_recharge_pts_max25": 15,
+        "water_quality_pts_max15": 13,
+        "may_yield_margin_pts_max10": 6,
+        "post_monsoon_abundance_100": 78,
+        "soil_rwh_efficiency_100": 80
+      },
+      "hydrogeological_justification": "Closest clean NW hill-valley with great budget fit, but penalized honestly for Over-Exploited Bargaon block and lack of a perennial reservoir. Pre-monsoon survival requires valley-bottom siting + lined farm pond + borewell recharge.",
+      "exclusion_clearance_audit": {
+        "passed_all_hard_exclusions": true,
+        "nearest_exclusion_zone": "Sajjangarh_ESZ",
+        "nearest_exclusion_km": 12.69,
+        "distance_to_debari_hzl_km": 21.22,
+        "distance_to_udaisagar_km": 24.03,
+        "distance_to_jhamarkotra_km": 34.0,
+        "distance_to_sajjangarh_esz_km": 12.69,
+        "distance_to_dabok_airport_km": 27.77
+      },
+      "water_rank_overall": 14
+    },
+    {
+      "id": "kaya",
+      "name": "Kaya",
+      "corridor": "South (NH-48)",
+      "archetype": "hill-valley",
+      "coordinates": {
+        "lat": 24.46401,
+        "lng": 73.64868
+      },
+      "straight_line_km_from_surajpole": 14.96,
+      "estimated_road_km_from_surajpole": 17.5,
+      "tehsil": "Barapal (Girwa)",
+      "cgwb_block": "Girwa_Rural",
+      "cgwb_status_2025": "Critical",
+      "cgwb_stage_note": "90\u2013100% Critical (2023\u20132025)",
+      "terrain_and_aravalli_view": "Accessible Aravalli foothill valley right on 6-lane NH-48 (only 17.5 km south of Surajpole); moderate hill backdrop with easy highway livability.",
+      "soil_type_and_organic_farming": "Medium clay-loam in highway valley floor; rocky phyllite outcrops on eastern/western flanks.",
+      "typical_borewell_depth_ft": "300\u2013450 ft",
+      "pre_monsoon_april_june_survival_risk": "Moderate (Critical Girwa_Rural, but increasing highway commercial/resort borewell extraction raises May drawdown risk; avoid rocky flanks)",
+      "nearby_surface_water_recharge": "Seasonal hill nullahs & minor anicuts (no major dam/lake nearby; separated by ridge from Baleecha 7.8 km north)",
+      "water_quality_risk": "Moderate (clean in south/west Kaya, but verify NABL nitrate/TDS test due to 7.8 km proximity south of Baleecha municipal landfill & NH-48 growth)",
+      "twelve_month_water_reliability_score": 67,
+      "may_june_stress_score": 61,
+      "score_breakdown": {
+        "block_cgwb_pts_max25": 14,
+        "lithology_valley_pts_max25": 17,
+        "surface_recharge_pts_max25": 13,
+        "water_quality_pts_max15": 11,
+        "may_yield_margin_pts_max10": 6,
+        "post_monsoon_abundance_100": 76,
+        "soil_rwh_efficiency_100": 78
+      },
+      "hydrogeological_justification": "High convenience on NH-48 in Critical Girwa_Rural, but weaker surface-water recharge than Barapal/Alsigarh and growing peri-urban pumping. Honestly scored at 61 May\u2013June / 68 12-month; requires VES + RWH + NABL water test.",
+      "exclusion_clearance_audit": {
+        "passed_all_hard_exclusions": true,
+        "nearest_exclusion_zone": "Baleecha_Landfill",
+        "nearest_exclusion_km": 7.83,
+        "distance_to_debari_hzl_km": 23.16,
+        "distance_to_udaisagar_km": 19.92,
+        "distance_to_jhamarkotra_km": 20.62,
+        "distance_to_sajjangarh_esz_km": 15.18,
+        "distance_to_dabok_airport_km": 30.13
+      },
+      "water_rank_overall": 15
+    },
+    {
+      "id": "ghasa",
+      "name": "Ghasa",
+      "corridor": "NE-Clean (Ghasa/Mavli)",
+      "archetype": "fertile-flat",
+      "coordinates": {
+        "lat": 24.7662,
+        "lng": 73.82508
+      },
+      "straight_line_km_from_surajpole": 23.1,
+      "estimated_road_km_from_surajpole": 27.0,
+      "tehsil": "Ghasa (Mavli)",
+      "cgwb_block": "Mavli",
+      "cgwb_status_2025": "Over-Exploited",
+      "cgwb_stage_note": "131.47% Over-Exploited (2023 verified; OE 2025)",
+      "terrain_and_aravalli_view": "Expansive, peaceful flat fertile farmland (~27 km NE, Tehsil HQ); zero airport noise (18 km NNW of Dabok) and zero industrial proximity (17.7 km N of Debari).",
+      "soil_type_and_organic_farming": "Deep clay-loam agricultural plain (ideal for 1-acre organic farm + 8\u201310 cow dairy + fodder self-sufficiency).",
+      "typical_borewell_depth_ft": "350\u2013480 ft",
+      "pre_monsoon_april_june_survival_risk": "Moderate\u2013High (Mavli 131.47% OE block; select parcels near village talabs/buried pediment & pair with 2.65L-L HDPE talai)",
+      "nearby_surface_water_recharge": "Ghasa village tanks & seasonal streams draining NE toward Banas basin",
+      "water_quality_risk": "Moderate (600\u20131,600 mg/L TDS; sporadic geogenic Fluoride/Nitrate in Bhilwara gneiss \u2014 NABL lab test + RO required)",
+      "twelve_month_water_reliability_score": 68,
+      "may_june_stress_score": 58,
+      "score_breakdown": {
+        "block_cgwb_pts_max25": 8,
+        "lithology_valley_pts_max25": 17,
+        "surface_recharge_pts_max25": 16,
+        "water_quality_pts_max15": 11,
+        "may_yield_margin_pts_max10": 6,
+        "post_monsoon_abundance_100": 78,
+        "soil_rwh_efficiency_100": 90
+      },
+      "hydrogeological_justification": "Ultra-clean Gram Panchayat title & deep organic-farming soil completely clear of all industrial/airport plumes, tempered honestly by Mavli block's 131.47% Over-Exploited extraction stress.",
+      "exclusion_clearance_audit": {
+        "passed_all_hard_exclusions": true,
+        "nearest_exclusion_zone": "Debari_HZL",
+        "nearest_exclusion_km": 17.7,
+        "distance_to_debari_hzl_km": 17.7,
+        "distance_to_udaisagar_km": 22.52,
+        "distance_to_jhamarkotra_km": 32.38,
+        "distance_to_sajjangarh_esz_km": 26.65,
+        "distance_to_dabok_airport_km": 17.96
+      },
+      "water_rank_overall": 16
+    },
+    {
+      "id": "khemli",
+      "name": "Khemli",
+      "corridor": "NE-Clean (Mavli Rd)",
+      "archetype": "fertile-flat",
+      "coordinates": {
+        "lat": 24.67676,
+        "lng": 73.84887
+      },
+      "straight_line_km_from_surajpole": 17.12,
+      "estimated_road_km_from_surajpole": 22.0,
+      "tehsil": "Ghasa (Mavli)",
+      "cgwb_block": "Mavli",
+      "cgwb_status_2025": "Over-Exploited",
+      "cgwb_stage_note": "131.47% Over-Exploited (2023 verified; OE 2025)",
+      "terrain_and_aravalli_view": "Flat-to-gently-undulating agricultural plains with low distant western Aravalli ridge outline; clean rural road access ~22 km NE (8 km NW of Dabok Airport, outside RWY noise cone).",
+      "soil_type_and_organic_farming": "Deep fertile lime-rich clay loam (excellent for organic crops, mango/guava orchard, & high-yield green dairy fodder).",
+      "typical_borewell_depth_ft": "350\u2013500 ft",
+      "pre_monsoon_april_june_survival_risk": "Moderate\u2013High without RWH (Mavli block is 131.47% OE with >20 m pre-monsoon DTW in parts; deep fractured gneiss borewell + lined talai + recharge pit essential!)",
+      "nearby_surface_water_recharge": "Local village irrigation tanks & seasonal Banas/Berach northern feeder nullahs (8.4 km NNE of Debari across ridge \u2014 clean of smelter!)",
+      "water_quality_risk": "Moderate (600\u20131,600 mg/L TDS; Mavli gneiss has sporadic geogenic Fluoride >1.5 mg/L & fertilizer Nitrate \u2014 RO mandatory for drinking)",
+      "twelve_month_water_reliability_score": 66,
+      "may_june_stress_score": 56,
+      "score_breakdown": {
+        "block_cgwb_pts_max25": 8,
+        "lithology_valley_pts_max25": 17,
+        "surface_recharge_pts_max25": 15,
+        "water_quality_pts_max15": 10,
+        "may_yield_margin_pts_max10": 6,
+        "post_monsoon_abundance_100": 76,
+        "soil_rwh_efficiency_100": 90
+      },
+      "hydrogeological_justification": "Great deep fertile soil, close 22 km NE access, and clean separation from Debari/Airport \u2014 but scored with brutal honesty (56 May\u2013June / 66 12-month) because Mavli block is 131.47% Over-Exploited with deep pre-monsoon drawdown.",
+      "exclusion_clearance_audit": {
+        "passed_all_hard_exclusions": true,
+        "nearest_exclusion_zone": "Dabok_Airport",
+        "nearest_exclusion_km": 8.03,
+        "distance_to_debari_hzl_km": 8.45,
+        "distance_to_udaisagar_km": 13.08,
+        "distance_to_jhamarkotra_km": 22.33,
+        "distance_to_sajjangarh_esz_km": 23.24,
+        "distance_to_dabok_airport_km": 8.03
+      },
+      "water_rank_overall": 17
+    },
+    {
+      "id": "palana_khurd",
+      "name": "Palana Khurd (Palana Belt)",
+      "corridor": "NE-Clean (Mavli Periphery)",
+      "archetype": "fertile-flat",
+      "coordinates": {
+        "lat": 24.80235,
+        "lng": 73.86983
+      },
+      "straight_line_km_from_surajpole": 28.89,
+      "estimated_road_km_from_surajpole": 32.0,
+      "tehsil": "Ghasa (Mavli)",
+      "cgwb_block": "Mavli",
+      "cgwb_status_2025": "Over-Exploited",
+      "cgwb_stage_note": "131.47% Over-Exploited (2023 verified; OE 2025)",
+      "terrain_and_aravalli_view": "Wide flat Mewar agricultural plain on the 30 km NE outer rim; pure rural farming character (lowest land rate, weakest Airbnb pull).",
+      "soil_type_and_organic_farming": "Deep clay-loam / black-brown agricultural soil \u2014 high crop & fodder yields.",
+      "typical_borewell_depth_ft": "380\u2013520 ft",
+      "pre_monsoon_april_june_survival_risk": "High-Moderate (Mavli 131.47% OE + heavy surrounding agricultural pumping lowers May water table >20 m; requires deep bore + lined talai + recharge shaft)",
+      "nearby_surface_water_recharge": "Minor village percolation tanks & seasonal drainage channels",
+      "water_quality_risk": "Moderate\u2013Elevated (isolated NE Mavli pockets show higher EC >2,000 \u00b5S/cm & geogenic Fluoride >1.5 mg/L \u2014 strict pre-purchase NABL test mandatory)",
+      "twelve_month_water_reliability_score": 63,
+      "may_june_stress_score": 52,
+      "score_breakdown": {
+        "block_cgwb_pts_max25": 8,
+        "lithology_valley_pts_max25": 16,
+        "surface_recharge_pts_max25": 14,
+        "water_quality_pts_max15": 9,
+        "may_yield_margin_pts_max10": 5,
+        "post_monsoon_abundance_100": 74,
+        "soil_rwh_efficiency_100": 88
+      },
+      "hydrogeological_justification": "Included as the deep-value fertile-flat NE benchmark (highest acreage per rupee & cleanest rural titles), while transparently reflecting Mavli's 131.47% Over-Exploited status and NE EC/Fluoride watch-outs (52 May\u2013June / 63 12-month).",
+      "exclusion_clearance_audit": {
+        "passed_all_hard_exclusions": true,
+        "nearest_exclusion_zone": "Dabok_Airport",
+        "nearest_exclusion_km": 20.71,
+        "distance_to_debari_hzl_km": 22.39,
+        "distance_to_udaisagar_km": 27.14,
+        "distance_to_jhamarkotra_km": 36.33,
+        "distance_to_sajjangarh_esz_km": 32.7,
+        "distance_to_dabok_airport_km": 20.71
+      },
+      "water_rank_overall": 18
+    }
+  ],
+  "sources": [
+    {
+      "title": "CGWB National Compilation on Dynamic Ground Water Resources of India, 2025",
+      "url": "https://www.jalshakti-dowr.gov.in/static/uploads/2025/11/711d8d476bbf498cd90f8038e7371227.pdf"
+    },
+    {
+      "title": "CGWB Annual Ground Water Quality Report 2025",
+      "url": "https://www.jalshakti-dowr.gov.in/static/uploads/2025/11/2d2afc1bcaa06de10de2f1ffe3276780.pdf"
+    },
+    {
+      "title": "CGWB & GWD Rajasthan \u2014 Dynamic Ground Water Resources of Rajasthan 2023 (Block Tables)",
+      "url": "https://www.scribd.com/document/843320471/Udaipur-Dynamic-GW-resource"
+    },
+    {
+      "title": "Pareta, K. (2024) \u2014 Groundwater contamination modelling in Ayad River Basin, Udaipur (Nature Scientific Reports)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11258304/"
+    },
+    {
+      "title": "Shyam et al. (2022) \u2014 Assessing the Groundwater Reserves of the Udaipur District, Aravalli Range (MDPI Water 14(4):648)",
+      "url": "https://www.mdpi.com/2073-4441/14/4/648"
+    },
+    {
+      "title": "MoEFCC Gazette Notification \u2014 Sajjangarh Wildlife Sanctuary Eco-Sensitive Zone (Feb 2017)",
+      "url": "https://moef.gov.in/uploads/2017/06/Sajjangarh%20Wildlife%20Sanctuary%2C%20Rajasthan.pdf"
+    },
+    {
+      "title": "NIH Roorkee \u2014 Sensitivity of Open Water Evaporation to Temperature Rise (Udaipur Region)",
+      "url": "https://nihroorkee.gov.in/studies_2014-2025/8-Assessment%20of%20Sensitivity%20of%20open%20water%20Evaporation%20to%20increase%20in%20temp_Dr%20Suhas.pdf"
+    },
+    {
+      "title": "MoEFCC EC Letter \u2014 Hindustan Zinc Debari Smelter Expansion (July 2025)",
+      "url": "https://www.hzlindia.com/uploads/Environment_clearance_letter_Debari_Zinc_smelter_a743456244.pdf"
+    },
+    {
+      "title": "Sheikh & Panchal / Choubisa (2021) \u2014 Anthropogenic Fluoride Contamination & Bovine Osteo-Fluorosis in Umarda, Jhamarkotra & Lakkadwas",
+      "url": "https://www.researchgate.net/publication/356085511_ANTHROPOGENIC_FLUORIDE_CONTAMINATION_AND_OSTEO-_FLUOROSIS_IN_BOVINES_INHABITING_UMARDA_JHAMARKOTRA_AND_LAKKADWAS_VILLAGES_OF_UDAIPUR_RAJASTHAN_INDIA"
+    },
+    {
+      "title": "Karki, D. & Verma, A. (2020) \u2014 Heavy Metals in Groundwater & Soil Downstream of Zawar Mines Tailing Dam (EQA)",
+      "url": "https://eqa.unibo.it/article/view/9922"
+    },
+    {
+      "title": "Vijayvergia, R.P. (2012) \u2014 Ecological Studies of Lake Udaisagar (Nature Env. & Pollution Tech.)",
+      "url": "https://neptjournal.com/upload-images/NL-38-14-(14)B-1814.pdf"
+    },
+    {
+      "title": "KVK Udaipur \u2014 District Soil & Agro-Climatic Profile (Zone IV-A)",
+      "url": "https://udaipur.kvk2.in/district-profile.php"
+    },
+    {
+      "title": "TerraSetu / CGWB Udaipur & Rajsamand 2009\u20132025 Groundwater & Water Quality Compilations",
+      "url": "https://www.terrasetu.com/groundwater/district/udaipur-rajasthan"
+    }
+  ]
+}
