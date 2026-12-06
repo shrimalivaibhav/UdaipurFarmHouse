@@ -14,18 +14,21 @@ import {
   Award,
   CheckCircle2,
   Filter,
+  Sparkles,
 } from "lucide-react";
 import {
   dataset,
   VILLAGES,
-  TOP_5_VILLAGES,
+  BuyerConfig,
+  RankedVillage,
+  evaluateVillagesForConfig,
+  getEffectiveLandBudgetLakhs,
   formatInr,
   formatLakhs,
   formatNumber,
   formatJurisdictionBadge,
 } from "@/lib/dataset";
 import type { TabId } from "@/components/DashboardShell";
-import type { Village } from "@/types/farmhouse";
 
 type ArchetypeFilter = "top5" | "all" | "hill-valley" | "fertile-flat";
 type SortOption =
@@ -36,12 +39,16 @@ type SortOption =
   | "legal-desc";
 
 interface OverviewTabProps {
+  buyerConfig: BuyerConfig;
+  onUpdateConfig: (next: BuyerConfig) => void;
   onViewOnMap: (villageId: string) => void;
   onLoadInCapex: (villageId: string) => void;
   onNavigateTab: (tab: TabId) => void;
 }
 
 export default function OverviewTab({
+  buyerConfig,
+  onUpdateConfig,
   onViewOnMap,
   onLoadInCapex,
   onNavigateTab,
@@ -49,49 +56,55 @@ export default function OverviewTab({
   const [filter, setFilter] = useState<ArchetypeFilter>("top5");
   const [sortBy, setSortBy] = useState<SortOption>("composite");
 
-  const top1 = TOP_5_VILLAGES[0] ?? VILLAGES[0];
+  const evaluated = useMemo(
+    () => evaluateVillagesForConfig(buyerConfig),
+    [buyerConfig]
+  );
+  const budgetCtx = useMemo(
+    () => getEffectiveLandBudgetLakhs(buyerConfig),
+    [buyerConfig]
+  );
+
+  const top1 = evaluated.ranked[0];
   const hillValleyTop3 = useMemo(
-    () =>
-      dataset.topPicks.hillValleyTop3
-        .map((id) => VILLAGES.find((v) => v.id === id))
-        .filter((v): v is Village => Boolean(v)),
-    []
+    () => evaluated.hillValleyTop3.map((r) => r.village),
+    [evaluated]
   );
   const fertileFlatTop2 = useMemo(
-    () =>
-      dataset.topPicks.fertileFlatTop2
-        .map((id) => VILLAGES.find((v) => v.id === id))
-        .filter((v): v is Village => Boolean(v)),
-    []
+    () => evaluated.fertileFlatTop2.map((r) => r.village),
+    [evaluated]
   );
 
   const filteredVillages = useMemo(() => {
-    let list: Village[] =
+    let list: RankedVillage[] =
       filter === "top5"
-        ? [...TOP_5_VILLAGES]
+        ? [...evaluated.top5]
         : filter === "hill-valley"
-        ? VILLAGES.filter((v) => v.archetype === "hill-valley")
+        ? evaluated.ranked.filter((r) => r.village.archetype === "hill-valley")
         : filter === "fertile-flat"
-        ? VILLAGES.filter((v) => v.archetype === "fertile-flat")
-        : [...VILLAGES];
+        ? evaluated.ranked.filter((r) => r.village.archetype === "fertile-flat")
+        : [...evaluated.ranked];
 
     list = [...list].sort((a, b) => {
       switch (sortBy) {
         case "water":
-          return b.mayJuneStressScore - a.mayJuneStressScore;
+          return b.village.mayJuneStressScore - a.village.mayJuneStressScore;
         case "price-asc":
-          return a.rateSqftMid - b.rateSqftMid;
+          return a.village.rateSqftMid - b.village.rateSqftMid;
         case "sqft-desc":
-          return b.achievableSqftAt105L - a.achievableSqftAt105L;
+          return (
+            (b.achievableSqft ?? b.village.achievableSqftAt105L) -
+            (a.achievableSqft ?? a.village.achievableSqftAt105L)
+          );
         case "legal-desc":
-          return b.scores.legalClarity - a.scores.legalClarity;
+          return b.village.scores.legalClarity - a.village.scores.legalClarity;
         case "composite":
         default:
-          return b.compositeScore - a.compositeScore;
+          return b.liveScore - a.liveScore;
       }
     });
     return list;
-  }, [filter, sortBy]);
+  }, [filter, sortBy, evaluated]);
 
   const ltcg = dataset.statutoryFramework.ltcgSection54And82Caution as {
     mandatory_disclaimer?: string;
@@ -154,15 +167,43 @@ export default function OverviewTab({
               <strong className="text-veto-700 font-semibold">
                 {dataset.metadata.rosterSummary.vetoedOrExcludedCount} industrial, mining, ESZ & lake-catchment pockets
               </strong>
-              . Engineered for a{" "}
+              . Configured for{" "}
               <strong className="text-charcoal font-semibold tabular-nums">
-                ₹1.50 Cr all-in Phase 0 budget
+                {buyerConfig.budgetUnlimited
+                  ? "No Budget Limit (Pure Non-Monetary Ranking)"
+                  : `₹${(buyerConfig.totalBudgetLakhs / 100).toFixed(2)} Cr all-in Phase 0 budget`}
               </strong>{" "}
-              ({formatNumber(dataset.metadata.buyerProfile.plotSizeSqft.target)} sq ft target plot,
-              deferred Years 3–5 cowshed, integrated 2-key Airbnb wing).
+              ({formatNumber(buyerConfig.targetSqft)} sq ft target plot,{" "}
+              {buyerConfig.cowsCount === 0
+                ? "deferred Years 3–5 cowshed"
+                : `${buyerConfig.cowsCount}-cow shed`}
+              ,{" "}
+              {buyerConfig.airbnbEnabled
+                ? "integrated 2-key Airbnb wing"
+                : "private residence only"}
+              ).
             </p>
           </div>
           <div className="flex flex-wrap gap-2.5 shrink-0">
+            <button
+              type="button"
+              onClick={() =>
+                onUpdateConfig({
+                  ...buyerConfig,
+                  budgetUnlimited: !buyerConfig.budgetUnlimited,
+                })
+              }
+              className={`inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl text-sm font-medium transition-colors shadow-sm border ${
+                buyerConfig.budgetUnlimited
+                  ? "bg-charcoal text-white border-charcoal hover:bg-charcoal-800"
+                  : "bg-aravalli-50 text-aravalli-800 border-aravalli-300 hover:bg-aravalli-100"
+              }`}
+            >
+              <Sparkles className="w-4 h-4" />
+              {buyerConfig.budgetUnlimited
+                ? "Switch Back to ₹ Budget Cap"
+                : "View Non-Monetary (No Budget Limit)"}
+            </button>
             <button
               type="button"
               onClick={() => onNavigateTab("map")}
@@ -177,7 +218,7 @@ export default function OverviewTab({
               className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-white hover:bg-sandstone-100 text-charcoal border border-sandstone-300 text-sm font-medium transition-colors"
             >
               <Calculator className="w-4 h-4 text-aravalli-600" />
-              ₹1.50 Cr CAPEX Simulator
+              CAPEX Simulator
             </button>
           </div>
         </div>
@@ -186,13 +227,17 @@ export default function OverviewTab({
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-3 sm:gap-4 mt-6 pt-6 border-t border-sandstone-200/80">
           <div className="bg-white rounded-xl p-4 border border-sandstone-200 shadow-sm">
             <div className="text-[11px] uppercase tracking-wider text-charcoal-500 font-medium">
-              All-In Phase 0 Cap
+              {buyerConfig.budgetUnlimited ? "Budget Mode" : "All-In Phase 0 Cap"}
             </div>
             <div className="text-xl sm:text-2xl font-bold text-charcoal mt-1 tabular-nums">
-              ₹1.50 Cr
+              {buyerConfig.budgetUnlimited
+                ? "Unlimited"
+                : `₹${(buyerConfig.totalBudgetLakhs / 100).toFixed(2)} Cr`}
             </div>
             <div className="text-xs text-charcoal-500 mt-0.5 tabular-nums">
-              ₹1.05 Cr land + ₹41.13L setup
+              {buyerConfig.budgetUnlimited
+                ? "Budget weight = 0% (Non-Monetary)"
+                : `₹${(budgetCtx.targetLandLakhs / 100).toFixed(2)} Cr land + ${formatLakhs(budgetCtx.setupReserveLakhs)} setup`}
             </div>
           </div>
 
@@ -226,27 +271,65 @@ export default function OverviewTab({
               #1 Overall Pick
             </div>
             <div className="text-xl sm:text-2xl font-bold text-charcoal mt-1 tabular-nums">
-              {top1.name}{" "}
-              <span className="text-aravalli-600">{top1.compositeScore}</span>
+              {top1.village.name.split(" (")[0]}{" "}
+              <span className="text-aravalli-600">{top1.liveScore.toFixed(1)}</span>
             </div>
             <div className="text-xs text-charcoal-500 mt-0.5 tabular-nums">
-              NH-58 • GP Rural 2026 • ₹{top1.rateSqftMid}/sq ft
+              {top1.village.corridor.split(" ")[0]} • ₹{top1.village.rateSqftMid}/sq ft
             </div>
           </div>
 
           <div className="bg-white rounded-xl p-4 border border-sandstone-200 shadow-sm col-span-2 md:col-span-1">
             <div className="text-[11px] uppercase tracking-wider text-charcoal-500 font-medium">
-              Balanced Phase 0
+              {buyerConfig.cowsCount === 0 ? "Balanced Phase 0" : "Phase 0 + Cowshed"}
             </div>
             <div className="text-xl sm:text-2xl font-bold text-charcoal mt-1 tabular-nums">
-              {formatLakhs(dataset.metadata.buyerProfile.setupBudgetLakhs.target)}
+              {formatLakhs(budgetCtx.setupReserveLakhs)}
             </div>
             <div className="text-xs text-aravalli-700 font-medium mt-0.5">
-              Deferred Yrs 3–5 cowshed (-₹2.37L)
+              {buyerConfig.cowsCount === 0
+                ? "Deferred Yrs 3–5 cowshed (-₹2.37L)"
+                : `${buyerConfig.cowsCount}-cow shed + biogas included`}
             </div>
           </div>
         </div>
       </section>
+
+      {/* Non-Monetary Insights Callout (shown when No Budget Limit is active) */}
+      {buyerConfig.budgetUnlimited && (
+        <section className="rounded-2xl bg-aravalli-50/80 border border-aravalli-300 p-5 shadow-sm space-y-2.5">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <div className="flex items-center gap-2">
+              <Sparkles className="w-4 h-4 text-aravalli-700" />
+              <h3 className="font-serif text-base font-semibold text-aravalli-950">
+                Money-No-Object Mode Active — Pure Non-Monetary Quality Ranking (Budget Weight = 0%)
+              </h3>
+            </div>
+            <span className="px-2.5 py-0.5 rounded-full bg-white border border-aravalli-200 text-[11px] font-semibold text-aravalli-800 tabular-nums">
+              Weights: Water {evaluated.weights.waterSecurity}% • Legal {evaluated.weights.legalClarity}% • Livability {evaluated.weights.livabilityConnectivity}% • Scenic {evaluated.weights.airbnbScenicAppeal}% • Soil {evaluated.weights.soilFarmingSuitability}%
+            </span>
+          </div>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs text-aravalli-950 leading-relaxed">
+            <div className="bg-white/90 rounded-xl p-3 border border-aravalli-200">
+              <strong className="text-aravalli-800">Biggest Winners Without a Budget Cap:</strong>{" "}
+              <strong>Delwara (#1)</strong> and <strong>Karanpur (#2)</strong> stay on top.{" "}
+              <strong>Alsigarh surges +4 spots (#7 → #3)</strong> on 79/82 Critical water + Aravalli scenery + GP status, and{" "}
+              <strong>Nagda–Bagela jumps +7 spots (#13 → #6)</strong> once ₹440/sq ft no longer blocks UDA&apos;s 26,910 sq ft threshold.{" "}
+              <em>Iswal drops #4 → #8</em> (Over-Exploited Bargaon &amp; UDA hold).
+            </div>
+            <div className="bg-white/90 rounded-xl p-3 border border-aravalli-200">
+              <strong className="text-aravalli-800">Budget-Only Excluded Pocket Unlocked:</strong>{" "}
+              <strong>Chirwa Outer Valley (NH-58, ~16–19 km, ₹550/sq ft)</strong> was excluded solely because ₹1.15 Cr could not buy 26,910 sq ft. At ₹2.0–2.5+ Cr it becomes viable — <em>still requiring a written UDA TP letter, above Purohiton Ka Talab HFL, and a lined talai for OE Bargaon</em>.
+            </div>
+            <div className="bg-white/90 rounded-xl p-3 border border-veto-200">
+              <strong className="text-veto-700">What Unlimited Money STILL Cannot Buy:</strong>{" "}
+              <strong>Sajjangarh ESZ</strong> (Sept 2026 HC demolition orders even on pre-2017 pattas),{" "}
+              <strong>Fateh Sagar / Pichola / Badi / Madar Green Zone-1</strong>,{" "}
+              <strong>Section 42 SC/ST khatedari land</strong> (void ab initio), and toxic plumes (<strong>Debari, Madri, Sakroda, Umarda, Tidi</strong>) remain strictly off-limits.
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* Prominent Section 54 / Income-tax Act 2025 Section 82 LTCG Caution Banner */}
       <section className="rounded-xl bg-amber-50/90 border border-amber-300/80 p-4 sm:p-5 shadow-sm">
@@ -293,7 +376,12 @@ export default function OverviewTab({
             </span>
             {(
               [
-                { id: "top5", label: "Top-5 Picks (3 HV + 2 FF)" },
+                {
+                  id: "top5",
+                  label: buyerConfig.budgetUnlimited
+                    ? "Top-5 Non-Monetary Picks"
+                    : "Top-5 Picks (3 HV + 2 FF)",
+                },
                 { id: "all", label: `All ${VILLAGES.length} Verified` },
                 {
                   id: "hill-valley",
@@ -330,10 +418,14 @@ export default function OverviewTab({
               onChange={(e) => setSortBy(e.target.value as SortOption)}
               className="rounded-lg border border-sandstone-300 bg-white px-3 py-1.5 text-xs font-medium text-charcoal focus:outline-none focus:ring-2 focus:ring-aravalli-500"
             >
-              <option value="composite">Composite Score (High → Low)</option>
+              <option value="composite">
+                {buyerConfig.budgetUnlimited
+                  ? "Non-Monetary Score (High → Low)"
+                  : "Live Composite Score (High → Low)"}
+              </option>
               <option value="water">May–June Water Score (High → Low)</option>
               <option value="price-asc">Land Rate ₹/sq ft (Low → High)</option>
-              <option value="sqft-desc">Achievable Sq Ft @ ₹1.05 Cr</option>
+              <option value="sqft-desc">Achievable Plot Sq Ft</option>
               <option value="legal-desc">Legal & Title Clarity</option>
             </select>
           </div>
@@ -341,16 +433,22 @@ export default function OverviewTab({
 
         {/* Showcase Village Cards Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-5">
-          {filteredVillages.map((v) => {
+          {filteredVillages.map((item) => {
+            const v = item.village;
             const jBadge = formatJurisdictionBadge(v.jurisdictionType);
             const isHillValley = v.archetype === "hill-valley";
             const topRedFlag = v.keyRedFlags[0] ?? v.legalVerdict;
+            const liveArchetypeRank = item.liveArchetypeRank ?? v.archetypeRank;
+            const estLandLakhs =
+              item.estimatedLandCostLakhs ??
+              Number(((buyerConfig.targetSqft * v.rateSqftMid) / 100_000).toFixed(1));
+            const achievableSqft = item.achievableSqft ?? v.achievableSqftAt105L;
 
             return (
               <article
                 key={v.id}
                 className={`group rounded-2xl bg-white border transition-all duration-200 hover:shadow-elevated flex flex-col justify-between ${
-                  v.isTop5
+                  item.liveRank <= 5
                     ? "border-aravalli-200 ring-1 ring-aravalli-100/80"
                     : "border-sandstone-200"
                 }`}
@@ -362,13 +460,24 @@ export default function OverviewTab({
                       <div className="flex items-center gap-1.5 flex-wrap">
                         <span
                           className={`inline-flex items-center px-2 py-0.5 rounded-md text-[11px] font-bold tabular-nums ${
-                            v.overallRank <= 5
+                            item.liveRank <= 5
                               ? "bg-aravalli-600 text-white"
                               : "bg-sandstone-200 text-charcoal-700"
                           }`}
                         >
-                          #{v.overallRank} Overall
+                          #{item.liveRank} Overall
                         </span>
+                        {item.rankDelta !== 0 && (
+                          <span
+                            className={`inline-flex items-center px-1.5 py-0.5 rounded text-[10px] font-bold tabular-nums ${
+                              item.rankDelta > 0
+                                ? "bg-emerald-50 text-emerald-700 border border-emerald-200"
+                                : "bg-amber-50 text-amber-800 border border-amber-200"
+                            }`}
+                          >
+                            {item.rankDelta > 0 ? `↑+${item.rankDelta}` : `↓${item.rankDelta}`}
+                          </span>
+                        )}
                         <span
                           className={`inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[11px] font-medium ${
                             isHillValley
@@ -381,7 +490,7 @@ export default function OverviewTab({
                           ) : (
                             <Sprout className="w-3 h-3" />
                           )}
-                          {isHillValley ? "Hill-Valley" : "Fertile-Flat"} #{v.archetypeRank}
+                          {isHillValley ? "Hill-Valley" : "Fertile-Flat"} #{liveArchetypeRank}
                         </span>
                       </div>
                       <h3 className="font-serif text-lg font-semibold text-charcoal leading-snug pt-0.5">
@@ -395,10 +504,10 @@ export default function OverviewTab({
 
                     <div className="text-right shrink-0 bg-sandstone-50 border border-sandstone-200 rounded-xl px-3 py-2">
                       <div className="text-[10px] uppercase tracking-wider text-charcoal-500 font-medium">
-                        Score
+                        {buyerConfig.budgetUnlimited ? "Quality" : "Score"}
                       </div>
                       <div className="text-xl font-bold text-aravalli-700 tabular-nums leading-tight">
-                        {v.compositeScore.toFixed(1)}
+                        {item.liveScore.toFixed(1)}
                       </div>
                     </div>
                   </div>
@@ -422,15 +531,38 @@ export default function OverviewTab({
                       </div>
                     </div>
                     <div>
-                      <div className="text-[10px] uppercase tracking-wider text-charcoal-500">
-                        Achievable @ ₹1.05 Cr
-                      </div>
-                      <div className="text-sm font-bold text-aravalli-700 tabular-nums">
-                        {formatNumber(v.achievableSqftAt105L)} sq ft
-                      </div>
-                      <div className="text-[11px] text-charcoal-500 tabular-nums">
-                        {(v.achievableSqftAt105L / 43560).toFixed(2)} acres
-                      </div>
+                      {buyerConfig.budgetUnlimited ? (
+                        <>
+                          <div className="text-[10px] uppercase tracking-wider text-charcoal-500">
+                            Est. Land ({formatNumber(buyerConfig.targetSqft)} sf)
+                          </div>
+                          <div className="text-sm font-bold text-aravalli-700 tabular-nums">
+                            {estLandLakhs >= 100
+                              ? `₹${(estLandLakhs / 100).toFixed(2)} Cr`
+                              : formatLakhs(estLandLakhs, 1)}
+                          </div>
+                          <div className="text-[11px] text-charcoal-500 tabular-nums">
+                            {(buyerConfig.targetSqft / 43560).toFixed(2)} acres target
+                          </div>
+                        </>
+                      ) : (
+                        <>
+                          <div className="text-[10px] uppercase tracking-wider text-charcoal-500">
+                            Achievable @ ₹{(budgetCtx.targetLandLakhs / 100).toFixed(2)} Cr
+                          </div>
+                          <div
+                            className={`text-sm font-bold tabular-nums ${
+                              item.fitsTargetPlot ? "text-aravalli-700" : "text-amber-700"
+                            }`}
+                          >
+                            {formatNumber(achievableSqft)} sq ft
+                          </div>
+                          <div className="text-[11px] text-charcoal-500 tabular-nums">
+                            {(achievableSqft / 43560).toFixed(2)} acres{" "}
+                            {item.fitsTargetPlot ? "• Fits target" : "• Below target"}
+                          </div>
+                        </>
+                      )}
                     </div>
                     <div className="pt-1.5 border-t border-sandstone-200/70">
                       <div className="text-[10px] text-charcoal-500">

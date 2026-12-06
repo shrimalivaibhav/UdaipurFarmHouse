@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useMemo, useState } from "react";
+import React, { useEffect, useMemo, useState } from "react";
 import {
   ResponsiveContainer,
   BarChart,
@@ -27,9 +27,10 @@ import {
 } from "lucide-react";
 import {
   dataset,
-  DEFAULT_WEIGHTS,
+  BuyerConfig,
   SCORING_PRESETS,
   VILLAGES,
+  getEffectiveWeightsForConfig,
   rankVillagesByWeights,
   exportRankedVillagesToCsv,
   formatNumber,
@@ -37,30 +38,49 @@ import {
 import type { ScoringCriterionKey, ScoringWeights } from "@/types/farmhouse";
 
 interface ScoringMatrixTabProps {
+  buyerConfig: BuyerConfig;
   onViewOnMap: (villageId: string) => void;
 }
 
 const RADAR_COLORS = ["#1F6F5B", "#C26D3A", "#1E3A5F"];
 
 export default function ScoringMatrixTab({
+  buyerConfig,
   onViewOnMap,
 }: ScoringMatrixTabProps) {
-  const [weights, setWeights] = useState<ScoringWeights>({
-    ...DEFAULT_WEIGHTS,
-  });
-  const [activePresetId, setActivePresetId] = useState<string>("balanced");
+  const [weights, setWeights] = useState<ScoringWeights>(() =>
+    getEffectiveWeightsForConfig(buyerConfig)
+  );
+  const [activePresetId, setActivePresetId] = useState<string>(
+    buyerConfig.budgetUnlimited ? "non-monetary" : "balanced"
+  );
   const [compareIds, setCompareIds] = useState<string[]>([
     "delwara",
     "karanpur",
     "barapal",
   ]);
 
+  // Sync slider weights whenever user updates global Budget Mode or Airbnb parameter
+  useEffect(() => {
+    setWeights(getEffectiveWeightsForConfig(buyerConfig));
+    setActivePresetId(
+      buyerConfig.budgetUnlimited && buyerConfig.airbnbEnabled
+        ? "non-monetary"
+        : !buyerConfig.budgetUnlimited && buyerConfig.airbnbEnabled
+        ? "balanced"
+        : "custom"
+    );
+  }, [buyerConfig.budgetUnlimited, buyerConfig.airbnbEnabled, buyerConfig]);
+
   const rawWeightSum = useMemo(
     () => Object.values(weights).reduce((a, b) => a + b, 0),
     [weights]
   );
 
-  const ranked = useMemo(() => rankVillagesByWeights(weights), [weights]);
+  const ranked = useMemo(
+    () => rankVillagesByWeights(weights, buyerConfig),
+    [weights, buyerConfig]
+  );
 
   const top10ChartData = useMemo(
     () =>

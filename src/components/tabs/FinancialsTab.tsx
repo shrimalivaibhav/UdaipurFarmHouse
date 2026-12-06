@@ -23,6 +23,7 @@ import {
 import {
   dataset,
   VILLAGES,
+  BuyerConfig,
   formatInr,
   formatLakhs,
   formatCrores,
@@ -31,6 +32,7 @@ import {
 import type { Archetype } from "@/types/farmhouse";
 
 interface FinancialsTabProps {
+  buyerConfig: BuyerConfig;
   initialVillageId: string | null;
 }
 
@@ -58,7 +60,15 @@ interface AirbnbScenarioRow {
   net_monthly_avg_inr: number;
 }
 
+function cowsCountToHerdKey(cows: 0 | 5 | 8 | 10): HerdTierKey {
+  if (cows === 0) return "zeroCowsYears1To3";
+  if (cows === 5) return "lean5Cows";
+  if (cows === 8) return "balanced8Cows";
+  return "full10Cows";
+}
+
 export default function FinancialsTab({
+  buyerConfig,
   initialVillageId,
 }: FinancialsTabProps) {
   // --- Section A: Mewar Area-Unit Converter ---
@@ -66,17 +76,17 @@ export default function FinancialsTab({
     string,
     number
   >;
-  const [sqftArea, setSqftArea] = useState<number>(30000);
+  const [sqftArea, setSqftArea] = useState<number>(buyerConfig.targetSqft);
   const [unitRateSqft, setUnitRateSqft] = useState<number>(350);
   const [activeTehsil, setActiveTehsil] = useState<string>(
     dataset.mewarAreaUnits.tehsil_conventions[0]?.tehsil ?? "Girwa"
   );
 
-  // --- Section B: Interactive ₹1.50 Cr CAPEX Simulator ---
+  // --- Section B: Interactive CAPEX Simulator ---
   const [selectedPresetVillageId, setSelectedPresetVillageId] = useState<string>(
     initialVillageId ?? ""
   );
-  const [plotSqft, setPlotSqft] = useState<number>(30000);
+  const [plotSqft, setPlotSqft] = useState<number>(buyerConfig.targetSqft);
   const [landRateSqft, setLandRateSqft] = useState<number>(350);
   const [ownership, setOwnership] = useState<"sole_female" | "male_joint">(
     "sole_female"
@@ -88,7 +98,9 @@ export default function FinancialsTab({
   const [includeBarbedWire, setIncludeBarbedWire] = useState<boolean>(true);
   const [borewellDepthFt, setBorewellDepthFt] = useState<number>(450);
   const [solarTier, setSolarTier] = useState<SolarTier>("4kw-hybrid");
-  const [deferCowshedBiogas, setDeferCowshedBiogas] = useState<boolean>(true);
+  const [deferCowshedBiogas, setDeferCowshedBiogas] = useState<boolean>(
+    buyerConfig.cowsCount === 0
+  );
   const [caretakerSqft, setCaretakerSqft] = useState<number>(320);
   const [dedicatedTransformer, setDedicatedTransformer] =
     useState<boolean>(false);
@@ -99,12 +111,20 @@ export default function FinancialsTab({
 
   // --- Section C: Monthly Whole-Farm OPEX vs Airbnb Offset ---
   const [herdTierKey, setHerdTierKey] = useState<HerdTierKey>(
-    "zeroCowsYears1To3"
+    cowsCountToHerdKey(buyerConfig.cowsCount)
   );
   const [airbnbArchetype, setAirbnbArchetype] =
     useState<Archetype>("hill-valley");
   const [airbnbScenario, setAirbnbScenario] =
     useState<AirbnbScenarioKey>("Base");
+
+  // Sync plot size & cowshed phase when user updates global BuyerConfigBar
+  useEffect(() => {
+    setPlotSqft(buyerConfig.targetSqft);
+    setSqftArea(buyerConfig.targetSqft);
+    setDeferCowshedBiogas(buyerConfig.cowsCount === 0);
+    setHerdTierKey(cowsCountToHerdKey(buyerConfig.cowsCount));
+  }, [buyerConfig.targetSqft, buyerConfig.cowsCount]);
 
   // Sync if user jumped here from a village card or map drawer
   useEffect(() => {
@@ -291,7 +311,7 @@ export default function FinancialsTab({
       contingencyLakhs;
 
     const totalAllInLakhs = landCostLakhs + totalSetupLakhs;
-    const headroomLakhs = 150 - totalAllInLakhs;
+    const headroomLakhs = buyerConfig.totalBudgetLakhs - totalAllInLakhs;
 
     const breakdownItems = [
       {
@@ -364,6 +384,7 @@ export default function FinancialsTab({
     deferCowshedBiogas,
     solarTier,
     caretakerSqft,
+    buyerConfig.totalBudgetLakhs,
   ]);
 
   // --- Section C Calculations ---
@@ -397,12 +418,16 @@ export default function FinancialsTab({
     activeAirbnbScenarios.find((s) => s.scenario === airbnbScenario) ??
     activeAirbnbScenarios[1];
 
+  const effectiveAirbnbMonthlyInr = buyerConfig.airbnbEnabled
+    ? activeAirbnb.net_monthly_avg_inr
+    : 0;
+
   const offsetPct =
     activeOpexTier.totalMonthlyInr > 0
-      ? (activeAirbnb.net_monthly_avg_inr / activeOpexTier.totalMonthlyInr) * 100
+      ? (effectiveAirbnbMonthlyInr / activeOpexTier.totalMonthlyInr) * 100
       : 0;
   const netMonthlyBalance =
-    activeAirbnb.net_monthly_avg_inr - activeOpexTier.totalMonthlyInr;
+    effectiveAirbnbMonthlyInr - activeOpexTier.totalMonthlyInr;
 
   const opexVsAirbnbChart = useMemo(() => {
     const keys: HerdTierKey[] = [
@@ -416,10 +441,10 @@ export default function FinancialsTab({
       return {
         tier: tier.cows === 0 ? "0 Cows (Yrs 1–3)" : `${tier.cows} Cows`,
         opex: tier.totalMonthlyInr,
-        airbnbNet: activeAirbnb.net_monthly_avg_inr,
+        airbnbNet: effectiveAirbnbMonthlyInr,
       };
     });
-  }, [opexTiers, activeAirbnb]);
+  }, [opexTiers, effectiveAirbnbMonthlyInr]);
 
   const phase12 = dataset.setupCostingAndCapex.phase1And2Roadmap as {
     separation_note: string;
@@ -438,13 +463,17 @@ export default function FinancialsTab({
       (t) => t.tehsil === activeTehsil
     ) ?? dataset.mewarAreaUnits.tehsil_conventions[0];
 
-  const budgetPctUsed = Math.min(100, (capex.totalAllInLakhs / 150) * 100);
-  const budgetStatus =
-    capex.totalAllInLakhs <= 148
-      ? "safe"
-      : capex.totalAllInLakhs <= 150
-      ? "tight"
-      : "over";
+  const budgetCapLakhs = buyerConfig.totalBudgetLakhs;
+  const budgetPctUsed = buyerConfig.budgetUnlimited
+    ? 100
+    : Math.min(100, (capex.totalAllInLakhs / budgetCapLakhs) * 100);
+  const budgetStatus = buyerConfig.budgetUnlimited
+    ? "safe"
+    : capex.totalAllInLakhs <= budgetCapLakhs * 0.985
+    ? "safe"
+    : capex.totalAllInLakhs <= budgetCapLakhs
+    ? "tight"
+    : "over";
 
   return (
     <div className="space-y-8">
@@ -704,13 +733,19 @@ export default function FinancialsTab({
               <div className="text-2xl sm:text-3xl font-bold text-charcoal tabular-nums">
                 {formatCrores(capex.totalAllInLakhs * 100000, 2)}{" "}
                 <span className="text-sm font-medium text-charcoal-500">
-                  / ₹1.50 Cr Cap ({formatLakhs(capex.landCostLakhs, 1)} land +{" "}
-                  {formatLakhs(capex.totalSetupLakhs, 2)} setup)
+                  {buyerConfig.budgetUnlimited
+                    ? `(${formatLakhs(capex.landCostLakhs, 1)} land + ${formatLakhs(capex.totalSetupLakhs, 2)} setup)`
+                    : `/ ₹${(budgetCapLakhs / 100).toFixed(2)} Cr Cap (${formatLakhs(capex.landCostLakhs, 1)} land + ${formatLakhs(capex.totalSetupLakhs, 2)} setup)`}
                 </span>
               </div>
             </div>
             <div className="text-right tabular-nums">
-              {capex.headroomLakhs >= 0 ? (
+              {buyerConfig.budgetUnlimited ? (
+                <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-aravalli-600 text-white text-xs font-semibold">
+                  <CheckCircle2 className="w-3.5 h-3.5" />
+                  Unconstrained Budget Mode
+                </span>
+              ) : capex.headroomLakhs >= 0 ? (
                 <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-aravalli-600 text-white text-xs font-semibold">
                   <CheckCircle2 className="w-3.5 h-3.5" />
                   {formatLakhs(capex.headroomLakhs, 2)} Under Budget
@@ -1248,11 +1283,12 @@ export default function FinancialsTab({
               Net Monthly Airbnb Income
             </div>
             <div className="text-xl sm:text-2xl font-bold text-aravalli-700 mt-1">
-              {formatInr(activeAirbnb.net_monthly_avg_inr)}/mo
+              {formatInr(effectiveAirbnbMonthlyInr)}/mo
             </div>
             <div className="text-[11px] text-aravalli-800 mt-0.5">
-              {activeAirbnb.blended_occupancy_pct}% occ •{" "}
-              {formatInr(activeAirbnb.blended_adr_inr)} ADR
+              {buyerConfig.airbnbEnabled
+                ? `${activeAirbnb.blended_occupancy_pct}% occ • ${formatInr(activeAirbnb.blended_adr_inr)} ADR`
+                : "Private Residence Only (Airbnb disabled in top bar)"}
             </div>
           </div>
 

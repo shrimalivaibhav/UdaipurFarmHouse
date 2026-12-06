@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useMemo, useState } from "react";
+import React, { useEffect, useMemo, useState } from "react";
 import {
   ResponsiveContainer,
   BarChart,
@@ -20,8 +20,12 @@ import {
   Layers,
   Info,
 } from "lucide-react";
-import { dataset, formatNumber } from "@/lib/dataset";
+import { dataset, BuyerConfig, formatNumber } from "@/lib/dataset";
 import type { LayoutZone } from "@/types/farmhouse";
+
+interface LayoutWaterTabProps {
+  buyerConfig: BuyerConfig;
+}
 
 type PhaseFilter = "all" | "phase0" | "phase1" | "phase2";
 type WindOverlay = "both" | "summer" | "winter" | "none";
@@ -93,7 +97,7 @@ function zoneMatchesPhase(zone: LayoutZone, filter: PhaseFilter): boolean {
   return true;
 }
 
-export default function LayoutWaterTab() {
+export default function LayoutWaterTab({ buyerConfig }: LayoutWaterTabProps) {
   const layout = dataset.masterSiteLayout30k.layout;
   const zones = layout.zones;
   const gates = layout.gates as {
@@ -127,13 +131,20 @@ export default function LayoutWaterTab() {
 
   // --- Section B: Interactive May–June Summer Water Budget ---
   // Strictly synced with hydrogeologyAndWaterBudget.summerWaterBudget.interactive_formulas
-  const [cows, setCows] = useState<number>(0); // Default 0 cows for Years 1–3!
-  const [occupancy, setOccupancy] = useState<number>(11); // 5 family + 2 caretakers + 4 Airbnb guests = 11 total
+  const [cows, setCows] = useState<number>(buyerConfig.cowsCount);
+  const [occupancy, setOccupancy] = useState<number>(
+    buyerConfig.airbnbEnabled ? 11 : 7
+  ); // 5 family + 2 caretakers (+ 4 Airbnb guests when Airbnb is On)
   const [farmSqft, setFarmSqft] = useState<number>(12500);
   const [lawnSqft, setLawnSqft] = useState<number>(2000);
   const [poolSqft, setPoolSqft] = useState<number>(375);
   const [usePoolCover, setUsePoolCover] = useState<boolean>(true);
   const [useGreywater, setUseGreywater] = useState<boolean>(true);
+
+  useEffect(() => {
+    setCows(buyerConfig.cowsCount);
+    setOccupancy(buyerConfig.airbnbEnabled ? 11 : 7);
+  }, [buyerConfig.cowsCount, buyerConfig.airbnbEnabled]);
 
   const waterModel = useMemo(() => {
     // Keep exact canonical weighting: 2 caretakers @ 100L, up to 5 family @ 135L, remaining Airbnb guests @ 175L

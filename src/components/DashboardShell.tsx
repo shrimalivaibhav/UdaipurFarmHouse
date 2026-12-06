@@ -14,7 +14,13 @@ import {
   AlertTriangle,
   FileText,
 } from "lucide-react";
-import { dataset } from "@/lib/dataset";
+import {
+  dataset,
+  BuyerConfig,
+  DEFAULT_BUYER_CONFIG,
+  formatNumber,
+} from "@/lib/dataset";
+import BuyerConfigBar from "@/components/BuyerConfigBar";
 import OverviewTab from "@/components/tabs/OverviewTab";
 import CorridorMapTab from "@/components/tabs/CorridorMapTab";
 import ScoringMatrixTab from "@/components/tabs/ScoringMatrixTab";
@@ -96,6 +102,9 @@ export default function DashboardShell({
   reportLastModified,
 }: DashboardShellProps) {
   const [activeTab, setActiveTab] = useState<TabId>("overview");
+  const [buyerConfig, setBuyerConfig] = useState<BuyerConfig>({
+    ...DEFAULT_BUYER_CONFIG,
+  });
   const [selectedMapVillageId, setSelectedMapVillageId] = useState<
     string | null
   >(null);
@@ -169,9 +178,12 @@ export default function DashboardShell({
                   </span>
                 </div>
                 <p className="text-xs text-charcoal-500 truncate">
-                  Mewar Land Selection • ₹{dataset.metadata.buyerProfile.totalBudgetLakhs}L All-In Framework •{" "}
-                  {dataset.metadata.radiusTargetKm.min}–{dataset.metadata.radiusTargetKm.max} km Radius •{" "}
-                  {dataset.metadata.rosterSummary.totalVillages} Verified Villages
+                  Mewar Land Selection •{" "}
+                  {buyerConfig.budgetUnlimited
+                    ? "Non-Monetary Mode (No Budget Cap)"
+                    : `₹${(buyerConfig.totalBudgetLakhs / 100).toFixed(2)} Cr All-In`}{" "}
+                  • {formatNumber(buyerConfig.targetSqft)} sq ft •{" "}
+                  {buyerConfig.airbnbEnabled ? "Airbnb Wing" : "Private Only"}
                 </p>
               </div>
             </div>
@@ -239,10 +251,15 @@ export default function DashboardShell({
         </div>
       </header>
 
+      {/* Global Buyer Configuration Bar (Optional Budget, Plot Sq Ft, Airbnb, Cowshed) */}
+      <BuyerConfigBar config={buyerConfig} onChange={setBuyerConfig} />
+
       {/* Main Active Tab View */}
       <main className="flex-1 max-w-[1440px] w-full mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8">
         {activeTab === "overview" && (
           <OverviewTab
+            buyerConfig={buyerConfig}
+            onUpdateConfig={setBuyerConfig}
             onViewOnMap={handleViewOnMap}
             onLoadInCapex={handleLoadInCapex}
             onNavigateTab={switchTab}
@@ -250,18 +267,27 @@ export default function DashboardShell({
         )}
         {activeTab === "map" && (
           <CorridorMapTab
+            buyerConfig={buyerConfig}
             initialSelectedVillageId={selectedMapVillageId}
             onSelectVillage={setSelectedMapVillageId}
             onLoadInCapex={handleLoadInCapex}
           />
         )}
         {activeTab === "scoring" && (
-          <ScoringMatrixTab onViewOnMap={handleViewOnMap} />
+          <ScoringMatrixTab
+            buyerConfig={buyerConfig}
+            onViewOnMap={handleViewOnMap}
+          />
         )}
         {activeTab === "financials" && (
-          <FinancialsTab initialVillageId={selectedCapexVillageId} />
+          <FinancialsTab
+            buyerConfig={buyerConfig}
+            initialVillageId={selectedCapexVillageId}
+          />
         )}
-        {activeTab === "layout-water" && <LayoutWaterTab />}
+        {activeTab === "layout-water" && (
+          <LayoutWaterTab buyerConfig={buyerConfig} />
+        )}
         {activeTab === "explorer" && (
           <RiskExplorerTab onViewOnMap={handleViewOnMap} />
         )}

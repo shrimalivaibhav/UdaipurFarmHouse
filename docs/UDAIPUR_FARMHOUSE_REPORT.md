@@ -53,6 +53,25 @@ Every village is scored on a `0–100` scale across six weighted dimensions (wei
 | **Airbnb & Aravalli Scenic Appeal** | **10%** | Hill-valley backdrop, boutique homestay demand halo, ADR & occupancy upside. |
 | **Organic Soil & Farming Depth** | **8%** | Alluvial/loamy soil depth, drainage, and pollution-free micro-environment for vegetables, orchard & future dairy. |
 
+### 1.4 Money-No-Object Analysis: Best Areas on Pure Non-Monetary Factors (`Budget Weight = 0%`)
+
+If you already have the capital required and evaluate Udaipur strictly on **non-monetary fundamentals** — renormalizing the five physical/legal pillars to **`36% Water Security / 27% Legal & Title Clarity / 15% Full-Time Livability / 12% Aravalli Scenic & Airbnb / 10% Soil & Farming`** (`Budget Value = 0%`) — the rankings shift in three crucial ways:
+
+| Non-Monetary Rank | Budget-Capped Rank (`₹1.50 Cr`) | Shift | Village (Archetype) | Non-Monetary Score | Indicative Rate (₹/sqft) | Why It Wins (or Shifts) Without a Budget Constraint |
+|---:|---:|---:|---|---:|---:|---|
+| **#1** | #1 | `±0` | **Delwara** *(Hill-Valley #1)* | **84.1** | ₹380 | Undisputed #1 even with unlimited money: Critical Khamnor water (`77/80`), clean Gram Panchayat Rural Rules 2026 (`88`), 4-lane NH-58 (`84`), RAAS Devigarh Aravalli aesthetics (`94`), and fertile valley loam (`84`). |
+| **#2** | #2 | `±0` | **Karanpur** *(Fertile-Flat #1)* | **78.3** | ₹230 | Still #1 Fertile-Flat water (`79/83`, Vallabhnagar Dam) & deep alluvial soil (`94`), clean Gram Panchayat titles, 10–15 min to Dabok Airport *(pending evening RWY 26 jet-noise test)*. |
+| **#3** | #7 | **`↑ +4`** | **Alsigarh** *(Hill-Valley #2)* | **77.0** | ₹420 | **Biggest Top-5 Winner:** Tied #1 Hill-Valley water (`79/82` Critical), iconic green Aravalli valley (`92`), removed from UDA in Oct 2026 (clean GP); previously held back solely by `₹420/sq ft` squeezing plot size. |
+| **#4** | #3 | `-1` | **Barapal** *(Hill-Valley #3)* | **77.0** | ₹350 | Retains Top-3 Hill-Valley spot: Critical Girwa_Rural water (`72/76`), GP Rural Rules 2026, and faster 4-lane NH-48 / Geetanjali Hospital access than Alsigarh *(strict Sec 42 title filter)*. |
+| **#5** | #5 | `±0` | **Kurabad** *(Fertile-Flat #2)* | **76.3** | ₹215 | Retains #2 Fertile-Flat: clean Critical Kurawar water (`73/78`), active GP (`86`), zero airport/industrial exposure. |
+| **#6** | #13 | **`↑ +7`** | **Nagda (Bagela Lake Valley)** *(Hill-Valley #4)* | **76.2** | ₹440 | **Largest Overall Jump (+7):** With ₹1.50 Cr removed, buyers can clear UDA's `26,910 sq ft` minimum inside the ~1.5 km Bagela seepage lens (`78/82` water) while staying >300 m outside ASI Sas-Bahu & above Bagela HFL. |
+| **#7** | #6 | `-1` | **Bhatewar** *(Fertile-Flat #3)* | **75.9** | ₹250 | 4-lane NH-27 speed + Critical Bhindar soil/water (`71/77`) + clean GP. |
+| **#8** | #4 | **`↓ -4`** | **Iswal** *(Hill-Valley #5)* | **75.5** | ₹370 | Was a Top-3 *budget sweet-spot* pick; purely on non-monetary water + legal clarity, Over-Exploited Bargaon (`66/73`) and UDA 70-village transitional hold trail Alsigarh & Barapal. |
+
+*Also note two boundary insights when money is no object:*
+- **Budget-Only Excluded Pocket Unlocked:** **Chirwa Outer Valley** (NH-58, `~16–19 km`, `₹550/sq ft`) was excluded solely because ₹1.15 Cr could not purchase UDA's `26,910 sq ft` single-farmhouse threshold. At a **₹2.0–2.5+ Cr** budget, Chirwa Outer becomes viable — *provided* you still obtain a written UDA TP zone letter, build above Purohiton Ka Talab HFL, and construct a lined *talai* for Over-Exploited Bargaon.
+- **What Unlimited Money STILL Cannot Override:** No amount of money makes **Sajjangarh ESZ** (Sept 2026 High Court demolition orders even on pre-2017 pattas), **Fateh Sagar / Pichola / Badi / Madar Green Zone-1** (July 2026 *Vikas Modi* HC ruling), **Section 42 SC/ST khatedari transfers** (void ab initio), or toxic industrial/mining groundwater belts (**Debari–Bichhri, Madri–Kaladwas, Ayad–Udaisagar, Sakroda, Umarda–Jhamarkotra fluorosis, Tidi/Zawar heavy metals**) safe or legal.
+
 ---
 
 ## 2. UDA Master Plan 2031, 2025–2026 Legal Overhaul, ESZ/AAI & Section 54/82 Tax Framework
