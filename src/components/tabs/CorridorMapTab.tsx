@@ -14,6 +14,8 @@ import {
   Eye,
   EyeOff,
   Compass,
+  TrendingUp,
+  GraduationCap,
 } from "lucide-react";
 import {
   dataset,
@@ -54,6 +56,8 @@ interface CorridorMapTabProps {
 
 const COLOR_MODES: { id: MapColorMode; label: string }[] = [
   { id: "composite", label: "Composite Score" },
+  { id: "resale", label: "Resalability" },
+  { id: "schools", label: "School Nearness" },
   { id: "water", label: "May–June Water" },
   { id: "price", label: "Price (₹/sq ft)" },
   { id: "archetype", label: "Archetype" },
@@ -127,6 +131,20 @@ export default function CorridorMapTab({
           { color: "#2A8A72", label: "76–79.9 Strong" },
           { color: "#C26D3A", label: "72–75.9 Conditional" },
           { color: "#78716C", label: "<72 Niche" },
+        ];
+      case "resale":
+        return [
+          { color: "#15803D", label: "≥82 Fast Exit (3–6 mo)" },
+          { color: "#1F6F5B", label: "75–81 Solid (4–10 mo)" },
+          { color: "#D97706", label: "65–74 Moderate (6–15 mo)" },
+          { color: "#B91C1C", label: "<65 Thin / Slow Exit" },
+        ];
+      case "schools":
+        return [
+          { color: "#0369A1", label: "≥85 Hub Access (14–23 min)" },
+          { color: "#0284C7", label: "65–84 Highway Access" },
+          { color: "#D97706", label: "45–64 Single-Corridor" },
+          { color: "#B91C1C", label: "<45 Long Commute" },
         ];
       case "water":
         return [
@@ -592,6 +610,93 @@ export default function CorridorMapTab({
                     </span>{" "}
                     ({formatInr(selectedVillage.airbnbBaseAnnualNetInr)}/yr)
                   </div>
+                </div>
+              </div>
+
+              {/* Resalability & Future Exit Liquidity */}
+              <div className="space-y-1.5 pt-2 border-t border-sandstone-100">
+                <div className="flex items-center justify-between gap-2">
+                  <span className="flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-wider text-charcoal-500">
+                    <TrendingUp className="w-3.5 h-3.5 text-emerald-700" />
+                    Resalability &amp; Exit Liquidity
+                  </span>
+                  <span className="px-2 py-0.5 rounded bg-emerald-50 border border-emerald-200 text-emerald-800 text-[11px] font-bold tabular-nums">
+                    #{selectedVillage.resaleProfile.resaleRank} •{" "}
+                    {selectedVillage.resaleProfile.resaleScore}/100 (
+                    {selectedVillage.resaleProfile.estimatedExitMonths})
+                  </span>
+                </div>
+                <div className="grid grid-cols-2 gap-1.5 text-[11px] tabular-nums">
+                  <div className="p-2 rounded-lg bg-emerald-50/50 border border-emerald-200/70">
+                    <div className="text-[10px] text-emerald-800">Buyer Pool / Highway</div>
+                    <div className="font-semibold text-charcoal">
+                      {selectedVillage.resaleProfile.subScores.buyerPoolDepth} /{" "}
+                      {selectedVillage.resaleProfile.subScores.highwayVisibility}
+                    </div>
+                  </div>
+                  <div className="p-2 rounded-lg bg-sandstone-50 border border-sandstone-200">
+                    <div className="text-[10px] text-charcoal-500">Title Clean / Ticket Flex</div>
+                    <div className="font-semibold text-charcoal">
+                      {selectedVillage.resaleProfile.subScores.titleTransferability} /{" "}
+                      {selectedVillage.resaleProfile.subScores.ticketFlexibility}
+                    </div>
+                  </div>
+                </div>
+                <div className="text-[11px] text-charcoal-600 leading-relaxed space-y-0.5">
+                  <div>
+                    <strong className="text-charcoal">Buyer Pool:</strong>{" "}
+                    {selectedVillage.resaleProfile.primaryBuyerPool}
+                  </div>
+                  <div>
+                    <strong className="text-charcoal">Exit Note:</strong>{" "}
+                    {selectedVillage.resaleProfile.exitFrictionNote}
+                  </div>
+                </div>
+              </div>
+
+              {/* Udaipur School Availability & Nearness */}
+              <div className="space-y-1.5 pt-2 border-t border-sandstone-100">
+                <div className="flex items-center justify-between gap-2">
+                  <span className="flex items-center gap-1.5 text-[11px] font-semibold uppercase tracking-wider text-charcoal-500">
+                    <GraduationCap className="w-3.5 h-3.5 text-sky-700" />
+                    Udaipur School Nearness
+                  </span>
+                  <span className="px-2 py-0.5 rounded bg-sky-50 border border-sky-200 text-sky-800 text-[11px] font-bold tabular-nums">
+                    #{selectedVillage.schoolProfile.schoolRank} •{" "}
+                    {selectedVillage.schoolProfile.schoolScore}/100
+                  </span>
+                </div>
+                <div className="grid grid-cols-2 gap-1.5 text-[11px] tabular-nums">
+                  <div className="p-2 rounded-lg bg-sky-50/60 border border-sky-200/70">
+                    <div className="text-[10px] text-sky-800">Nearest Top CBSE</div>
+                    <div className="font-semibold text-charcoal">
+                      ~{selectedVillage.schoolProfile.nearestSchoolDriveMin} min (
+                      {selectedVillage.schoolProfile.nearestSchoolRoadKm} km)
+                    </div>
+                  </div>
+                  <div className="p-2 rounded-lg bg-sandstone-50 border border-sandstone-200">
+                    <div className="text-[10px] text-charcoal-500">Top Schools ≤35m / ≤40m</div>
+                    <div className="font-semibold text-charcoal">
+                      {selectedVillage.schoolProfile.schoolsWithin35MinCount} /{" "}
+                      {selectedVillage.schoolProfile.schoolsWithin40MinCount} •{" "}
+                      {selectedVillage.schoolProfile.schoolBusCoverage}
+                    </div>
+                  </div>
+                </div>
+                <ul className="space-y-0.5 text-[11px] text-charcoal-600 tabular-nums">
+                  {selectedVillage.schoolProfile.nearestSchoolsList.map((sc) => (
+                    <li key={sc.name} className="flex items-center justify-between gap-2">
+                      <span className="truncate font-medium text-charcoal">
+                        {sc.name}
+                      </span>
+                      <span className="shrink-0 text-sky-800 font-semibold">
+                        ~{sc.driveMin}m ({sc.roadKm} km)
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+                <div className="text-[11px] text-charcoal-500 leading-relaxed">
+                  {selectedVillage.schoolProfile.commuteNote}
                 </div>
               </div>
 

@@ -19,6 +19,8 @@ import type { ExclusionZone, Village } from "@/types/farmhouse";
 
 export type MapColorMode =
   | "composite"
+  | "resale"
+  | "schools"
   | "water"
   | "price"
   | "archetype"
@@ -47,6 +49,16 @@ export function getVillagePinColor(
       if (v.compositeScore >= 76) return "#2A8A72";
       if (v.compositeScore >= 72) return "#C26D3A";
       return "#78716C";
+    case "resale":
+      if (v.resaleProfile.resaleScore >= 82) return "#15803D";
+      if (v.resaleProfile.resaleScore >= 75) return "#1F6F5B";
+      if (v.resaleProfile.resaleScore >= 65) return "#D97706";
+      return "#B91C1C";
+    case "schools":
+      if (v.schoolProfile.schoolScore >= 85) return "#0369A1";
+      if (v.schoolProfile.schoolScore >= 65) return "#0284C7";
+      if (v.schoolProfile.schoolScore >= 45) return "#D97706";
+      return "#B91C1C";
     case "water":
       if (v.mayJuneStressScore >= 75) return "#0369A1";
       if (v.mayJuneStressScore >= 68) return "#0284C7";
@@ -407,6 +419,10 @@ export default function CorridorLeafletMap({
                 <div className="text-[11px] text-charcoal-600 tabular-nums">
                   Score {v.compositeScore} • ₹{v.rateSqftMid}/sq ft • Water{" "}
                   {v.mayJuneStressScore}/{v.twelveMonthWaterScore}
+                </div>
+                <div className="text-[10px] text-charcoal-500 tabular-nums">
+                  Resale {v.resaleProfile.resaleScore} ({v.resaleProfile.estimatedExitMonths}) • Schools{" "}
+                  {v.schoolProfile.schoolScore} (~{v.schoolProfile.nearestSchoolDriveMin}m)
                 </div>
               </div>
             </Tooltip>

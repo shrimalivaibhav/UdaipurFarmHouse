@@ -8,11 +8,69 @@ export type ScoringCriterionKey =
   | "waterSecurity"
   | "legalClarity"
   | "budgetValue"
+  | "resaleLiquidity"
+  | "schoolAccess"
   | "livabilityConnectivity"
   | "airbnbScenicAppeal"
   | "soilFarmingSuitability";
 
 export type ScoringWeights = Record<ScoringCriterionKey, number>;
+
+export interface ResaleProfile {
+  resaleScore: number;
+  resaleRank: number;
+  liquidityTier: string;
+  estimatedExitMonths: string;
+  primaryBuyerPool: string;
+  exitFrictionNote: string;
+  subScores: {
+    buyerPoolDepth: number;
+    highwayVisibility: number;
+    titleTransferability: number;
+    ticketFlexibility: number;
+  };
+}
+
+export interface NearestSchoolEntry {
+  name: string;
+  board: string;
+  location: string;
+  roadKm: number;
+  driveMin: number;
+}
+
+export interface SchoolProfile {
+  schoolScore: number;
+  schoolRank: number;
+  availabilityTier: string;
+  nearestSchoolName: string;
+  nearestSchoolBoard: string;
+  nearestSchoolLocation: string;
+  nearestSchoolRoadKm: number;
+  nearestSchoolDriveMin: number;
+  schoolsWithin25MinCount: number;
+  schoolsWithin35MinCount: number;
+  schoolsWithin40MinCount: number;
+  schoolBusCoverage: string;
+  commuteNote: string;
+  localRuralOptions: string;
+  subScores: {
+    nearestProximity: number;
+    availabilityDepth: number;
+    busCorridorFeasibility: number;
+  };
+  nearestSchoolsList: NearestSchoolEntry[];
+}
+
+export interface UdaipurSchoolDirectoryItem {
+  id: string;
+  name: string;
+  board: string;
+  location: string;
+  sector: string;
+  lat: number;
+  lng: number;
+}
 
 export interface RateBand {
   low: number;
@@ -93,6 +151,8 @@ export interface Village {
   airbnbBaseAnnualNetInr: number;
   airbnbBaseMonthlyNetInr: number;
   scores: ScoringWeights;
+  resaleProfile: ResaleProfile;
+  schoolProfile: SchoolProfile;
   compositeScore: number;
   overallRank: number;
   archetypeRank: number;
@@ -207,6 +267,7 @@ export interface UdaipurFarmhouseDataset {
     };
     honestyDisclaimer: string;
   };
+  udaipurSchoolsDirectory: UdaipurSchoolDirectoryItem[];
   scoringConfig: {
     defaultWeights: ScoringWeights;
     criteria: {
@@ -220,6 +281,8 @@ export interface UdaipurFarmhouseDataset {
     overallTop5: string[];
     hillValleyTop3: string[];
     fertileFlatTop2: string[];
+    resaleTop5?: string[];
+    schoolTop5?: string[];
   };
   villages: Village[];
   exclusionZones: ExclusionZone[];

@@ -15,6 +15,8 @@ import {
   CheckCircle2,
   Filter,
   Sparkles,
+  TrendingUp,
+  GraduationCap,
 } from "lucide-react";
 import {
   dataset,
@@ -33,6 +35,8 @@ import type { TabId } from "@/components/DashboardShell";
 type ArchetypeFilter = "top5" | "all" | "hill-valley" | "fertile-flat";
 type SortOption =
   | "composite"
+  | "resale-desc"
+  | "schools-desc"
   | "water"
   | "price-asc"
   | "sqft-desc"
@@ -87,6 +91,16 @@ export default function OverviewTab({
 
     list = [...list].sort((a, b) => {
       switch (sortBy) {
+        case "resale-desc":
+          return (
+            b.village.resaleProfile.resaleScore -
+            a.village.resaleProfile.resaleScore
+          );
+        case "schools-desc":
+          return (
+            b.village.schoolProfile.schoolScore -
+            a.village.schoolProfile.schoolScore
+          );
         case "water":
           return b.village.mayJuneStressScore - a.village.mayJuneStressScore;
         case "price-asc":
@@ -306,16 +320,15 @@ export default function OverviewTab({
               </h3>
             </div>
             <span className="px-2.5 py-0.5 rounded-full bg-white border border-aravalli-200 text-[11px] font-semibold text-aravalli-800 tabular-nums">
-              Weights: Water {evaluated.weights.waterSecurity}% • Legal {evaluated.weights.legalClarity}% • Livability {evaluated.weights.livabilityConnectivity}% • Scenic {evaluated.weights.airbnbScenicAppeal}% • Soil {evaluated.weights.soilFarmingSuitability}%
+              Weights: Water {evaluated.weights.waterSecurity}% • Legal {evaluated.weights.legalClarity}% • Resale {evaluated.weights.resaleLiquidity}% • Schools {evaluated.weights.schoolAccess}% • Livability {evaluated.weights.livabilityConnectivity}% • Scenic {evaluated.weights.airbnbScenicAppeal}% • Soil {evaluated.weights.soilFarmingSuitability}%
             </span>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs text-aravalli-950 leading-relaxed">
             <div className="bg-white/90 rounded-xl p-3 border border-aravalli-200">
               <strong className="text-aravalli-800">Biggest Winners Without a Budget Cap:</strong>{" "}
-              <strong>Delwara (#1)</strong> and <strong>Karanpur (#2)</strong> stay on top.{" "}
-              <strong>Alsigarh surges +4 spots (#7 → #3)</strong> on 79/82 Critical water + Aravalli scenery + GP status, and{" "}
-              <strong>Nagda–Bagela jumps +7 spots (#13 → #6)</strong> once ₹440/sq ft no longer blocks UDA&apos;s 26,910 sq ft threshold.{" "}
-              <em>Iswal drops #4 → #8</em> (Over-Exploited Bargaon &amp; UDA hold).
+              <strong>Delwara (#1)</strong> and <strong>Iswal (#2)</strong> stay on top.{" "}
+              <strong>Nagda–Bagela surges +7 spots (#10 → #3)</strong> on 91 School Access + Bagela Lake views once ₹440/sq ft no longer blocks UDA&apos;s 26,910 sq ft threshold;{" "}
+              <strong>Kailashpuri jumps +7 (#14 → #7)</strong> and <strong>Kaya jumps +5 (#15 → #10)</strong>.
             </div>
             <div className="bg-white/90 rounded-xl p-3 border border-aravalli-200">
               <strong className="text-aravalli-800">Budget-Only Excluded Pocket Unlocked:</strong>{" "}
@@ -380,7 +393,7 @@ export default function OverviewTab({
                   id: "top5",
                   label: buyerConfig.budgetUnlimited
                     ? "Top-5 Non-Monetary Picks"
-                    : "Top-5 Picks (3 HV + 2 FF)",
+                    : "Top-5 Overall Picks",
                 },
                 { id: "all", label: `All ${VILLAGES.length} Verified` },
                 {
@@ -421,12 +434,14 @@ export default function OverviewTab({
               <option value="composite">
                 {buyerConfig.budgetUnlimited
                   ? "Non-Monetary Score (High → Low)"
-                  : "Live Composite Score (High → Low)"}
+                  : "Live 8-Factor Score (High → Low)"}
               </option>
+              <option value="resale-desc">Resalability &amp; Exit Liquidity (High → Low)</option>
+              <option value="schools-desc">Udaipur School Nearness (High → Low)</option>
               <option value="water">May–June Water Score (High → Low)</option>
               <option value="price-asc">Land Rate ₹/sq ft (Low → High)</option>
               <option value="sqft-desc">Achievable Plot Sq Ft</option>
-              <option value="legal-desc">Legal & Title Clarity</option>
+              <option value="legal-desc">Legal &amp; Title Clarity</option>
             </select>
           </div>
         </div>
@@ -627,6 +642,14 @@ export default function OverviewTab({
                       >
                         <ShieldCheck className="w-3 h-3" />
                         {jBadge.label}
+                      </span>
+                      <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[11px] font-semibold bg-emerald-50 text-emerald-800 border border-emerald-200 tabular-nums">
+                        <TrendingUp className="w-3 h-3" />
+                        Resale {v.resaleProfile.resaleScore} ({v.resaleProfile.estimatedExitMonths})
+                      </span>
+                      <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[11px] font-semibold bg-sky-50 text-sky-800 border border-sky-200 tabular-nums">
+                        <GraduationCap className="w-3 h-3" />
+                        Schools {v.schoolProfile.schoolScore} (~{v.schoolProfile.nearestSchoolDriveMin}m)
                       </span>
                       <span className="inline-flex items-center px-2 py-0.5 rounded-md text-[11px] font-medium bg-sandstone-100 text-charcoal-700 tabular-nums">
                         Airbnb Base: {formatInr(v.airbnbBaseMonthlyNetInr)}/mo

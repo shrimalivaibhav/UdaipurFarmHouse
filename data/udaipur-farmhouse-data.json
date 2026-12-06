@@ -1,7 +1,7 @@
 {
   "metadata": {
     "projectTitle": "Udaipur Farmhouse Land Selection — Investment, Hydrogeology & Due-Diligence Dataset",
-    "version": "1.0.0-locked",
+    "version": "1.2.0-locked",
     "generatedDate": "2026-12-06",
     "currency": "INR",
     "cityCenter": {
@@ -58,48 +58,62 @@
   },
   "scoringConfig": {
     "defaultWeights": {
-      "waterSecurity": 30,
-      "legalClarity": 22,
-      "budgetValue": 18,
-      "livabilityConnectivity": 12,
-      "airbnbScenicAppeal": 10,
-      "soilFarmingSuitability": 8
+      "waterSecurity": 24,
+      "legalClarity": 19,
+      "budgetValue": 15,
+      "resaleLiquidity": 11,
+      "schoolAccess": 9,
+      "livabilityConnectivity": 8,
+      "airbnbScenicAppeal": 8,
+      "soilFarmingSuitability": 6
     },
     "criteria": [
       {
         "key": "waterSecurity",
         "label": "Water Security (May–June & 12-Mo)",
-        "defaultWeight": 30,
+        "defaultWeight": 24,
         "description": "60% Pre-Monsoon May–June Stress Score + 40% 12-Month Reliability (CGWB 2025 block status, valley recharge, quality)."
       },
       {
         "key": "legalClarity",
         "label": "Legal, Zoning & Title Clarity",
-        "defaultWeight": 22,
+        "defaultWeight": 19,
         "description": "Active Gram Panchayat vs UDA 70-village transitional risk, Section 42 SC/ST title cleanliness, ESZ/Forest/ASI/AAI clearance."
       },
       {
         "key": "budgetValue",
         "label": "Budget Fit & Plot Size Value",
-        "defaultWeight": 18,
-        "description": "Achievable plot size inside ₹1.00–1.15 Cr (sweet spot 25k–35k+ sq ft) & UDA 26,910 sq ft threshold fit."
+        "defaultWeight": 15,
+        "description": "Achievable plot size inside target land budget (sweet spot 25k–35k+ sq ft) & UDA 26,910 sq ft threshold fit."
+      },
+      {
+        "key": "resaleLiquidity",
+        "label": "Resalability & Exit Liquidity",
+        "defaultWeight": 11,
+        "description": "Future ease of resale: 35% Buyer-Pool Depth + 25% 4-Lane Highway Visibility + 25% Title Transferability + 15% Ticket Flexibility."
+      },
+      {
+        "key": "schoolAccess",
+        "label": "Udaipur School Availability & Nearness",
+        "defaultWeight": 9,
+        "description": "Daily family schooling access: 45% Nearest Top-School Proximity + 35% Count of Verified CBSE Schools ≤40 min + 20% School-Bus Corridor Feasibility."
       },
       {
         "key": "livabilityConnectivity",
         "label": "Full-Time Livability (Yrs 2–5)",
-        "defaultWeight": 12,
-        "description": "4-lane road access, drive time to hospitals, schools, Udaipur center, Dabok airport, and 5G/AirFiber."
+        "defaultWeight": 8,
+        "description": "4-lane road access, drive time to hospitals, Udaipur city center, Dabok airport, daily supplies & 5G/AirFiber."
       },
       {
         "key": "airbnbScenicAppeal",
         "label": "Airbnb & Aravalli Scenic Appeal",
-        "defaultWeight": 10,
+        "defaultWeight": 8,
         "description": "Hill-valley backdrop, boutique homestay demand halo, ADR & occupancy upside."
       },
       {
         "key": "soilFarmingSuitability",
         "label": "Organic Soil & Farming Depth",
-        "defaultWeight": 8,
+        "defaultWeight": 6,
         "description": "Alluvial/loamy soil depth, drainage, and pollution-free micro-environment for vegetables, orchard & future dairy."
       }
     ]
@@ -107,19 +121,33 @@
   "topPicks": {
     "overallTop5": [
       "delwara",
-      "karanpur",
-      "barapal",
       "iswal",
-      "kurabad"
+      "barapal",
+      "ghasiyar",
+      "karanpur"
     ],
     "hillValleyTop3": [
       "delwara",
-      "barapal",
-      "iswal"
+      "iswal",
+      "barapal"
     ],
     "fertileFlatTop2": [
       "karanpur",
-      "kurabad"
+      "bhatewar"
+    ],
+    "resaleTop5": [
+      "delwara",
+      "iswal",
+      "barapal",
+      "bhatewar",
+      "kailashpuri"
+    ],
+    "schoolTop5": [
+      "kaya",
+      "kailashpuri",
+      "ghasiyar",
+      "nagda_bagela",
+      "iswal"
     ]
   },
   "villages": [
@@ -215,7 +243,7 @@
       "cityCenterMin": "25-40",
       "airportMin": "35-50",
       "nearestHospitals": "Pacific Medical College Bhilo Ka Bedla (10-20 min), Paras JK Shobhagpura (20-32 min), GBH American Bhatt Ji Ki Bari (25-38 min)",
-      "nearestSchools": "Seedling Modern Public School Sapetia/Bedla (15-25 min), Rockwoods High School Chitrakoot Nagar (18-30 min), DPS Udaipur Bhuwana (20-32 min), St. Paul's Bhupalpura (25-38 min)",
+      "nearestSchools": "Seedling Modern Public School (18.6 km / ~23 min), Witty International School (18.7 km / ~23 min), Ryan International School (20.8 km / ~27 min), DPS Udaipur (21.6 km / ~29 min)",
       "roadQuality": "Excellent (4-lane NH-58 highway; check last-mile 0.5-2 km village link road)",
       "internetConnectivity": "Jio/Airtel 5G strong along NH-58; JioAirFiber & Airtel Xstream AirFiber available in Chirwa/Eklingji/Delwara; wired FTTH near Amberi/Chirwa only",
       "livabilityScore10": 8.4,
@@ -228,237 +256,80 @@
         "budgetValue": 94,
         "livabilityConnectivity": 84,
         "airbnbScenicAppeal": 94,
-        "soilFarmingSuitability": 84
+        "soilFarmingSuitability": 84,
+        "resaleLiquidity": 88,
+        "schoolAccess": 88
       },
-      "compositeScore": 85.9,
+      "compositeScore": 86.4,
       "summaryTakeaway": "Top overall & #1 Hill-Valley pick: Critical Khamnor groundwater (77/80), clean Gram Panchayat Rural Rules 2026 route, 4-lane NH-58, RAAS Devigarh luxury Airbnb halo, and 27.6k sq ft sweet-spot fit at ₹380/sq ft.",
       "overallRank": 1,
       "archetypeRank": 1,
-      "isTop5": true
-    },
-    {
-      "id": "karanpur",
-      "name": "Karanpur (Vallabhnagar Dam Belt)",
-      "corridor": "East (Vallabhnagar)",
-      "corridorId": "east_ne_clean",
-      "archetype": "fertile-flat",
-      "tehsil": "Vallabhnagar",
-      "district": "Udaipur",
-      "lat": 24.65337,
-      "lng": 73.94537,
-      "straightLineKm": 24.72,
-      "roadKm": 28.0,
-      "outerRimFlag": false,
-      "cgwbBlock": "Bhindar",
-      "cgwbStatus2025": "Critical",
-      "cgwbStageNote": "90–100% Critical (2023–2025; large 3,150 Ham base)",
-      "mayJuneStressScore": 79,
-      "twelveMonthWaterScore": 83,
-      "borewellDepthFt": "250–380 ft",
-      "preMonsoonRisk": "Low (strongest May–June agricultural water stability among flat belts thanks to Vallabhnagar Dam recharge influence & Critical Bhindar block)",
-      "surfaceWaterRecharge": "Vallabhnagar Dam (30.46 MCM medium irrigation reservoir ~5.5 km NE) + canal/tank seepage network (positioned NORTH of Berach/Udaisagar outflow — clean!)",
-      "waterQualityRisk": "Moderate (typical 600–1,300 mg/L TDS; test Fluoride & agricultural Nitrate before potable use; 14.2 km ENE of Debari & north of Berach outflow). AAI NOISE CAUTION: Sits 6.59 km at 53.7° ENE of Dabok ARP (24.6183, 73.8928) — only 18.3° off RWY 26 centerline — Moderate–High AAI CCZM / mandatory on-site jet-noise check!",
-      "terrainAndView": "Broad, deep flat fertile agricultural plain with distant low eastern Mewar horizon (minimal hill drama — pure farming/dairy powerhouse, lower Airbnb appeal).",
-      "soilAndOrganicSuitability": "Deep alluvial / clay-loam agricultural soil (2–4+ m depth) — Tier-1 organic vegetable, orchard, green fodder (berseem/lucerne/napier) & dairy productivity.",
-      "hydrogeologicalJustification": "Highest-scoring Archetype B (fertile-flat) benchmark: Critical Bhindar/Vallabhnagar block (not Over-Exploited), direct regional recharge from 30.46 MCM Vallabhnagar reservoir, deep clay-loam soils, and clean separation north of Berach/Udaisagar outflow. Mandatory livability caveat: 6.59 km ENE (53.7°, only 18.3° off RWY 26 centerline) of Dabok Airport — verify AAI CCZM & on-site aircraft noise before buying.",
-      "nearestSajjangarhEszEdgeKm": 27.95,
-      "nearestExclusionKm": 27.95,
-      "nearestExclusionName": "Sajjangarh ESZ (Edge)",
-      "dabokArpDistanceKm": 6.59,
-      "dabokArpBearingDeg": 53.7,
-      "aaiAirportNoiseFlag": "MODERATE-HIGH (6.59 km @ 53.7° ENE of Dabok ARP — 18.3° off RWY 26 centerline; verify jet noise on-site & check AAI CCZM)",
-      "microSitingCondition": null,
-      "authorityStatus": "Gram Panchayat (Active Elected GP Oct 2026; Outside UDA)",
-      "jurisdictionType": "gram-panchayat",
-      "legalRiskLevel": "Low",
-      "masterPlanZoneNote": "Active Vallabhnagar Gram Panchayat (PIN 313601); outside UDA 2031 & 2025/26 expansion. Top fertile-flat water belt (24.72 km SL / ~28-30 km road).",
-      "environmentalAaiFlags": [
-        "MODERATE-HIGH AAI RWY 26 NOISE / CCZM CHECK: Located 6.59 km at 53.7° ENE of Dabok Airport ARP (24.6183, 73.8928) — only 18.3° north of RWY 26 centerline (NOT perpendicular!). Mandatory on-site evening jet-noise test + AAI NOCAS verification.",
-        "Clear of Debari smelter & Udaisagar outflow"
-      ],
-      "section42Risk": "Low (Predominantly General/OBC farming titles)",
-      "conversionRoute": "Rural 2026 Rules (SDO Vallabhnagar — fast online Form-A/B up to 1,000 sq m residential @ 5% DLC + Rs 2,000)",
-      "legalVerdict": "Favorable — AAI Noise Check (Clean rural GP & title; mandatory on-site RWY 26 jet-noise & NOCAS check)",
-      "keyRedFlags": [
-        "Dabok Airport RWY 26 proximity (6.59 km @ 53.7° ENE): on-site evening flight noise & AAI CCZM check"
-      ],
-      "rateSqftLow": 170,
-      "rateSqftMid": 230,
-      "rateSqftHigh": 310,
-      "dlcAgriSqft": "22-55",
-      "dlcConvertedSqft": "105-195",
-      "dlcPctOfMarket": "12%-24% (agri) / 45%-63% (converted)",
-      "ratesNormalized": {
-        "sqft": {
-          "low": 170,
-          "mid": 230,
-          "high": 310
-        },
-        "kachchaBigha": {
-          "low": 2962080,
-          "mid": 4007520,
-          "high": 5401440
-        },
-        "puccaBigha": {
-          "low": 4628250,
-          "mid": 6261750,
-          "high": 8439750
-        },
-        "acre": {
-          "low": 7405200,
-          "mid": 10018800,
-          "high": 13503600
-        },
-        "hectare": {
-          "low": 18298630,
-          "mid": 24756970,
-          "high": 33368090
+      "isTop5": true,
+      "resaleProfile": {
+        "resaleScore": 88,
+        "resaleRank": 1,
+        "liquidityTier": "High",
+        "estimatedExitMonths": "3–6 mo",
+        "primaryBuyerPool": "Udaipur HNIs, Mumbai/Delhi boutique-resort & NRI buyers (NH-58 / RAAS Devigarh halo)",
+        "exitFrictionNote": "Fastest all-round rural exit: 4-lane NH-58, GP Rural 2026 clarity & strong hospitality resale.",
+        "subScores": {
+          "buyerPoolDepth": 90,
+          "highwayVisibility": 88,
+          "titleTransferability": 88,
+          "ticketFlexibility": 86
         }
       },
-      "achievableSqftAt105L": 45652,
-      "achievableSqftRange100To115L": [
-        43478,
-        50000
-      ],
-      "sweetSpotFit": true,
-      "liquidity": "Medium",
-      "appreciation5yrCagr": "8%-12%",
-      "marketNotes": "Active Vallabhnagar Gram Panchayat (Rural Rules 2026) & #1 overall water security village. Live 2026 Vallabhnagar/Karanpur portal comps: 25k sq ft raw agri @ ₹148/sq ft, 3 Bigha General Agri @ ₹90L (~₹172/sq ft); road-ready farmhouse plots ₹170-310/sq ft (₹1.00-1.15 Cr buys ~43.5k-50k sq ft / ~1.0-1.15 acre). CAUTION FLAG: Sits 6.59 km at 53.7 deg ENE of Dabok ARP (only 18.3 deg off RWY 26 centerline) — mandatory on-site evening jet-noise check + AAI CCZM/NOCAS check.",
-      "cityCenterMin": "30-50",
-      "airportMin": "8-25",
-      "nearestHospitals": "Geetanjali Medical College (22-38 min via bypass), Paras JK Shobhagpura (25-42 min), GBH Bedwas / Pacific Dental Debari (15-28 min)",
-      "nearestSchools": "DPS Udaipur Bhuwana/Pratap Nagar Bypass (20-35 min), MDS Pratap Nagar (18-32 min), Rockwoods (25-40 min)",
-      "roadQuality": "Very Good (6-lane NH-27 for Bhatewar; Dabok-Vallabhnagar link for Karanpur [verify RWY 26 jet noise @ 6.59 km ENE]; 2-lane SH-9 for Khemli/Ghasa/Palana; SH-32/Kurabad Rd for Kurabad)",
-      "internetConnectivity": "Strong Jio/Airtel 5G & AirFiber in Dabok, Khemli, Bhatewar, Mavli; wired FTTH in Dabok/Mavli towns",
-      "livabilityScore10": 7.8,
-      "airbnbTier": "fertile-flat",
-      "airbnbBaseAnnualNetInr": 133187,
-      "airbnbBaseMonthlyNetInr": 11099,
-      "scores": {
-        "waterSecurity": 81,
-        "legalClarity": 78,
-        "budgetValue": 90,
-        "livabilityConnectivity": 78,
-        "airbnbScenicAppeal": 58,
-        "soilFarmingSuitability": 94
-      },
-      "compositeScore": 80.3,
-      "summaryTakeaway": "#1 Fertile-Flat & #1 overall water security (79/83, Critical Bhindar near Vallabhnagar Dam): deep alluvial soil, clean Gram Panchayat General/OBC titles, >1 acre at ₹230/sq ft; requires on-site RWY 26 jet-noise check (6.59 km ENE).",
-      "overallRank": 2,
-      "archetypeRank": 1,
-      "isTop5": true
-    },
-    {
-      "id": "barapal",
-      "name": "Barapal",
-      "corridor": "South (NH-48)",
-      "corridorId": "south_sw",
-      "archetype": "hill-valley",
-      "tehsil": "Barapal",
-      "district": "Udaipur",
-      "lat": 24.38833,
-      "lng": 73.63689,
-      "straightLineKm": 23.21,
-      "roadKm": 25.0,
-      "outerRimFlag": false,
-      "cgwbBlock": "Girwa_Rural",
-      "cgwbStatus2025": "Critical",
-      "cgwbStageNote": "90–100% Critical (2023–2025)",
-      "mayJuneStressScore": 72,
-      "twelveMonthWaterScore": 76,
-      "borewellDepthFt": "250–400 ft",
-      "preMonsoonRisk": "Low–Moderate (reliable in phyllite/valley-fill corridor near check-dams; verify away from rocky outcrops)",
-      "surfaceWaterRecharge": "Seasonal hill-runoff nullahs, local watershed anicuts & Som/Wakal upper drainage divide (10+ km north of Zawar Mines — clean!)",
-      "waterQualityRisk": "Low–Moderate (fresh–hard water 450–1,000 mg/L TDS; clear of Baleecha landfill 16.2 km N and Zawar tailings 10+ km S)",
-      "terrainAndView": "Wide, open Aravalli valley along 6-lane NH-48 South framed by rounded green hills; easy flat topography for farmhouse/cowshed layout while keeping clear mountain backdrop.",
-      "soilAndOrganicSuitability": "Medium-deep clay loam & valley colluvium (lime-rich); well-suited for organic vegetables, citrus/guava orchard & fodder crops.",
-      "hydrogeologicalJustification": "Strong balanced South-corridor performer: Critical Girwa_Rural block (not OE), wide flat phyllite-valley floor with lower pumping density than Badgaon/Mavli, fast 6-lane NH-48 access, and clean watershed separation from both Baleecha and Zawar.",
-      "nearestSajjangarhEszEdgeKm": 20.46,
-      "nearestExclusionKm": 20.46,
-      "nearestExclusionName": "Sajjangarh ESZ (Edge)",
-      "dabokArpDistanceKm": 36.39,
-      "dabokArpBearingDeg": 225.4,
-      "aaiAirportNoiseFlag": "LOW / CLEAR",
-      "microSitingCondition": null,
-      "authorityStatus": "Gram Panchayat (Verify outer village vs. UDA 2025/26 churn)",
-      "jurisdictionType": "gram-panchayat",
-      "legalRiskLevel": "Moderate",
-      "masterPlanZoneNote": "Some Barapal sub-division villages (e.g., Chokidiya) joined UDA while 6 exited Oct 2026 — verify exact Khasra authority.",
-      "environmentalAaiFlags": [
-        "NH-48 ROW & hills",
-        "Clear of Sajjangarh & Jaisamand ESZ"
-      ],
-      "section42Risk": "High",
-      "conversionRoute": "Rural 2026 Rules (SDO)",
-      "legalVerdict": "Conditional (Strict Sec 42 ST check)",
-      "keyRedFlags": [
-        "Section 42 ST/SC title vigilance (High): verify unbroken General/OBC Jamabandi chain"
-      ],
-      "rateSqftLow": 260,
-      "rateSqftMid": 350,
-      "rateSqftHigh": 460,
-      "dlcAgriSqft": "40-95",
-      "dlcConvertedSqft": "180-320",
-      "dlcPctOfMarket": "15%-27% (agri) / 50%-70% (converted)",
-      "ratesNormalized": {
-        "sqft": {
-          "low": 260,
-          "mid": 350,
-          "high": 460
+      "schoolProfile": {
+        "schoolScore": 88,
+        "schoolRank": 6,
+        "availabilityTier": "Excellent (Hub Access)",
+        "nearestSchoolName": "Seedling Modern Public School",
+        "nearestSchoolBoard": "CBSE",
+        "nearestSchoolLocation": "Sapetia / Bedla Rd",
+        "nearestSchoolRoadKm": 18.6,
+        "nearestSchoolDriveMin": 23,
+        "schoolsWithin25MinCount": 2,
+        "schoolsWithin35MinCount": 10,
+        "schoolsWithin40MinCount": 12,
+        "schoolBusCoverage": "Confirmed / High",
+        "commuteNote": "Smooth 4-lane NH-58 commute (~23–31 min) to Seedling, Witty Sukher, Ryan, DPS Udaipur & Rockwoods; 10 Tier-1 schools ≤35 min.",
+        "localRuralOptions": "Heritage Girls School (boarding, ~7 km south on NH-58) + Nathdwara town schools (18 km north).",
+        "subScores": {
+          "nearestProximity": 81,
+          "availabilityDepth": 98,
+          "busCorridorFeasibility": 88
         },
-        "kachchaBigha": {
-          "low": 4530240,
-          "mid": 6098400,
-          "high": 8015040
-        },
-        "puccaBigha": {
-          "low": 7078500,
-          "mid": 9528750,
-          "high": 12523500
-        },
-        "acre": {
-          "low": 11325600,
-          "mid": 15246000,
-          "high": 20037600
-        },
-        "hectare": {
-          "low": 27986140,
-          "mid": 37673650,
-          "high": 49513940
-        }
-      },
-      "achievableSqftAt105L": 30000,
-      "achievableSqftRange100To115L": [
-        28571,
-        32857
-      ],
-      "sweetSpotFit": true,
-      "liquidity": "Medium-High",
-      "appreciation5yrCagr": "9%-13%",
-      "marketNotes": "Active 2026 resale listings around ₹350/sq ft for 40,000 sq ft converted/farmhouse plots. Strong NH-48 connectivity, quick Geetanjali Hospital access, and fits 28,500-32,850 sq ft at mid rate.",
-      "cityCenterMin": "25-45",
-      "airportMin": "35-55",
-      "nearestHospitals": "Geetanjali Medical College NH-48 Manwakhera (12-25 min — best south tertiary care!), PIMS Umarda (20-32 min), GBH American (25-40 min)",
-      "nearestSchools": "St. Anthony's Balicha (15-25 min), Central Academy Hiran Magri (18-30 min), St. Paul's (25-38 min), DPS Bhuwana (30-42 min)",
-      "roadQuality": "Excellent (6-lane NH-48 Ahmedabad Highway; note Paduna Toll Plaza adds recurring cost for Paduna/Tidi)",
-      "internetConnectivity": "Strong Jio/Airtel 5G & AirFiber along NH-48 (Kaya/Barapal); weaker off-highway in Tidi",
-      "livabilityScore10": 8.0,
-      "airbnbTier": "hill-valley",
-      "airbnbBaseAnnualNetInr": 439066,
-      "airbnbBaseMonthlyNetInr": 36589,
-      "scores": {
-        "waterSecurity": 74,
-        "legalClarity": 76,
-        "budgetValue": 94,
-        "livabilityConnectivity": 80,
-        "airbnbScenicAppeal": 82,
-        "soilFarmingSuitability": 80
-      },
-      "compositeScore": 80.0,
-      "summaryTakeaway": "#2 Hill-Valley pick: strong Critical Girwa_Rural valley water (72/76), 4-lane NH-48 South access to Geetanjali Hospital, exact 30,000 sq ft sweet spot at ₹350/sq ft; requires strict Section 42 General/OBC title filtering.",
-      "overallRank": 3,
-      "archetypeRank": 2,
-      "isTop5": true
+        "nearestSchoolsList": [
+          {
+            "name": "Seedling Modern Public School",
+            "board": "CBSE",
+            "location": "Sapetia / Bedla Rd",
+            "roadKm": 18.6,
+            "driveMin": 23
+          },
+          {
+            "name": "Witty International School",
+            "board": "CBSE",
+            "location": "Sukher (NH-58 Entry)",
+            "roadKm": 18.7,
+            "driveMin": 23
+          },
+          {
+            "name": "Ryan International School",
+            "board": "CBSE",
+            "location": "Chitrakoot Nagar, Bhuwana",
+            "roadKm": 20.8,
+            "driveMin": 27
+          },
+          {
+            "name": "DPS Udaipur",
+            "board": "CBSE",
+            "location": "Bhuwana–Pratapnagar Bypass",
+            "roadKm": 21.6,
+            "driveMin": 29
+          }
+        ]
+      }
     },
     {
       "id": "iswal",
@@ -552,7 +423,7 @@
       "cityCenterMin": "28-40",
       "airportMin": "42-55",
       "nearestHospitals": "Pacific Medical College Bhilo Ka Bedla (18-25 min), Paras JK Shobhagpura (25-35 min), GBH American (28-38 min)",
-      "nearestSchools": "Seedling Sapetia (20-28 min), Rockwoods Chitrakoot Nagar (24-34 min), DPS Bhuwana (25-35 min)",
+      "nearestSchools": "The Study Sr. Sec. School (14.5 km / ~20 min), Seedling Modern Public School (15.3 km / ~21 min), St. Mary's Convent School (19.3 km / ~28 min), Witty International School (19.8 km / ~29 min)",
       "roadQuality": "Very Good (4-lane NH-27 Gogunda Highway; Ghasiyar/Loshing add 3-6 km rural spur)",
       "internetConnectivity": "Jio/Airtel 5G reliable on NH-27 (Iswal); AirFiber feasible on highway belt; patchy in interior hill pockets (Ghasiyar/Loshing — test on-site)",
       "livabilityScore10": 8.4,
@@ -565,465 +436,259 @@
         "budgetValue": 94,
         "livabilityConnectivity": 84,
         "airbnbScenicAppeal": 86,
-        "soilFarmingSuitability": 78
+        "soilFarmingSuitability": 78,
+        "resaleLiquidity": 86,
+        "schoolAccess": 91
       },
-      "compositeScore": 78.8,
+      "compositeScore": 80.7,
       "summaryTakeaway": "#3 Hill-Valley pick: premier NW 4-lane NH-27 livability (Pacific Medical, Bhuwana schools, 5G) & boutique Airbnb demand at ₹370/sq ft (28.4k sq ft); requires written UDA TP zone letter + valley-floor siting with lined talai.",
-      "overallRank": 4,
-      "archetypeRank": 3,
-      "isTop5": true
+      "overallRank": 2,
+      "archetypeRank": 2,
+      "isTop5": true,
+      "resaleProfile": {
+        "resaleScore": 86,
+        "resaleRank": 2,
+        "liquidityTier": "High",
+        "estimatedExitMonths": "3–6 mo",
+        "primaryBuyerPool": "Udaipur urban upgraders, Ahmedabad/Mumbai villa investors & homestay operators",
+        "exitFrictionNote": "Highest active farmhouse transaction velocity on 4-lane NH-27; exit accelerates once UDA MP sheet finalizes.",
+        "subScores": {
+          "buyerPoolDepth": 92,
+          "highwayVisibility": 90,
+          "titleTransferability": 74,
+          "ticketFlexibility": 88
+        }
+      },
+      "schoolProfile": {
+        "schoolScore": 91,
+        "schoolRank": 5,
+        "availabilityTier": "Excellent (Hub Access)",
+        "nearestSchoolName": "The Study Sr. Sec. School",
+        "nearestSchoolBoard": "CBSE",
+        "nearestSchoolLocation": "Badi / Hawala Kalan",
+        "nearestSchoolRoadKm": 14.5,
+        "nearestSchoolDriveMin": 20,
+        "schoolsWithin25MinCount": 2,
+        "schoolsWithin35MinCount": 10,
+        "schoolsWithin40MinCount": 13,
+        "schoolBusCoverage": "Confirmed / High",
+        "commuteNote": "Active 4-lane NH-27 school-bus corridor: The Study Badi, Seedling Sapetia, Witty Sukher & DPS Bhuwana all within 20–31 min.",
+        "localRuralOptions": "Sikar Public School (local Iswal) + verified NH-27 city-school bus routes to Sapetia/Bhuwana.",
+        "subScores": {
+          "nearestProximity": 86,
+          "availabilityDepth": 98,
+          "busCorridorFeasibility": 90
+        },
+        "nearestSchoolsList": [
+          {
+            "name": "The Study Sr. Sec. School",
+            "board": "CBSE",
+            "location": "Badi / Hawala Kalan",
+            "roadKm": 14.5,
+            "driveMin": 20
+          },
+          {
+            "name": "Seedling Modern Public School",
+            "board": "CBSE",
+            "location": "Sapetia / Bedla Rd",
+            "roadKm": 15.3,
+            "driveMin": 21
+          },
+          {
+            "name": "St. Mary's Convent School",
+            "board": "CBSE",
+            "location": "New Fatehpura",
+            "roadKm": 19.3,
+            "driveMin": 28
+          },
+          {
+            "name": "Witty International School",
+            "board": "CBSE",
+            "location": "Sukher (NH-58 Entry)",
+            "roadKm": 19.8,
+            "driveMin": 29
+          }
+        ]
+      }
     },
     {
-      "id": "kurabad",
-      "name": "Kurabad (Kurawar Clean Flats)",
-      "corridor": "ESE (Kurabad)",
-      "corridorId": "east_ne_clean",
-      "archetype": "fertile-flat",
-      "tehsil": "Kurabad",
+      "id": "barapal",
+      "name": "Barapal",
+      "corridor": "South (NH-48)",
+      "corridorId": "south_sw",
+      "archetype": "hill-valley",
+      "tehsil": "Barapal",
       "district": "Udaipur",
-      "lat": 24.45512,
-      "lng": 73.97548,
-      "straightLineKm": 30.29,
-      "roadKm": 34.0,
-      "outerRimFlag": true,
-      "cgwbBlock": "Kurawar",
+      "lat": 24.38833,
+      "lng": 73.63689,
+      "straightLineKm": 23.21,
+      "roadKm": 25.0,
+      "outerRimFlag": false,
+      "cgwbBlock": "Girwa_Rural",
       "cgwbStatus2025": "Critical",
       "cgwbStageNote": "90–100% Critical (2023–2025)",
-      "mayJuneStressScore": 73,
-      "twelveMonthWaterScore": 78,
+      "mayJuneStressScore": 72,
+      "twelveMonthWaterScore": 76,
       "borewellDepthFt": "250–400 ft",
-      "preMonsoonRisk": "Low–Moderate (Critical Kurawar block + extensive integrated watershed check-dams sustain pre-monsoon dug/bore wells well)",
-      "surfaceWaterRecharge": "Kurabad integrated watershed check-dams, village talabs & seasonal Gomti/Jaisamand-northern tributaries (12.7 km E of Jhamarkotra across Aravalli ridge — clean!)",
-      "waterQualityRisk": "Low–Moderate (450–1,050 mg/L TDS; strictly confirm parcel drains EAST away from Jhamarkotra/Jhamri basin; zero airport noise 19.8 km SE of Dabok)",
-      "terrainAndView": "Wide fertile flat valley plain with gentle low hills on the western horizon (slightly better visual relief than pure Mavli plains); outer 30 km rim.",
-      "soilAndOrganicSuitability": "Deep fertile clay-loam / alluvial valley soil; ideal for organic horticulture, orchards & dairy fodder (note: western Kurabad GP flats sit at ~27–30 km).",
-      "hydrogeologicalJustification": "Clean Critical-block fertile-flat candidate ESE of Udaipur with active watershed check-dams, zero airport/Debari/Udaisagar overlap, and watershed-divide protection from Jhamarkotra.",
-      "nearestSajjangarhEszEdgeKm": 34.97,
-      "nearestExclusionKm": 34.97,
+      "preMonsoonRisk": "Low–Moderate (reliable in phyllite/valley-fill corridor near check-dams; verify away from rocky outcrops)",
+      "surfaceWaterRecharge": "Seasonal hill-runoff nullahs, local watershed anicuts & Som/Wakal upper drainage divide (10+ km north of Zawar Mines — clean!)",
+      "waterQualityRisk": "Low–Moderate (fresh–hard water 450–1,000 mg/L TDS; clear of Baleecha landfill 16.2 km N and Zawar tailings 10+ km S)",
+      "terrainAndView": "Wide, open Aravalli valley along 6-lane NH-48 South framed by rounded green hills; easy flat topography for farmhouse/cowshed layout while keeping clear mountain backdrop.",
+      "soilAndOrganicSuitability": "Medium-deep clay loam & valley colluvium (lime-rich); well-suited for organic vegetables, citrus/guava orchard & fodder crops.",
+      "hydrogeologicalJustification": "Strong balanced South-corridor performer: Critical Girwa_Rural block (not OE), wide flat phyllite-valley floor with lower pumping density than Badgaon/Mavli, fast 6-lane NH-48 access, and clean watershed separation from both Baleecha and Zawar.",
+      "nearestSajjangarhEszEdgeKm": 20.46,
+      "nearestExclusionKm": 20.46,
       "nearestExclusionName": "Sajjangarh ESZ (Edge)",
-      "dabokArpDistanceKm": 19.98,
-      "dabokArpBearingDeg": 155.2,
+      "dabokArpDistanceKm": 36.39,
+      "dabokArpBearingDeg": 225.4,
       "aaiAirportNoiseFlag": "LOW / CLEAR",
       "microSitingCondition": null,
-      "authorityStatus": "Gram Panchayat (Western road fringe touched by UDA 2025/26 expansion)",
+      "authorityStatus": "Gram Panchayat (Verify outer village vs. UDA 2025/26 churn)",
       "jurisdictionType": "gram-panchayat",
-      "legalRiskLevel": "Low",
-      "masterPlanZoneNote": "Tehsil HQ (LGD sub-district 7156); Kurabad proper is Gram Panchayat outside MP 2031. Outer 30 km rim (30.3 km SL / 34 km road; target western GP flats ~28-30 km).",
+      "legalRiskLevel": "Moderate",
+      "masterPlanZoneNote": "Some Barapal sub-division villages (e.g., Chokidiya) joined UDA while 6 exited Oct 2026 — verify exact Khasra authority.",
       "environmentalAaiFlags": [
-        "Clear of Sajjangarh ESZ, Jaisamand ESZ, & Debari smelter",
-        "Perpendicular & far from Dabok (19.98 km at 155.2° SSE of ARP)",
-        "Verify drainage slopes east away from Jhamarkotra"
+        "NH-48 ROW & hills",
+        "Clear of Sajjangarh & Jaisamand ESZ"
       ],
-      "section42Risk": "Low-Moderate",
-      "conversionRoute": "Rural 2026 Rules (SDO Kurabad)",
-      "legalVerdict": "Favorable (Clean rural conversion)",
+      "section42Risk": "High",
+      "conversionRoute": "Rural 2026 Rules (SDO)",
+      "legalVerdict": "Conditional (Strict Sec 42 ST check)",
       "keyRedFlags": [
-        "Outer 30 km rim (34.0 km road to village HQ): target western/near-side GP parcels (~28–30 km)"
+        "Section 42 ST/SC title vigilance (High): verify unbroken General/OBC Jamabandi chain"
       ],
-      "rateSqftLow": 150,
-      "rateSqftMid": 215,
-      "rateSqftHigh": 290,
-      "dlcAgriSqft": "22-52",
-      "dlcConvertedSqft": "100-185",
-      "dlcPctOfMarket": "14%-24% (agri) / 46%-64% (converted)",
+      "rateSqftLow": 260,
+      "rateSqftMid": 350,
+      "rateSqftHigh": 460,
+      "dlcAgriSqft": "40-95",
+      "dlcConvertedSqft": "180-320",
+      "dlcPctOfMarket": "15%-27% (agri) / 50%-70% (converted)",
       "ratesNormalized": {
         "sqft": {
-          "low": 150,
-          "mid": 215,
-          "high": 290
+          "low": 260,
+          "mid": 350,
+          "high": 460
         },
         "kachchaBigha": {
-          "low": 2613600,
-          "mid": 3746160,
-          "high": 5052960
+          "low": 4530240,
+          "mid": 6098400,
+          "high": 8015040
         },
         "puccaBigha": {
-          "low": 4083750,
-          "mid": 5853375,
-          "high": 7895250
+          "low": 7078500,
+          "mid": 9528750,
+          "high": 12523500
         },
         "acre": {
-          "low": 6534000,
-          "mid": 9365400,
-          "high": 12632400
+          "low": 11325600,
+          "mid": 15246000,
+          "high": 20037600
         },
         "hectare": {
-          "low": 16145850,
-          "mid": 23142385,
-          "high": 31215310
+          "low": 27986140,
+          "mid": 37673650,
+          "high": 49513940
         }
       },
-      "achievableSqftAt105L": 48837,
+      "achievableSqftAt105L": 30000,
       "achievableSqftRange100To115L": [
-        46512,
-        53488
-      ],
-      "sweetSpotFit": true,
-      "liquidity": "Low-Medium",
-      "appreciation5yrCagr": "7%-10%",
-      "marketNotes": "Fertile agri-village belt with affordable pricing (bulk 80 bigha lists ~₹126/sq ft; smaller farmhouse plots ₹150-290/sq ft). Quiet rural living; weak Airbnb ADR.",
-      "cityCenterMin": "30-50",
-      "airportMin": "8-25",
-      "nearestHospitals": "Geetanjali Medical College (22-38 min via bypass), Paras JK Shobhagpura (25-42 min), GBH Bedwas / Pacific Dental Debari (15-28 min)",
-      "nearestSchools": "DPS Udaipur Bhuwana/Pratap Nagar Bypass (20-35 min), MDS Pratap Nagar (18-32 min), Rockwoods (25-40 min)",
-      "roadQuality": "Very Good (6-lane NH-27 for Bhatewar; Dabok-Vallabhnagar link for Karanpur [verify RWY 26 jet noise @ 6.59 km ENE]; 2-lane SH-9 for Khemli/Ghasa/Palana; SH-32/Kurabad Rd for Kurabad)",
-      "internetConnectivity": "Strong Jio/Airtel 5G & AirFiber in Dabok, Khemli, Bhatewar, Mavli; wired FTTH in Dabok/Mavli towns",
-      "livabilityScore10": 7.0,
-      "airbnbTier": "fertile-flat",
-      "airbnbBaseAnnualNetInr": 133187,
-      "airbnbBaseMonthlyNetInr": 11099,
-      "scores": {
-        "waterSecurity": 75,
-        "legalClarity": 86,
-        "budgetValue": 90,
-        "livabilityConnectivity": 70,
-        "airbnbScenicAppeal": 55,
-        "soilFarmingSuitability": 90
-      },
-      "compositeScore": 78.7,
-      "summaryTakeaway": "#2 Fertile-Flat pick: clean Critical Kurawar groundwater (73/78), active Gram Panchayat titles, ZERO airport/Debari impact, and 48.8k sq ft (>1.1 acres) at ₹215/sq ft; target western GP flats (~28–30 km road).",
-      "overallRank": 5,
-      "archetypeRank": 2,
-      "isTop5": true
-    },
-    {
-      "id": "bhatewar",
-      "name": "Bhatewar",
-      "corridor": "East (NH-27)",
-      "corridorId": "east_ne_clean",
-      "archetype": "fertile-flat",
-      "tehsil": "Vallabhnagar",
-      "district": "Udaipur",
-      "lat": 24.61725,
-      "lng": 74.00893,
-      "straightLineKm": 30.18,
-      "roadKm": 33.0,
-      "outerRimFlag": true,
-      "cgwbBlock": "Bhindar",
-      "cgwbStatus2025": "Critical",
-      "cgwbStageNote": "90–100% Critical (2023–2025; outer 30 km rim)",
-      "mayJuneStressScore": 71,
-      "twelveMonthWaterScore": 77,
-      "borewellDepthFt": "280–420 ft",
-      "preMonsoonRisk": "Low–Moderate (Critical Bhindar block + Vallabhnagar reservoir 7 km NW & village tanks sustain valley wells, though pre-monsoon DTW can reach 14–20 m)",
-      "surfaceWaterRecharge": "Vallabhnagar Dam regional command (~7 km NW) + Bhatewar/Dharta watershed tanks",
-      "waterQualityRisk": "Moderate (700–1,500 mg/L TDS; sporadic geogenic Fluoride & agricultural Nitrate — NABL test mandatory; AAI NOISE CHECK: 11.74 km at 90.5° E of Dabok ARP along RWY 26 approach — verify aircraft noise on-site)",
-      "terrainAndView": "Flat, open Mewar agricultural plain right on 4-lane NH-27/76 Chittorgarh highway; zero hills (fast highway access, weak Airbnb scenic appeal).",
-      "soilAndOrganicSuitability": "Deep fertile clay-loam plains (CGWB/Dharta watershed monitoring station exists directly at Bhatewar!) — top-grade farming & dairy land.",
-      "hydrogeologicalJustification": "Proven CGWB/Dharta-watershed agricultural hub in Critical Bhindar block with 4-lane NH-27 access and deep fertile soils. Noted caveats: sits right on the 30 km outer boundary (~30.2 km SL) and aligns ~11.6 km east of Dabok RWY 26 (verify jet noise on-site).",
-      "nearestSajjangarhEszEdgeKm": 33.99,
-      "nearestExclusionKm": 33.99,
-      "nearestExclusionName": "Sajjangarh ESZ (Edge)",
-      "dabokArpDistanceKm": 11.74,
-      "dabokArpBearingDeg": 90.5,
-      "aaiAirportNoiseFlag": "MODERATE (11.74 km @ 90.5° E of Dabok ARP — aligned with RWY 26 approach; check jet noise on-site)",
-      "microSitingCondition": null,
-      "authorityStatus": "Gram Panchayat (Outside UDA)",
-      "jurisdictionType": "gram-panchayat",
-      "legalRiskLevel": "Low",
-      "masterPlanZoneNote": "Elected Gram Panchayat (Oct 2026; LGD 106730); outside UDA. Outer 30 km rim (30.2 km SL / 33 km road; target western GP edge ~29-30 km).",
-      "environmentalAaiFlags": [
-        "AAI FUNNEL/NOISE CHECK: 11.74 km at 90.5° E of Dabok ARP (18.5° S of RWY 26 centerline) — verify on-site jet approach noise & AAI CCZM",
-        "NH-27/76 highway setback",
-        "Clear of Debari/Ayad"
-      ],
-      "section42Risk": "Low",
-      "conversionRoute": "Rural 2026 Rules (SDO Vallabhnagar)",
-      "legalVerdict": "Favorable (Verify RWY 26 approach noise on-site)",
-      "keyRedFlags": [
-        "Dabok Airport RWY 26 proximity (11.74 km @ 90.5° E): on-site evening flight noise & AAI CCZM check",
-        "Outer 30 km rim (33.0 km road to village HQ): target western/near-side GP parcels (~28–30 km)"
-      ],
-      "rateSqftLow": 180,
-      "rateSqftMid": 250,
-      "rateSqftHigh": 350,
-      "dlcAgriSqft": "28-65",
-      "dlcConvertedSqft": "125-230",
-      "dlcPctOfMarket": "15%-26% (agri) / 50%-66% (converted)",
-      "ratesNormalized": {
-        "sqft": {
-          "low": 180,
-          "mid": 250,
-          "high": 350
-        },
-        "kachchaBigha": {
-          "low": 3136320,
-          "mid": 4356000,
-          "high": 6098400
-        },
-        "puccaBigha": {
-          "low": 4900500,
-          "mid": 6806250,
-          "high": 9528750
-        },
-        "acre": {
-          "low": 7840800,
-          "mid": 10890000,
-          "high": 15246000
-        },
-        "hectare": {
-          "low": 19375020,
-          "mid": 26909750,
-          "high": 37673650
-        }
-      },
-      "achievableSqftAt105L": 42000,
-      "achievableSqftRange100To115L": [
-        40000,
-        46000
+        28571,
+        32857
       ],
       "sweetSpotFit": true,
       "liquidity": "Medium-High",
-      "appreciation5yrCagr": "9%-12%",
-      "marketNotes": "On NH-48/NH-27 Chittorgarh Highway (~12-15 min east of Airport). Bulk 6-15 bigha agri lists ₹92-200/sq ft; highway-front commercial reaches ₹1,000-1,250/sq ft; clean interior/link-road farmhouse plots fit ₹180-350/sq ft.",
-      "cityCenterMin": "30-50",
-      "airportMin": "8-25",
-      "nearestHospitals": "Geetanjali Medical College (22-38 min via bypass), Paras JK Shobhagpura (25-42 min), GBH Bedwas / Pacific Dental Debari (15-28 min)",
-      "nearestSchools": "DPS Udaipur Bhuwana/Pratap Nagar Bypass (20-35 min), MDS Pratap Nagar (18-32 min), Rockwoods (25-40 min)",
-      "roadQuality": "Very Good (6-lane NH-27 for Bhatewar; Dabok-Vallabhnagar link for Karanpur [verify RWY 26 jet noise @ 6.59 km ENE]; 2-lane SH-9 for Khemli/Ghasa/Palana; SH-32/Kurabad Rd for Kurabad)",
-      "internetConnectivity": "Strong Jio/Airtel 5G & AirFiber in Dabok, Khemli, Bhatewar, Mavli; wired FTTH in Dabok/Mavli towns",
-      "livabilityScore10": 7.7,
-      "airbnbTier": "fertile-flat",
-      "airbnbBaseAnnualNetInr": 133187,
-      "airbnbBaseMonthlyNetInr": 11099,
-      "scores": {
-        "waterSecurity": 73,
-        "legalClarity": 82,
-        "budgetValue": 90,
-        "livabilityConnectivity": 77,
-        "airbnbScenicAppeal": 56,
-        "soilFarmingSuitability": 92
-      },
-      "compositeScore": 78.3,
-      "summaryTakeaway": "Strong Fertile-Flat runner-up: 4-lane NH-27 speed + Critical Bhindar soil/water (71/77) + 42k sq ft at ₹250/sq ft; outer 30 km rim with mild RWY 26 flight-path check (11.74 km E).",
-      "overallRank": 6,
-      "archetypeRank": 3,
-      "isTop5": false
-    },
-    {
-      "id": "alsigarh",
-      "name": "Alsigarh",
-      "corridor": "NW / West-Outer (SH-50)",
-      "corridorId": "nw_west_outer",
-      "archetype": "hill-valley",
-      "tehsil": "Barapal",
-      "district": "Udaipur",
-      "lat": 24.47744,
-      "lng": 73.57035,
-      "straightLineKm": 18.73,
-      "roadKm": 26.0,
-      "outerRimFlag": false,
-      "cgwbBlock": "Girwa_Rural",
-      "cgwbStatus2025": "Critical",
-      "cgwbStageNote": "90–100% Critical (2023–2025)",
-      "mayJuneStressScore": 79,
-      "twelveMonthWaterScore": 82,
-      "borewellDepthFt": "200–350 ft",
-      "preMonsoonRisk": "Low–Moderate (strong in valley floor downstream/adjacent to Alsigarh Dam; high failure risk on upper hills)",
-      "surfaceWaterRecharge": "Alsigarh Dam reservoir & perennial-to-semi-perennial Wakal/Sabarmati headwater streams",
-      "waterQualityRisk": "Very Low (pristine forest-catchment water, low TDS 300–700 mg/L, zero industrial/urban contamination)",
-      "terrainAndView": "Dramatic Aravalli gorge-and-valley ('Kashmir of Mewar') ringed by high forested hills and monsoon waterfalls; compact flat terraced valley strips along streams.",
-      "soilAndOrganicSuitability": "Rich dark valley clay-loam along stream terraces (shallow stony soil on slopes — strictly buy flat valley floor); excellent for fruit orchard & shaded organic vegetables.",
-      "hydrogeologicalJustification": "Girwa_Rural is Critical (not Over-Exploited), and Alsigarh Dam + forest-watershed streams create exceptional recharge and pristine water quality. Penalized slightly on soil/terrain uniformity because flat non-forest, non-HFL parcels are scarce.",
-      "nearestSajjangarhEszEdgeKm": 11.67,
-      "nearestExclusionKm": 11.67,
-      "nearestExclusionName": "Sajjangarh ESZ (Edge)",
-      "dabokArpDistanceKm": 36.18,
-      "dabokArpBearingDeg": 244.4,
-      "aaiAirportNoiseFlag": "LOW / CLEAR",
-      "microSitingCondition": null,
-      "authorityStatus": "Gram Panchayat (REMOVED from UDA Oct 2026)",
-      "jurisdictionType": "gram-panchayat",
-      "legalRiskLevel": "Moderate",
-      "masterPlanZoneNote": "Added to UDA in Aug 2025, removed in Oct 2026 (Patrika, 30 Oct 2026); returned to Gram Panchayat. Confirm official gazette exit.",
-      "environmentalAaiFlags": [
-        "Alsigarh Dam catchment & Gair Mumkin Talab/Nadi",
-        "Dense Aravalli forest slopes",
-        "Cleanly outside Sajjangarh ESZ"
-      ],
-      "section42Risk": "High (Tribal/ST belt — strict 30-yr chain check)",
-      "conversionRoute": "Rural 2026 Rules (SDO Girwa/Barapal — up to 1,000 sq m residential)",
-      "legalVerdict": "Conditional (High scenic value, but strict Sec 42 ST & dam catchment checks)",
-      "keyRedFlags": [
-        "Section 42 ST/SC title vigilance (High (Tribal/ST belt — strict 30-yr chain check)): verify unbroken General/OBC Jamabandi chain"
-      ],
-      "rateSqftLow": 320,
-      "rateSqftMid": 420,
-      "rateSqftHigh": 560,
-      "dlcAgriSqft": "35-85",
-      "dlcConvertedSqft": "160-320",
-      "dlcPctOfMarket": "12%-22% (agri) / 40%-60% (converted)",
-      "ratesNormalized": {
-        "sqft": {
-          "low": 320,
-          "mid": 420,
-          "high": 560
-        },
-        "kachchaBigha": {
-          "low": 5575680,
-          "mid": 7318080,
-          "high": 9757440
-        },
-        "puccaBigha": {
-          "low": 8712000,
-          "mid": 11434500,
-          "high": 15246000
-        },
-        "acre": {
-          "low": 13939200,
-          "mid": 18295200,
-          "high": 24393600
-        },
-        "hectare": {
-          "low": 34444480,
-          "mid": 45208380,
-          "high": 60277840
-        }
-      },
-      "achievableSqftAt105L": 25000,
-      "achievableSqftRange100To115L": [
-        23810,
-        27381
-      ],
-      "sweetSpotFit": true,
-      "liquidity": "Medium-High (hospitality)",
-      "appreciation5yrCagr": "10%-14%",
-      "marketNotes": "Most dramatic Aravalli valley & dam scenery (active boutique resorts; resort parcels list ~₹440/sq ft). Warning: winding hilly approach road, lower fiber/medical proximity, and strict Section 42B (SC/ST land) & forest-boundary checks mandatory.",
-      "cityCenterMin": "32-48",
-      "airportMin": "55-75",
-      "nearestHospitals": "Geetanjali Medical College NH-48 (35-50 min), GBH American / MB Govt Hospital (35-48 min)",
-      "nearestSchools": "Maharana Mewar Public School City Palace (30-42 min), St. Paul's (35-48 min), DPS Bhuwana (42-55 min)",
-      "roadQuality": "Moderate (winding 2-lane hill roads via Sisarma/Nai or SH-50 Jhadol Rd; slower in monsoon/night)",
-      "internetConnectivity": "4G/5G uneven in hill shadows; AirFiber requires clear line-of-sight to tower; no wired FTTH in deep valley",
-      "livabilityScore10": 6.2,
+      "appreciation5yrCagr": "9%-13%",
+      "marketNotes": "Active 2026 resale listings around ₹350/sq ft for 40,000 sq ft converted/farmhouse plots. Strong NH-48 connectivity, quick Geetanjali Hospital access, and fits 28,500-32,850 sq ft at mid rate.",
+      "cityCenterMin": "25-45",
+      "airportMin": "35-55",
+      "nearestHospitals": "Geetanjali Medical College NH-48 Manwakhera (12-25 min — best south tertiary care!), PIMS Umarda (20-32 min), GBH American (25-40 min)",
+      "nearestSchools": "St. Anthony's Sr. Sec. School (18.9 km / ~24 min), Central Academy (Hiran Magri) (25.4 km / ~36 min), Maharana Mewar Public School (26.0 km / ~37 min), St. Paul's Sr. Sec. School (28.2 km / ~41 min)",
+      "roadQuality": "Excellent (6-lane NH-48 Ahmedabad Highway; note Paduna Toll Plaza adds recurring cost for Paduna/Tidi)",
+      "internetConnectivity": "Strong Jio/Airtel 5G & AirFiber along NH-48 (Kaya/Barapal); weaker off-highway in Tidi",
+      "livabilityScore10": 8.0,
       "airbnbTier": "hill-valley",
       "airbnbBaseAnnualNetInr": 439066,
       "airbnbBaseMonthlyNetInr": 36589,
       "scores": {
-        "waterSecurity": 80,
-        "legalClarity": 72,
-        "budgetValue": 82,
-        "livabilityConnectivity": 62,
-        "airbnbScenicAppeal": 92,
-        "soilFarmingSuitability": 84
-      },
-      "compositeScore": 78.0,
-      "summaryTakeaway": "Premier scenic/water Hill-Valley runner-up (79/82 Critical water, removed from UDA Oct 2026); traded off by weaker daily school/hospital commute (winding SH-50) and High Section 42 ST title scarcity.",
-      "overallRank": 7,
-      "archetypeRank": 4,
-      "isTop5": false
-    },
-    {
-      "id": "popalti",
-      "name": "Popalti (Outer Valley)",
-      "corridor": "SW / West-Outer (Jhadol Rd)",
-      "corridorId": "nw_west_outer",
-      "archetype": "hill-valley",
-      "tehsil": "Barapal",
-      "district": "Udaipur",
-      "lat": 24.52708,
-      "lng": 73.5957,
-      "straightLineKm": 13.48,
-      "roadKm": 17.0,
-      "outerRimFlag": false,
-      "cgwbBlock": "Girwa_Rural",
-      "cgwbStatus2025": "Critical",
-      "cgwbStageNote": "90–100% Critical (2023–2025)",
-      "mayJuneStressScore": 67,
-      "twelveMonthWaterScore": 72,
-      "borewellDepthFt": "250–420 ft",
-      "preMonsoonRisk": "Moderate (strong along Nandeshwar–Wakal seasonal stream valley; HIGH dry-bore risk on adjacent rocky hilltops)",
-      "surfaceWaterRecharge": "Nandeshwar–Wakal seasonal stream corridor & check-dams",
-      "waterQualityRisk": "Low (clean rural watershed, 350–850 mg/L TDS, clear of industrial belts)",
-      "terrainAndView": "Scenic undulating Aravalli valley 17 km SW (removed from UDA Oct 2026); ~5.2 km SW of Sajjangarh ESZ southern tip — clean forested hills backdrop.",
-      "soilAndOrganicSuitability": "Variable: good clay-loam in narrow stream bottoms, but shallow rocky quartzite/phyllite on uplands (strictly reject elevated plots!).",
-      "hydrogeologicalJustification": "Attractive Critical-block Gram Panchayat with clean water and strong price fit, but highly micro-topography sensitive: valley-floor parcels near the seasonal stream perform well while nearby rocky slopes fail in May.",
-      "nearestSajjangarhEszEdgeKm": 5.75,
-      "nearestExclusionKm": 5.75,
-      "nearestExclusionName": "Sajjangarh ESZ (Edge)",
-      "dabokArpDistanceKm": 31.71,
-      "dabokArpBearingDeg": 251.4,
-      "aaiAirportNoiseFlag": "LOW / CLEAR",
-      "microSitingCondition": null,
-      "authorityStatus": "Gram Panchayat (REMOVED from UDA Oct 2026)",
-      "jurisdictionType": "gram-panchayat",
-      "legalRiskLevel": "Moderate",
-      "masterPlanZoneNote": "Removed from UDA in Oct 2026 along with Alsigarh & Fanda; returned to Gram Panchayat (13.5 km SL / 17 km road).",
-      "environmentalAaiFlags": [
-        "Cleanly outside Sajjangarh ESZ (5.75 km SW of ESZ vertex E12)",
-        "Aravalli hills & seasonal streams"
-      ],
-      "section42Risk": "High (Tribal/ST belt — strict 30-yr chain check)",
-      "conversionRoute": "Rural 2026 Rules (SDO Girwa/Barapal)",
-      "legalVerdict": "Conditional (Verify General/OBC title & >=30 ft Katan Rasta on valley floor)",
-      "keyRedFlags": [
-        "Section 42 ST/SC title vigilance (High (Tribal/ST belt — strict 30-yr chain check)): verify unbroken General/OBC Jamabandi chain"
-      ],
-      "rateSqftLow": 220,
-      "rateSqftMid": 310,
-      "rateSqftHigh": 420,
-      "dlcAgriSqft": "28-68",
-      "dlcConvertedSqft": "130-250",
-      "dlcPctOfMarket": "13%-22% (agri) / 42%-60% (converted)",
-      "ratesNormalized": {
-        "sqft": {
-          "low": 220,
-          "mid": 310,
-          "high": 420
-        },
-        "kachchaBigha": {
-          "low": 3833280,
-          "mid": 5401440,
-          "high": 7318080
-        },
-        "puccaBigha": {
-          "low": 5989500,
-          "mid": 8439750,
-          "high": 11434500
-        },
-        "acre": {
-          "low": 9583200,
-          "mid": 13503600,
-          "high": 18295200
-        },
-        "hectare": {
-          "low": 23680580,
-          "mid": 33368090,
-          "high": 45208380
-        }
-      },
-      "achievableSqftAt105L": 33871,
-      "achievableSqftRange100To115L": [
-        32258,
-        37097
-      ],
-      "sweetSpotFit": true,
-      "liquidity": "Medium",
-      "appreciation5yrCagr": "9%-12%",
-      "marketNotes": "Scenic SH-50 Jhadol corridor pocket, closer to city than Alsigarh with gentler access. Verify non-ST General Khatedar title and UDA/forest buffers.",
-      "cityCenterMin": "32-48",
-      "airportMin": "55-75",
-      "nearestHospitals": "Geetanjali Medical College NH-48 (35-50 min), GBH American / MB Govt Hospital (35-48 min)",
-      "nearestSchools": "Maharana Mewar Public School City Palace (30-42 min), St. Paul's (35-48 min), DPS Bhuwana (42-55 min)",
-      "roadQuality": "Moderate (winding 2-lane hill roads via Sisarma/Nai or SH-50 Jhadol Rd; slower in monsoon/night)",
-      "internetConnectivity": "4G/5G uneven in hill shadows; AirFiber requires clear line-of-sight to tower; no wired FTTH in deep valley",
-      "livabilityScore10": 7.0,
-      "airbnbTier": "hill-valley",
-      "airbnbBaseAnnualNetInr": 439066,
-      "airbnbBaseMonthlyNetInr": 36589,
-      "scores": {
-        "waterSecurity": 69,
-        "legalClarity": 74,
+        "waterSecurity": 74,
+        "legalClarity": 76,
         "budgetValue": 94,
-        "livabilityConnectivity": 70,
-        "airbnbScenicAppeal": 80,
-        "soilFarmingSuitability": 76
+        "livabilityConnectivity": 80,
+        "airbnbScenicAppeal": 82,
+        "soilFarmingSuitability": 80,
+        "resaleLiquidity": 81,
+        "schoolAccess": 65
       },
-      "compositeScore": 76.4,
-      "summaryTakeaway": "Close-in SW Aravalli valley (17 km road) removed from UDA in Oct 2026 with strong budget fit (33.9k sq ft @ ₹310/sq ft); cleanly 5.75 km SW of Sajjangarh ESZ; enforce strict Sec 42 title & valley-floor checks.",
-      "overallRank": 8,
-      "archetypeRank": 5,
-      "isTop5": false
+      "compositeScore": 78.8,
+      "summaryTakeaway": "#2 Hill-Valley pick: strong Critical Girwa_Rural valley water (72/76), 4-lane NH-48 South access to Geetanjali Hospital, exact 30,000 sq ft sweet spot at ₹350/sq ft; requires strict Section 42 General/OBC title filtering.",
+      "overallRank": 3,
+      "archetypeRank": 3,
+      "isTop5": true,
+      "resaleProfile": {
+        "resaleScore": 81,
+        "resaleRank": 3,
+        "liquidityTier": "Medium-High",
+        "estimatedExitMonths": "4–8 mo",
+        "primaryBuyerPool": "NH-48 Ahmedabad/Gujarat weekend buyers & South Udaipur families",
+        "exitFrictionNote": "Strong 4-lane NH-48 highway pull; pre-verified General/OBC title chain essential for frictionless resale.",
+        "subScores": {
+          "buyerPoolDepth": 80,
+          "highwayVisibility": 86,
+          "titleTransferability": 76,
+          "ticketFlexibility": 86
+        }
+      },
+      "schoolProfile": {
+        "schoolScore": 65,
+        "schoolRank": 8,
+        "availabilityTier": "Good (Highway Access)",
+        "nearestSchoolName": "St. Anthony's Sr. Sec. School",
+        "nearestSchoolBoard": "CBSE",
+        "nearestSchoolLocation": "Govardhan Vilas / Baleecha NH-48",
+        "nearestSchoolRoadKm": 18.9,
+        "nearestSchoolDriveMin": 24,
+        "schoolsWithin25MinCount": 1,
+        "schoolsWithin35MinCount": 1,
+        "schoolsWithin40MinCount": 3,
+        "schoolBusCoverage": "Highway Pick-Up Point",
+        "commuteNote": "Direct 4-lane NH-48 straight to St. Anthony's Baleecha (~24 min); Central Academy Hiran Magri & MMPS ~36–37 min.",
+        "localRuralOptions": "St. Anthony's Main Bypass is the clear anchor; confirm NH-48 toll-plaza bus pick-up with transport desk.",
+        "subScores": {
+          "nearestProximity": 79,
+          "availabilityDepth": 36,
+          "busCorridorFeasibility": 84
+        },
+        "nearestSchoolsList": [
+          {
+            "name": "St. Anthony's Sr. Sec. School",
+            "board": "CBSE",
+            "location": "Govardhan Vilas / Baleecha NH-48",
+            "roadKm": 18.9,
+            "driveMin": 24
+          },
+          {
+            "name": "Central Academy (Hiran Magri)",
+            "board": "CBSE",
+            "location": "Hiran Magri Sec 3/4",
+            "roadKm": 25.4,
+            "driveMin": 36
+          },
+          {
+            "name": "Maharana Mewar Public School",
+            "board": "CBSE",
+            "location": "City Palace",
+            "roadKm": 26.0,
+            "driveMin": 37
+          },
+          {
+            "name": "St. Paul's Sr. Sec. School",
+            "board": "CBSE",
+            "location": "Bhupalpura",
+            "roadKm": 28.2,
+            "driveMin": 41
+          }
+        ]
+      }
     },
     {
       "id": "ghasiyar",
@@ -1118,7 +783,7 @@
       "cityCenterMin": "28-40",
       "airportMin": "42-55",
       "nearestHospitals": "Pacific Medical College Bhilo Ka Bedla (18-25 min), Paras JK Shobhagpura (25-35 min), GBH American (28-38 min)",
-      "nearestSchools": "Seedling Sapetia (20-28 min), Rockwoods Chitrakoot Nagar (24-34 min), DPS Bhuwana (25-35 min)",
+      "nearestSchools": "Seedling Modern Public School (12.4 km / ~19 min), The Study Sr. Sec. School (12.4 km / ~19 min), St. Mary's Convent School (16.6 km / ~27 min), Witty International School (17.0 km / ~27 min)",
       "roadQuality": "Very Good (4-lane NH-27 Gogunda Highway; Ghasiyar/Loshing add 3-6 km rural spur)",
       "internetConnectivity": "Jio/Airtel 5G reliable on NH-27 (Iswal); AirFiber feasible on highway belt; patchy in interior hill pockets (Ghasiyar/Loshing — test on-site)",
       "livabilityScore10": 8.0,
@@ -1131,236 +796,619 @@
         "budgetValue": 94,
         "livabilityConnectivity": 80,
         "airbnbScenicAppeal": 80,
-        "soilFarmingSuitability": 75
+        "soilFarmingSuitability": 75,
+        "resaleLiquidity": 78,
+        "schoolAccess": 91
       },
-      "compositeScore": 76.1,
+      "compositeScore": 77.6,
       "summaryTakeaway": "Value NW foothill valley off NH-27 (19 km road, 33.9k sq ft @ ₹310/sq ft), 4.62 km cleanly north of Sajjangarh ESZ; requires UDA 70-village written TP letter and lined talai for Over-Exploited Bargaon.",
-      "overallRank": 9,
-      "archetypeRank": 6,
-      "isTop5": false
-    },
-    {
-      "id": "loshing",
-      "name": "Loshing (Losing)",
-      "corridor": "NW Outer (Badgaon)",
-      "corridorId": "nw_west_outer",
-      "archetype": "hill-valley",
-      "tehsil": "Badgaon",
-      "district": "Udaipur",
-      "lat": 24.7957,
-      "lng": 73.62677,
-      "straightLineKm": 24.94,
-      "roadKm": 29.0,
-      "outerRimFlag": false,
-      "cgwbBlock": "Bargaon",
-      "cgwbStatus2025": "Over-Exploited",
-      "cgwbStageNote": ">100% Over-Exploited (2023–2025)",
-      "mayJuneStressScore": 64,
-      "twelveMonthWaterScore": 70,
-      "borewellDepthFt": "280–420 ft",
-      "preMonsoonRisk": "Moderate (nominally inside Bargaon OE block, though local rural pumping density is much lower than peri-urban Badgaon)",
-      "surfaceWaterRecharge": "Upper Banas-divide seasonal streams & rural village tanks/anicuts",
-      "waterQualityRisk": "Low (clean rural watershed, 400–900 mg/L TDS, zero industry)",
-      "terrainAndView": "Peaceful outer Aravalli valley (~29 km NW) near the Badgaon–Khamnor–Gogunda watershed divide; broad tranquil hill vistas with minimal urban sprawl.",
-      "soilAndOrganicSuitability": "Medium-deep schist-derived loam/clay-loam on valley floor; well-suited for organic cultivation and grazing.",
-      "hydrogeologicalJustification": "Lower local pumping pressure than inner Badgaon and clean upper Aravalli schist-phyllite fractures, though still bounded by Bargaon's block-level OE categorization and seasonal-only streams.",
-      "nearestSajjangarhEszEdgeKm": 13.72,
-      "nearestExclusionKm": 13.72,
-      "nearestExclusionName": "Sajjangarh ESZ (Edge)",
-      "dabokArpDistanceKm": 33.34,
-      "dabokArpBearingDeg": 306.3,
-      "aaiAirportNoiseFlag": "LOW / CLEAR",
-      "microSitingCondition": null,
-      "authorityStatus": "Gram Panchayat (Verify vs. full 70-village gazette)",
-      "jurisdictionType": "gram-panchayat",
-      "legalRiskLevel": "Low-Moderate",
-      "masterPlanZoneNote": "Outer rural valley (24.9 km SL / 29 km road NW); outside MP 2031.",
-      "environmentalAaiFlags": [
-        "Check adjacent Protected Forest compartments",
-        "Clear of Sajjangarh ESZ & AAI funnel"
-      ],
-      "section42Risk": "Moderate",
-      "conversionRoute": "Rural 2026 Rules (SDO Badgaon)",
-      "legalVerdict": "Favorable (Verify Katan Rasta & non-ST title)",
-      "keyRedFlags": [
-        "CGWB 2025 Over-Exploited block (Bargaon): valley-floor VES survey + 2.64L L HDPE talai mandatory"
-      ],
-      "rateSqftLow": 200,
-      "rateSqftMid": 290,
-      "rateSqftHigh": 390,
-      "dlcAgriSqft": "28-70",
-      "dlcConvertedSqft": "120-230",
-      "dlcPctOfMarket": "14%-24% (agri) / 42%-60% (converted)",
-      "ratesNormalized": {
-        "sqft": {
-          "low": 200,
-          "mid": 290,
-          "high": 390
-        },
-        "kachchaBigha": {
-          "low": 3484800,
-          "mid": 5052960,
-          "high": 6795360
-        },
-        "puccaBigha": {
-          "low": 5445000,
-          "mid": 7895250,
-          "high": 10617750
-        },
-        "acre": {
-          "low": 8712000,
-          "mid": 12632400,
-          "high": 16988400
-        },
-        "hectare": {
-          "low": 21527800,
-          "mid": 31215310,
-          "high": 41979210
+      "overallRank": 4,
+      "archetypeRank": 4,
+      "isTop5": true,
+      "resaleProfile": {
+        "resaleScore": 78,
+        "resaleRank": 7,
+        "liquidityTier": "Medium-High",
+        "estimatedExitMonths": "5–9 mo",
+        "primaryBuyerPool": "Value-seeking NH-27 farmhouse buyers priced out of Iswal",
+        "exitFrictionNote": "Good spillover liquidity from Iswal at ₹310/sq ft; written UDA TP zone letter boosts buyer confidence.",
+        "subScores": {
+          "buyerPoolDepth": 76,
+          "highwayVisibility": 80,
+          "titleTransferability": 74,
+          "ticketFlexibility": 88
         }
       },
-      "achievableSqftAt105L": 36207,
+      "schoolProfile": {
+        "schoolScore": 91,
+        "schoolRank": 3,
+        "availabilityTier": "Excellent (Hub Access)",
+        "nearestSchoolName": "Seedling Modern Public School",
+        "nearestSchoolBoard": "CBSE",
+        "nearestSchoolLocation": "Sapetia / Bedla Rd",
+        "nearestSchoolRoadKm": 12.4,
+        "nearestSchoolDriveMin": 19,
+        "schoolsWithin25MinCount": 2,
+        "schoolsWithin35MinCount": 10,
+        "schoolsWithin40MinCount": 13,
+        "schoolBusCoverage": "Highway Pick-Up Point",
+        "commuteNote": "Quick feeder onto NH-27/Badgaon gives 19–29 min morning access to Seedling Sapetia, The Study Badi, St. Mary's & DPS Bhuwana.",
+        "localRuralOptions": "Badgaon/Sapetia corridor schools + active NH-27 school-bus pick-up points.",
+        "subScores": {
+          "nearestProximity": 88,
+          "availabilityDepth": 98,
+          "busCorridorFeasibility": 84
+        },
+        "nearestSchoolsList": [
+          {
+            "name": "Seedling Modern Public School",
+            "board": "CBSE",
+            "location": "Sapetia / Bedla Rd",
+            "roadKm": 12.4,
+            "driveMin": 19
+          },
+          {
+            "name": "The Study Sr. Sec. School",
+            "board": "CBSE",
+            "location": "Badi / Hawala Kalan",
+            "roadKm": 12.4,
+            "driveMin": 19
+          },
+          {
+            "name": "St. Mary's Convent School",
+            "board": "CBSE",
+            "location": "New Fatehpura",
+            "roadKm": 16.6,
+            "driveMin": 27
+          },
+          {
+            "name": "Witty International School",
+            "board": "CBSE",
+            "location": "Sukher (NH-58 Entry)",
+            "roadKm": 17.0,
+            "driveMin": 27
+          }
+        ]
+      }
+    },
+    {
+      "id": "karanpur",
+      "name": "Karanpur (Vallabhnagar Dam Belt)",
+      "corridor": "East (Vallabhnagar)",
+      "corridorId": "east_ne_clean",
+      "archetype": "fertile-flat",
+      "tehsil": "Vallabhnagar",
+      "district": "Udaipur",
+      "lat": 24.65337,
+      "lng": 73.94537,
+      "straightLineKm": 24.72,
+      "roadKm": 28.0,
+      "outerRimFlag": false,
+      "cgwbBlock": "Bhindar",
+      "cgwbStatus2025": "Critical",
+      "cgwbStageNote": "90–100% Critical (2023–2025; large 3,150 Ham base)",
+      "mayJuneStressScore": 79,
+      "twelveMonthWaterScore": 83,
+      "borewellDepthFt": "250–380 ft",
+      "preMonsoonRisk": "Low (strongest May–June agricultural water stability among flat belts thanks to Vallabhnagar Dam recharge influence & Critical Bhindar block)",
+      "surfaceWaterRecharge": "Vallabhnagar Dam (30.46 MCM medium irrigation reservoir ~5.5 km NE) + canal/tank seepage network (positioned NORTH of Berach/Udaisagar outflow — clean!)",
+      "waterQualityRisk": "Moderate (typical 600–1,300 mg/L TDS; test Fluoride & agricultural Nitrate before potable use; 14.2 km ENE of Debari & north of Berach outflow). AAI NOISE CAUTION: Sits 6.59 km at 53.7° ENE of Dabok ARP (24.6183, 73.8928) — only 18.3° off RWY 26 centerline — Moderate–High AAI CCZM / mandatory on-site jet-noise check!",
+      "terrainAndView": "Broad, deep flat fertile agricultural plain with distant low eastern Mewar horizon (minimal hill drama — pure farming/dairy powerhouse, lower Airbnb appeal).",
+      "soilAndOrganicSuitability": "Deep alluvial / clay-loam agricultural soil (2–4+ m depth) — Tier-1 organic vegetable, orchard, green fodder (berseem/lucerne/napier) & dairy productivity.",
+      "hydrogeologicalJustification": "Highest-scoring Archetype B (fertile-flat) benchmark: Critical Bhindar/Vallabhnagar block (not Over-Exploited), direct regional recharge from 30.46 MCM Vallabhnagar reservoir, deep clay-loam soils, and clean separation north of Berach/Udaisagar outflow. Mandatory livability caveat: 6.59 km ENE (53.7°, only 18.3° off RWY 26 centerline) of Dabok Airport — verify AAI CCZM & on-site aircraft noise before buying.",
+      "nearestSajjangarhEszEdgeKm": 27.95,
+      "nearestExclusionKm": 27.95,
+      "nearestExclusionName": "Sajjangarh ESZ (Edge)",
+      "dabokArpDistanceKm": 6.59,
+      "dabokArpBearingDeg": 53.7,
+      "aaiAirportNoiseFlag": "MODERATE-HIGH (6.59 km @ 53.7° ENE of Dabok ARP — 18.3° off RWY 26 centerline; verify jet noise on-site & check AAI CCZM)",
+      "microSitingCondition": null,
+      "authorityStatus": "Gram Panchayat (Active Elected GP Oct 2026; Outside UDA)",
+      "jurisdictionType": "gram-panchayat",
+      "legalRiskLevel": "Low",
+      "masterPlanZoneNote": "Active Vallabhnagar Gram Panchayat (PIN 313601); outside UDA 2031 & 2025/26 expansion. Top fertile-flat water belt (24.72 km SL / ~28-30 km road).",
+      "environmentalAaiFlags": [
+        "MODERATE-HIGH AAI RWY 26 NOISE / CCZM CHECK: Located 6.59 km at 53.7° ENE of Dabok Airport ARP (24.6183, 73.8928) — only 18.3° north of RWY 26 centerline (NOT perpendicular!). Mandatory on-site evening jet-noise test + AAI NOCAS verification.",
+        "Clear of Debari smelter & Udaisagar outflow"
+      ],
+      "section42Risk": "Low (Predominantly General/OBC farming titles)",
+      "conversionRoute": "Rural 2026 Rules (SDO Vallabhnagar — fast online Form-A/B up to 1,000 sq m residential @ 5% DLC + Rs 2,000)",
+      "legalVerdict": "Favorable — AAI Noise Check (Clean rural GP & title; mandatory on-site RWY 26 jet-noise & NOCAS check)",
+      "keyRedFlags": [
+        "Dabok Airport RWY 26 proximity (6.59 km @ 53.7° ENE): on-site evening flight noise & AAI CCZM check"
+      ],
+      "rateSqftLow": 170,
+      "rateSqftMid": 230,
+      "rateSqftHigh": 310,
+      "dlcAgriSqft": "22-55",
+      "dlcConvertedSqft": "105-195",
+      "dlcPctOfMarket": "12%-24% (agri) / 45%-63% (converted)",
+      "ratesNormalized": {
+        "sqft": {
+          "low": 170,
+          "mid": 230,
+          "high": 310
+        },
+        "kachchaBigha": {
+          "low": 2962080,
+          "mid": 4007520,
+          "high": 5401440
+        },
+        "puccaBigha": {
+          "low": 4628250,
+          "mid": 6261750,
+          "high": 8439750
+        },
+        "acre": {
+          "low": 7405200,
+          "mid": 10018800,
+          "high": 13503600
+        },
+        "hectare": {
+          "low": 18298630,
+          "mid": 24756970,
+          "high": 33368090
+        }
+      },
+      "achievableSqftAt105L": 45652,
       "achievableSqftRange100To115L": [
-        34483,
-        39655
+        43478,
+        50000
       ],
       "sweetSpotFit": true,
       "liquidity": "Medium",
-      "appreciation5yrCagr": "9%-12%",
-      "marketNotes": "Agricultural-valley pocket off NH-27. Good value for larger 34,000-40,000 sq ft homesteads; verify approach road width and water table.",
-      "cityCenterMin": "28-40",
-      "airportMin": "42-55",
-      "nearestHospitals": "Pacific Medical College Bhilo Ka Bedla (18-25 min), Paras JK Shobhagpura (25-35 min), GBH American (28-38 min)",
-      "nearestSchools": "Seedling Sapetia (20-28 min), Rockwoods Chitrakoot Nagar (24-34 min), DPS Bhuwana (25-35 min)",
-      "roadQuality": "Very Good (4-lane NH-27 Gogunda Highway; Ghasiyar/Loshing add 3-6 km rural spur)",
-      "internetConnectivity": "Jio/Airtel 5G reliable on NH-27 (Iswal); AirFiber feasible on highway belt; patchy in interior hill pockets (Ghasiyar/Loshing — test on-site)",
-      "livabilityScore10": 7.4,
-      "airbnbTier": "hill-valley",
-      "airbnbBaseAnnualNetInr": 439066,
-      "airbnbBaseMonthlyNetInr": 36589,
-      "scores": {
-        "waterSecurity": 66,
-        "legalClarity": 76,
-        "budgetValue": 92,
-        "livabilityConnectivity": 74,
-        "airbnbScenicAppeal": 76,
-        "soilFarmingSuitability": 77
-      },
-      "compositeScore": 75.7,
-      "summaryTakeaway": "Quiet outer NW valley (29 km road, 36.2k sq ft @ ₹290/sq ft) with cleaner rural character; verify outside UDA 70-village gazette, Protected Forest edge, and Bargaon OE valley recharge.",
-      "overallRank": 10,
-      "archetypeRank": 7,
-      "isTop5": false
-    },
-    {
-      "id": "ghasa",
-      "name": "Ghasa",
-      "corridor": "NE-Clean (Ghasa/Mavli)",
-      "corridorId": "east_ne_clean",
-      "archetype": "fertile-flat",
-      "tehsil": "Ghasa",
-      "district": "Udaipur",
-      "lat": 24.7662,
-      "lng": 73.82508,
-      "straightLineKm": 23.1,
-      "roadKm": 27.0,
-      "outerRimFlag": false,
-      "cgwbBlock": "Mavli",
-      "cgwbStatus2025": "Over-Exploited",
-      "cgwbStageNote": "131.47% Over-Exploited (2023 verified; OE 2025)",
-      "mayJuneStressScore": 58,
-      "twelveMonthWaterScore": 68,
-      "borewellDepthFt": "350–480 ft",
-      "preMonsoonRisk": "Moderate–High (Mavli 131.47% OE block; select parcels near village talabs/buried pediment & pair with 2.65L-L HDPE talai)",
-      "surfaceWaterRecharge": "Ghasa village tanks & seasonal streams draining NE toward Banas basin",
-      "waterQualityRisk": "Moderate (600–1,600 mg/L TDS; sporadic geogenic Fluoride/Nitrate in Bhilwara gneiss — NABL lab test + RO required)",
-      "terrainAndView": "Expansive, peaceful flat fertile farmland (~27 km NE, Tehsil HQ); zero airport noise (18 km NNW of Dabok) and zero industrial proximity (17.7 km N of Debari).",
-      "soilAndOrganicSuitability": "Deep clay-loam agricultural plain (ideal for 1-acre organic farm + 8–10 cow dairy + fodder self-sufficiency).",
-      "hydrogeologicalJustification": "Ultra-clean Gram Panchayat title & deep organic-farming soil completely clear of all industrial/airport plumes, tempered honestly by Mavli block's 131.47% Over-Exploited extraction stress.",
-      "nearestSajjangarhEszEdgeKm": 21.71,
-      "nearestExclusionKm": 21.71,
-      "nearestExclusionName": "Sajjangarh ESZ (Edge)",
-      "dabokArpDistanceKm": 17.81,
-      "dabokArpBearingDeg": 337.4,
-      "aaiAirportNoiseFlag": "LOW / CLEAR",
-      "microSitingCondition": null,
-      "authorityStatus": "Gram Panchayat (Outside UDA)",
-      "jurisdictionType": "gram-panchayat",
-      "legalRiskLevel": "Low",
-      "masterPlanZoneNote": "Tehsil HQ (23.1 km SL / 27 km road NE); outside MP 2031.",
-      "environmentalAaiFlags": [
-        "Clear of industrial plumes, ESZs, & Dabok RWY 08/26 flight path (17.81 km at 337.4° NNW of ARP)"
-      ],
-      "section42Risk": "Low",
-      "conversionRoute": "Rural 2026 Rules (SDO)",
-      "legalVerdict": "Highly Favorable (Clean rural conversion & General/OBC titles)",
-      "keyRedFlags": [
-        "CGWB 2025 Over-Exploited block (Mavli): valley-floor VES survey + 2.64L L HDPE talai mandatory"
-      ],
-      "rateSqftLow": 150,
-      "rateSqftMid": 210,
-      "rateSqftHigh": 280,
-      "dlcAgriSqft": "20-50",
-      "dlcConvertedSqft": "95-180",
-      "dlcPctOfMarket": "13%-24% (agri) / 45%-64% (converted)",
-      "ratesNormalized": {
-        "sqft": {
-          "low": 150,
-          "mid": 210,
-          "high": 280
-        },
-        "kachchaBigha": {
-          "low": 2613600,
-          "mid": 3659040,
-          "high": 4878720
-        },
-        "puccaBigha": {
-          "low": 4083750,
-          "mid": 5717250,
-          "high": 7623000
-        },
-        "acre": {
-          "low": 6534000,
-          "mid": 9147600,
-          "high": 12196800
-        },
-        "hectare": {
-          "low": 16145850,
-          "mid": 22604190,
-          "high": 30138920
-        }
-      },
-      "achievableSqftAt105L": 50000,
-      "achievableSqftRange100To115L": [
-        47619,
-        54762
-      ],
-      "sweetSpotFit": true,
-      "liquidity": "Low-Medium",
-      "appreciation5yrCagr": "7%-10%",
-      "marketNotes": "Classic fertile Mewar plain (Manduthal/Ghasa Road). Excellent for cow-fodder & orchard productivity, weak scenic/Airbnb pull.",
+      "appreciation5yrCagr": "8%-12%",
+      "marketNotes": "Active Vallabhnagar Gram Panchayat (Rural Rules 2026) & #1 overall water security village. Live 2026 Vallabhnagar/Karanpur portal comps: 25k sq ft raw agri @ ₹148/sq ft, 3 Bigha General Agri @ ₹90L (~₹172/sq ft); road-ready farmhouse plots ₹170-310/sq ft (₹1.00-1.15 Cr buys ~43.5k-50k sq ft / ~1.0-1.15 acre). CAUTION FLAG: Sits 6.59 km at 53.7 deg ENE of Dabok ARP (only 18.3 deg off RWY 26 centerline) — mandatory on-site evening jet-noise check + AAI CCZM/NOCAS check.",
       "cityCenterMin": "30-50",
       "airportMin": "8-25",
       "nearestHospitals": "Geetanjali Medical College (22-38 min via bypass), Paras JK Shobhagpura (25-42 min), GBH Bedwas / Pacific Dental Debari (15-28 min)",
-      "nearestSchools": "DPS Udaipur Bhuwana/Pratap Nagar Bypass (20-35 min), MDS Pratap Nagar (18-32 min), Rockwoods (25-40 min)",
+      "nearestSchools": "MDS Public School (23.8 km / ~33 min), KV No. 1 Pratap Nagar (25.5 km / ~36 min), Rockwoods High School (27.1 km / ~38 min), DPS Udaipur (28.2 km / ~40 min)",
       "roadQuality": "Very Good (6-lane NH-27 for Bhatewar; Dabok-Vallabhnagar link for Karanpur [verify RWY 26 jet noise @ 6.59 km ENE]; 2-lane SH-9 for Khemli/Ghasa/Palana; SH-32/Kurabad Rd for Kurabad)",
       "internetConnectivity": "Strong Jio/Airtel 5G & AirFiber in Dabok, Khemli, Bhatewar, Mavli; wired FTTH in Dabok/Mavli towns",
-      "livabilityScore10": 7.3,
+      "livabilityScore10": 7.8,
       "airbnbTier": "fertile-flat",
       "airbnbBaseAnnualNetInr": 133187,
       "airbnbBaseMonthlyNetInr": 11099,
       "scores": {
-        "waterSecurity": 62,
-        "legalClarity": 88,
+        "waterSecurity": 81,
+        "legalClarity": 78,
         "budgetValue": 90,
-        "livabilityConnectivity": 73,
-        "airbnbScenicAppeal": 50,
-        "soilFarmingSuitability": 88
+        "livabilityConnectivity": 78,
+        "airbnbScenicAppeal": 58,
+        "soilFarmingSuitability": 94,
+        "resaleLiquidity": 74,
+        "schoolAccess": 55
       },
-      "compositeScore": 75.0,
-      "summaryTakeaway": "Clean NE agrarian flatland (27 km road, 50k sq ft @ ₹210/sq ft) with zero airport/industrial impact and clean Gram Panchayat titles; penalized by 131.5% Over-Exploited Mavli aquifer.",
-      "overallRank": 11,
-      "archetypeRank": 4,
-      "isTop5": false
+      "compositeScore": 77.4,
+      "summaryTakeaway": "#1 Fertile-Flat & #1 overall water security (79/83, Critical Bhindar near Vallabhnagar Dam): deep alluvial soil, clean Gram Panchayat General/OBC titles, >1 acre at ₹230/sq ft; requires on-site RWY 26 jet-noise check (6.59 km ENE).",
+      "overallRank": 5,
+      "archetypeRank": 1,
+      "isTop5": true,
+      "resaleProfile": {
+        "resaleScore": 74,
+        "resaleRank": 12,
+        "liquidityTier": "Medium",
+        "estimatedExitMonths": "6–12 mo",
+        "primaryBuyerPool": "Serious organic-farm/dairy buyers, airport-corridor investors & Vallabhnagar locals",
+        "exitFrictionNote": "Clean GP title & #1 water draw serious farm buyers; RWY 26 jet noise limits luxury retreat resale pool.",
+        "subScores": {
+          "buyerPoolDepth": 66,
+          "highwayVisibility": 74,
+          "titleTransferability": 80,
+          "ticketFlexibility": 86
+        }
+      },
+      "schoolProfile": {
+        "schoolScore": 55,
+        "schoolRank": 10,
+        "availabilityTier": "Moderate (Single-Corridor)",
+        "nearestSchoolName": "MDS Public School",
+        "nearestSchoolBoard": "CBSE",
+        "nearestSchoolLocation": "Pratap Nagar (Dheekli Rd)",
+        "nearestSchoolRoadKm": 23.8,
+        "nearestSchoolDriveMin": 33,
+        "schoolsWithin25MinCount": 0,
+        "schoolsWithin35MinCount": 1,
+        "schoolsWithin40MinCount": 4,
+        "schoolBusCoverage": "Highway Pick-Up Point",
+        "commuteNote": "4-lane NH-27 past Dabok Airport connects to MDS Pratap Nagar (~33 min), KV-1 (~36 min) & Rockwoods/DPS Bypass (~38–39 min).",
+        "localRuralOptions": "Dabok / Vallabhnagar local schools + NH-27 Dabok bus pick-up for Pratap Nagar CBSE schools.",
+        "subScores": {
+          "nearestProximity": 63,
+          "availabilityDepth": 35,
+          "busCorridorFeasibility": 74
+        },
+        "nearestSchoolsList": [
+          {
+            "name": "MDS Public School",
+            "board": "CBSE",
+            "location": "Pratap Nagar (Dheekli Rd)",
+            "roadKm": 23.8,
+            "driveMin": 33
+          },
+          {
+            "name": "KV No. 1 Pratap Nagar",
+            "board": "CBSE",
+            "location": "Pratap Nagar",
+            "roadKm": 25.5,
+            "driveMin": 36
+          },
+          {
+            "name": "Rockwoods High School",
+            "board": "CBSE",
+            "location": "Chitrakoot Nagar Bypass",
+            "roadKm": 27.1,
+            "driveMin": 38
+          },
+          {
+            "name": "DPS Udaipur",
+            "board": "CBSE",
+            "location": "Bhuwana–Pratapnagar Bypass",
+            "roadKm": 28.2,
+            "driveMin": 40
+          }
+        ]
+      }
+    },
+    {
+      "id": "bhatewar",
+      "name": "Bhatewar",
+      "corridor": "East (NH-27)",
+      "corridorId": "east_ne_clean",
+      "archetype": "fertile-flat",
+      "tehsil": "Vallabhnagar",
+      "district": "Udaipur",
+      "lat": 24.61725,
+      "lng": 74.00893,
+      "straightLineKm": 30.18,
+      "roadKm": 33.0,
+      "outerRimFlag": true,
+      "cgwbBlock": "Bhindar",
+      "cgwbStatus2025": "Critical",
+      "cgwbStageNote": "90–100% Critical (2023–2025; outer 30 km rim)",
+      "mayJuneStressScore": 71,
+      "twelveMonthWaterScore": 77,
+      "borewellDepthFt": "280–420 ft",
+      "preMonsoonRisk": "Low–Moderate (Critical Bhindar block + Vallabhnagar reservoir 7 km NW & village tanks sustain valley wells, though pre-monsoon DTW can reach 14–20 m)",
+      "surfaceWaterRecharge": "Vallabhnagar Dam regional command (~7 km NW) + Bhatewar/Dharta watershed tanks",
+      "waterQualityRisk": "Moderate (700–1,500 mg/L TDS; sporadic geogenic Fluoride & agricultural Nitrate — NABL test mandatory; AAI NOISE CHECK: 11.74 km at 90.5° E of Dabok ARP along RWY 26 approach — verify aircraft noise on-site)",
+      "terrainAndView": "Flat, open Mewar agricultural plain right on 4-lane NH-27/76 Chittorgarh highway; zero hills (fast highway access, weak Airbnb scenic appeal).",
+      "soilAndOrganicSuitability": "Deep fertile clay-loam plains (CGWB/Dharta watershed monitoring station exists directly at Bhatewar!) — top-grade farming & dairy land.",
+      "hydrogeologicalJustification": "Proven CGWB/Dharta-watershed agricultural hub in Critical Bhindar block with 4-lane NH-27 access and deep fertile soils. Noted caveats: sits right on the 30 km outer boundary (~30.2 km SL) and aligns ~11.6 km east of Dabok RWY 26 (verify jet noise on-site).",
+      "nearestSajjangarhEszEdgeKm": 33.99,
+      "nearestExclusionKm": 33.99,
+      "nearestExclusionName": "Sajjangarh ESZ (Edge)",
+      "dabokArpDistanceKm": 11.74,
+      "dabokArpBearingDeg": 90.5,
+      "aaiAirportNoiseFlag": "MODERATE (11.74 km @ 90.5° E of Dabok ARP — aligned with RWY 26 approach; check jet noise on-site)",
+      "microSitingCondition": null,
+      "authorityStatus": "Gram Panchayat (Outside UDA)",
+      "jurisdictionType": "gram-panchayat",
+      "legalRiskLevel": "Low",
+      "masterPlanZoneNote": "Elected Gram Panchayat (Oct 2026; LGD 106730); outside UDA. Outer 30 km rim (30.2 km SL / 33 km road; target western GP edge ~29-30 km).",
+      "environmentalAaiFlags": [
+        "AAI FUNNEL/NOISE CHECK: 11.74 km at 90.5° E of Dabok ARP (18.5° S of RWY 26 centerline) — verify on-site jet approach noise & AAI CCZM",
+        "NH-27/76 highway setback",
+        "Clear of Debari/Ayad"
+      ],
+      "section42Risk": "Low",
+      "conversionRoute": "Rural 2026 Rules (SDO Vallabhnagar)",
+      "legalVerdict": "Favorable (Verify RWY 26 approach noise on-site)",
+      "keyRedFlags": [
+        "Dabok Airport RWY 26 proximity (11.74 km @ 90.5° E): on-site evening flight noise & AAI CCZM check",
+        "Outer 30 km rim (33.0 km road to village HQ): target western/near-side GP parcels (~28–30 km)"
+      ],
+      "rateSqftLow": 180,
+      "rateSqftMid": 250,
+      "rateSqftHigh": 350,
+      "dlcAgriSqft": "28-65",
+      "dlcConvertedSqft": "125-230",
+      "dlcPctOfMarket": "15%-26% (agri) / 50%-66% (converted)",
+      "ratesNormalized": {
+        "sqft": {
+          "low": 180,
+          "mid": 250,
+          "high": 350
+        },
+        "kachchaBigha": {
+          "low": 3136320,
+          "mid": 4356000,
+          "high": 6098400
+        },
+        "puccaBigha": {
+          "low": 4900500,
+          "mid": 6806250,
+          "high": 9528750
+        },
+        "acre": {
+          "low": 7840800,
+          "mid": 10890000,
+          "high": 15246000
+        },
+        "hectare": {
+          "low": 19375020,
+          "mid": 26909750,
+          "high": 37673650
+        }
+      },
+      "achievableSqftAt105L": 42000,
+      "achievableSqftRange100To115L": [
+        40000,
+        46000
+      ],
+      "sweetSpotFit": true,
+      "liquidity": "Medium-High",
+      "appreciation5yrCagr": "9%-12%",
+      "marketNotes": "On NH-48/NH-27 Chittorgarh Highway (~12-15 min east of Airport). Bulk 6-15 bigha agri lists ₹92-200/sq ft; highway-front commercial reaches ₹1,000-1,250/sq ft; clean interior/link-road farmhouse plots fit ₹180-350/sq ft.",
+      "cityCenterMin": "30-50",
+      "airportMin": "8-25",
+      "nearestHospitals": "Geetanjali Medical College (22-38 min via bypass), Paras JK Shobhagpura (25-42 min), GBH Bedwas / Pacific Dental Debari (15-28 min)",
+      "nearestSchools": "MDS Public School (29.6 km / ~38 min), KV No. 1 Pratap Nagar (31.2 km / ~40 min), Rockwoods High School (32.8 km / ~43 min), DPS Udaipur (34.0 km / ~45 min)",
+      "roadQuality": "Very Good (6-lane NH-27 for Bhatewar; Dabok-Vallabhnagar link for Karanpur [verify RWY 26 jet noise @ 6.59 km ENE]; 2-lane SH-9 for Khemli/Ghasa/Palana; SH-32/Kurabad Rd for Kurabad)",
+      "internetConnectivity": "Strong Jio/Airtel 5G & AirFiber in Dabok, Khemli, Bhatewar, Mavli; wired FTTH in Dabok/Mavli towns",
+      "livabilityScore10": 7.7,
+      "airbnbTier": "fertile-flat",
+      "airbnbBaseAnnualNetInr": 133187,
+      "airbnbBaseMonthlyNetInr": 11099,
+      "scores": {
+        "waterSecurity": 73,
+        "legalClarity": 82,
+        "budgetValue": 90,
+        "livabilityConnectivity": 77,
+        "airbnbScenicAppeal": 56,
+        "soilFarmingSuitability": 92,
+        "resaleLiquidity": 80,
+        "schoolAccess": 47
+      },
+      "compositeScore": 75.8,
+      "summaryTakeaway": "Strong Fertile-Flat runner-up: 4-lane NH-27 speed + Critical Bhindar soil/water (71/77) + 42k sq ft at ₹250/sq ft; outer 30 km rim with mild RWY 26 flight-path check (11.74 km E).",
+      "overallRank": 6,
+      "archetypeRank": 2,
+      "isTop5": false,
+      "resaleProfile": {
+        "resaleScore": 80,
+        "resaleRank": 4,
+        "liquidityTier": "Medium-High",
+        "estimatedExitMonths": "5–9 mo",
+        "primaryBuyerPool": "NH-27 highway investors, logistics-adjacent agri buyers & Udaipur families",
+        "exitFrictionNote": "Best resale among Fertile-Flat picks: 4-lane NH-27 frontage + clean General/OBC GP titles.",
+        "subScores": {
+          "buyerPoolDepth": 72,
+          "highwayVisibility": 82,
+          "titleTransferability": 86,
+          "ticketFlexibility": 84
+        }
+      },
+      "schoolProfile": {
+        "schoolScore": 47,
+        "schoolRank": 14,
+        "availabilityTier": "Moderate (Single-Corridor)",
+        "nearestSchoolName": "MDS Public School",
+        "nearestSchoolBoard": "CBSE",
+        "nearestSchoolLocation": "Pratap Nagar (Dheekli Rd)",
+        "nearestSchoolRoadKm": 29.6,
+        "nearestSchoolDriveMin": 38,
+        "schoolsWithin25MinCount": 0,
+        "schoolsWithin35MinCount": 0,
+        "schoolsWithin40MinCount": 2,
+        "schoolBusCoverage": "Highway Pick-Up Point",
+        "commuteNote": "Fast 4-lane NH-27 highway makes MDS Pratap Nagar (~38 min) & KV-1 (~40 min) reachable despite 33 km distance; verify NH-27 bus stop.",
+        "localRuralOptions": "Vallabhnagar / Bhatewar local schools + NH-27 highway pick-up toward Pratap Nagar.",
+        "subScores": {
+          "nearestProximity": 54,
+          "availabilityDepth": 25,
+          "busCorridorFeasibility": 72
+        },
+        "nearestSchoolsList": [
+          {
+            "name": "MDS Public School",
+            "board": "CBSE",
+            "location": "Pratap Nagar (Dheekli Rd)",
+            "roadKm": 29.6,
+            "driveMin": 38
+          },
+          {
+            "name": "KV No. 1 Pratap Nagar",
+            "board": "CBSE",
+            "location": "Pratap Nagar",
+            "roadKm": 31.2,
+            "driveMin": 40
+          },
+          {
+            "name": "Rockwoods High School",
+            "board": "CBSE",
+            "location": "Chitrakoot Nagar Bypass",
+            "roadKm": 32.8,
+            "driveMin": 43
+          },
+          {
+            "name": "DPS Udaipur",
+            "board": "CBSE",
+            "location": "Bhuwana–Pratapnagar Bypass",
+            "roadKm": 34.0,
+            "driveMin": 45
+          }
+        ]
+      }
+    },
+    {
+      "id": "popalti",
+      "name": "Popalti (Outer Valley)",
+      "corridor": "SW / West-Outer (Jhadol Rd)",
+      "corridorId": "nw_west_outer",
+      "archetype": "hill-valley",
+      "tehsil": "Barapal",
+      "district": "Udaipur",
+      "lat": 24.52708,
+      "lng": 73.5957,
+      "straightLineKm": 13.48,
+      "roadKm": 17.0,
+      "outerRimFlag": false,
+      "cgwbBlock": "Girwa_Rural",
+      "cgwbStatus2025": "Critical",
+      "cgwbStageNote": "90–100% Critical (2023–2025)",
+      "mayJuneStressScore": 67,
+      "twelveMonthWaterScore": 72,
+      "borewellDepthFt": "250–420 ft",
+      "preMonsoonRisk": "Moderate (strong along Nandeshwar–Wakal seasonal stream valley; HIGH dry-bore risk on adjacent rocky hilltops)",
+      "surfaceWaterRecharge": "Nandeshwar–Wakal seasonal stream corridor & check-dams",
+      "waterQualityRisk": "Low (clean rural watershed, 350–850 mg/L TDS, clear of industrial belts)",
+      "terrainAndView": "Scenic undulating Aravalli valley 17 km SW (removed from UDA Oct 2026); ~5.2 km SW of Sajjangarh ESZ southern tip — clean forested hills backdrop.",
+      "soilAndOrganicSuitability": "Variable: good clay-loam in narrow stream bottoms, but shallow rocky quartzite/phyllite on uplands (strictly reject elevated plots!).",
+      "hydrogeologicalJustification": "Attractive Critical-block Gram Panchayat with clean water and strong price fit, but highly micro-topography sensitive: valley-floor parcels near the seasonal stream perform well while nearby rocky slopes fail in May.",
+      "nearestSajjangarhEszEdgeKm": 5.75,
+      "nearestExclusionKm": 5.75,
+      "nearestExclusionName": "Sajjangarh ESZ (Edge)",
+      "dabokArpDistanceKm": 31.71,
+      "dabokArpBearingDeg": 251.4,
+      "aaiAirportNoiseFlag": "LOW / CLEAR",
+      "microSitingCondition": null,
+      "authorityStatus": "Gram Panchayat (REMOVED from UDA Oct 2026)",
+      "jurisdictionType": "gram-panchayat",
+      "legalRiskLevel": "Moderate",
+      "masterPlanZoneNote": "Removed from UDA in Oct 2026 along with Alsigarh & Fanda; returned to Gram Panchayat (13.5 km SL / 17 km road).",
+      "environmentalAaiFlags": [
+        "Cleanly outside Sajjangarh ESZ (5.75 km SW of ESZ vertex E12)",
+        "Aravalli hills & seasonal streams"
+      ],
+      "section42Risk": "High (Tribal/ST belt — strict 30-yr chain check)",
+      "conversionRoute": "Rural 2026 Rules (SDO Girwa/Barapal)",
+      "legalVerdict": "Conditional (Verify General/OBC title & >=30 ft Katan Rasta on valley floor)",
+      "keyRedFlags": [
+        "Section 42 ST/SC title vigilance (High (Tribal/ST belt — strict 30-yr chain check)): verify unbroken General/OBC Jamabandi chain"
+      ],
+      "rateSqftLow": 220,
+      "rateSqftMid": 310,
+      "rateSqftHigh": 420,
+      "dlcAgriSqft": "28-68",
+      "dlcConvertedSqft": "130-250",
+      "dlcPctOfMarket": "13%-22% (agri) / 42%-60% (converted)",
+      "ratesNormalized": {
+        "sqft": {
+          "low": 220,
+          "mid": 310,
+          "high": 420
+        },
+        "kachchaBigha": {
+          "low": 3833280,
+          "mid": 5401440,
+          "high": 7318080
+        },
+        "puccaBigha": {
+          "low": 5989500,
+          "mid": 8439750,
+          "high": 11434500
+        },
+        "acre": {
+          "low": 9583200,
+          "mid": 13503600,
+          "high": 18295200
+        },
+        "hectare": {
+          "low": 23680580,
+          "mid": 33368090,
+          "high": 45208380
+        }
+      },
+      "achievableSqftAt105L": 33871,
+      "achievableSqftRange100To115L": [
+        32258,
+        37097
+      ],
+      "sweetSpotFit": true,
+      "liquidity": "Medium",
+      "appreciation5yrCagr": "9%-12%",
+      "marketNotes": "Scenic SH-50 Jhadol corridor pocket, closer to city than Alsigarh with gentler access. Verify non-ST General Khatedar title and UDA/forest buffers.",
+      "cityCenterMin": "32-48",
+      "airportMin": "55-75",
+      "nearestHospitals": "Geetanjali Medical College NH-48 (35-50 min), GBH American / MB Govt Hospital (35-48 min)",
+      "nearestSchools": "Maharana Mewar Public School (13.5 km / ~29 min), St. Anthony's Sr. Sec. School (15.8 km / ~34 min), St. Mary's Convent School (15.9 km / ~34 min), The Study Sr. Sec. School (17.0 km / ~37 min)",
+      "roadQuality": "Moderate (winding 2-lane hill roads via Sisarma/Nai or SH-50 Jhadol Rd; slower in monsoon/night)",
+      "internetConnectivity": "4G/5G uneven in hill shadows; AirFiber requires clear line-of-sight to tower; no wired FTTH in deep valley",
+      "livabilityScore10": 7.0,
+      "airbnbTier": "hill-valley",
+      "airbnbBaseAnnualNetInr": 439066,
+      "airbnbBaseMonthlyNetInr": 36589,
+      "scores": {
+        "waterSecurity": 69,
+        "legalClarity": 74,
+        "budgetValue": 94,
+        "livabilityConnectivity": 70,
+        "airbnbScenicAppeal": 80,
+        "soilFarmingSuitability": 76,
+        "resaleLiquidity": 76,
+        "schoolAccess": 63
+      },
+      "compositeScore": 75.3,
+      "summaryTakeaway": "Close-in SW Aravalli valley (17 km road) removed from UDA in Oct 2026 with strong budget fit (33.9k sq ft @ ₹310/sq ft); cleanly 5.75 km SW of Sajjangarh ESZ; enforce strict Sec 42 title & valley-floor checks.",
+      "overallRank": 7,
+      "archetypeRank": 5,
+      "isTop5": false,
+      "resaleProfile": {
+        "resaleScore": 76,
+        "resaleRank": 10,
+        "liquidityTier": "Medium",
+        "estimatedExitMonths": "6–10 mo",
+        "primaryBuyerPool": "Close-in weekend-home buyers (17 km from city) & Jhadol Rd investors",
+        "exitFrictionNote": "Close city distance + Oct 2026 GP removal help resale; High Sec 42 belt requires spotless title documentation.",
+        "subScores": {
+          "buyerPoolDepth": 74,
+          "highwayVisibility": 74,
+          "titleTransferability": 74,
+          "ticketFlexibility": 86
+        }
+      },
+      "schoolProfile": {
+        "schoolScore": 63,
+        "schoolRank": 9,
+        "availabilityTier": "Moderate (Single-Corridor)",
+        "nearestSchoolName": "Maharana Mewar Public School",
+        "nearestSchoolBoard": "CBSE",
+        "nearestSchoolLocation": "City Palace",
+        "nearestSchoolRoadKm": 13.5,
+        "nearestSchoolDriveMin": 29,
+        "schoolsWithin25MinCount": 0,
+        "schoolsWithin35MinCount": 3,
+        "schoolsWithin40MinCount": 7,
+        "schoolBusCoverage": "Verify / Car Drop Likely",
+        "commuteNote": "17 km to city via Jhadol Rd (Sisarma/Nai), reaching MMPS City Palace (~29 min), St. Anthony's & St. Mary's (~34 min); narrower road slows buses.",
+        "localRuralOptions": "Sisarma/Nai feeder schools; most families car-drop to Nai/Sisarma bus stop or directly to school.",
+        "subScores": {
+          "nearestProximity": 70,
+          "availabilityDepth": 52,
+          "busCorridorFeasibility": 66
+        },
+        "nearestSchoolsList": [
+          {
+            "name": "Maharana Mewar Public School",
+            "board": "CBSE",
+            "location": "City Palace",
+            "roadKm": 13.5,
+            "driveMin": 29
+          },
+          {
+            "name": "St. Anthony's Sr. Sec. School",
+            "board": "CBSE",
+            "location": "Govardhan Vilas / Baleecha NH-48",
+            "roadKm": 15.8,
+            "driveMin": 34
+          },
+          {
+            "name": "St. Mary's Convent School",
+            "board": "CBSE",
+            "location": "New Fatehpura",
+            "roadKm": 15.9,
+            "driveMin": 34
+          },
+          {
+            "name": "The Study Sr. Sec. School",
+            "board": "CBSE",
+            "location": "Badi / Hawala Kalan",
+            "roadKm": 17.0,
+            "driveMin": 37
+          }
+        ]
+      }
     },
     {
       "id": "khemli",
@@ -1453,7 +1501,7 @@
       "cityCenterMin": "30-50",
       "airportMin": "8-25",
       "nearestHospitals": "Geetanjali Medical College (22-38 min via bypass), Paras JK Shobhagpura (25-42 min), GBH Bedwas / Pacific Dental Debari (15-28 min)",
-      "nearestSchools": "DPS Udaipur Bhuwana/Pratap Nagar Bypass (20-35 min), MDS Pratap Nagar (18-32 min), Rockwoods (25-40 min)",
+      "nearestSchools": "MDS Public School (16.5 km / ~26 min), KV No. 1 Pratap Nagar (18.1 km / ~29 min), Rockwoods High School (19.7 km / ~32 min), DPS Udaipur (20.9 km / ~34 min)",
       "roadQuality": "Very Good (6-lane NH-27 for Bhatewar; Dabok-Vallabhnagar link for Karanpur [verify RWY 26 jet noise @ 6.59 km ENE]; 2-lane SH-9 for Khemli/Ghasa/Palana; SH-32/Kurabad Rd for Kurabad)",
       "internetConnectivity": "Strong Jio/Airtel 5G & AirFiber in Dabok, Khemli, Bhatewar, Mavli; wired FTTH in Dabok/Mavli towns",
       "livabilityScore10": 7.9,
@@ -1466,13 +1514,260 @@
         "budgetValue": 90,
         "livabilityConnectivity": 79,
         "airbnbScenicAppeal": 54,
-        "soilFarmingSuitability": 87
+        "soilFarmingSuitability": 87,
+        "resaleLiquidity": 78,
+        "schoolAccess": 74
       },
-      "compositeScore": 75.0,
+      "compositeScore": 75.3,
       "summaryTakeaway": "Fastest NE-Clean airport/city flatland (22 km road, perpendicular to Dabok RWY, 43.8k sq ft @ ₹240/sq ft) with cleanest General/OBC titles; 131.5% OE Mavli requires deep bore + lined talai + NABL F/TDS test.",
-      "overallRank": 12,
-      "archetypeRank": 5,
-      "isTop5": false
+      "overallRank": 8,
+      "archetypeRank": 3,
+      "isTop5": false,
+      "resaleProfile": {
+        "resaleScore": 78,
+        "resaleRank": 8,
+        "liquidityTier": "Medium-High",
+        "estimatedExitMonths": "5–10 mo",
+        "primaryBuyerPool": "Airport-belt commuters, Mavli Rd residential investors & clean-title farm buyers",
+        "exitFrictionNote": "Fastest airport-corridor GP resale with cleanest General/OBC titles; Mavli OE water tempers pure farm buyers.",
+        "subScores": {
+          "buyerPoolDepth": 70,
+          "highwayVisibility": 78,
+          "titleTransferability": 86,
+          "ticketFlexibility": 86
+        }
+      },
+      "schoolProfile": {
+        "schoolScore": 74,
+        "schoolRank": 7,
+        "availabilityTier": "Good (Highway Access)",
+        "nearestSchoolName": "MDS Public School",
+        "nearestSchoolBoard": "CBSE",
+        "nearestSchoolLocation": "Pratap Nagar (Dheekli Rd)",
+        "nearestSchoolRoadKm": 16.5,
+        "nearestSchoolDriveMin": 26,
+        "schoolsWithin25MinCount": 0,
+        "schoolsWithin35MinCount": 6,
+        "schoolsWithin40MinCount": 9,
+        "schoolBusCoverage": "Highway Pick-Up Point",
+        "commuteNote": "Reaches MDS Pratap Nagar, KV-1, Rockwoods & DPS Bypass in 26–34 min via Debari/Pratap Nagar corridor.",
+        "localRuralOptions": "Mavli Rd local CBSE options + JNV Mavli (~14 km) + Debari/Pratap Nagar highway bus points.",
+        "subScores": {
+          "nearestProximity": 75,
+          "availabilityDepth": 68,
+          "busCorridorFeasibility": 82
+        },
+        "nearestSchoolsList": [
+          {
+            "name": "MDS Public School",
+            "board": "CBSE",
+            "location": "Pratap Nagar (Dheekli Rd)",
+            "roadKm": 16.5,
+            "driveMin": 26
+          },
+          {
+            "name": "KV No. 1 Pratap Nagar",
+            "board": "CBSE",
+            "location": "Pratap Nagar",
+            "roadKm": 18.1,
+            "driveMin": 29
+          },
+          {
+            "name": "Rockwoods High School",
+            "board": "CBSE",
+            "location": "Chitrakoot Nagar Bypass",
+            "roadKm": 19.7,
+            "driveMin": 32
+          },
+          {
+            "name": "DPS Udaipur",
+            "board": "CBSE",
+            "location": "Bhuwana–Pratapnagar Bypass",
+            "roadKm": 20.9,
+            "driveMin": 34
+          }
+        ]
+      }
+    },
+    {
+      "id": "alsigarh",
+      "name": "Alsigarh",
+      "corridor": "NW / West-Outer (SH-50)",
+      "corridorId": "nw_west_outer",
+      "archetype": "hill-valley",
+      "tehsil": "Barapal",
+      "district": "Udaipur",
+      "lat": 24.47744,
+      "lng": 73.57035,
+      "straightLineKm": 18.73,
+      "roadKm": 26.0,
+      "outerRimFlag": false,
+      "cgwbBlock": "Girwa_Rural",
+      "cgwbStatus2025": "Critical",
+      "cgwbStageNote": "90–100% Critical (2023–2025)",
+      "mayJuneStressScore": 79,
+      "twelveMonthWaterScore": 82,
+      "borewellDepthFt": "200–350 ft",
+      "preMonsoonRisk": "Low–Moderate (strong in valley floor downstream/adjacent to Alsigarh Dam; high failure risk on upper hills)",
+      "surfaceWaterRecharge": "Alsigarh Dam reservoir & perennial-to-semi-perennial Wakal/Sabarmati headwater streams",
+      "waterQualityRisk": "Very Low (pristine forest-catchment water, low TDS 300–700 mg/L, zero industrial/urban contamination)",
+      "terrainAndView": "Dramatic Aravalli gorge-and-valley ('Kashmir of Mewar') ringed by high forested hills and monsoon waterfalls; compact flat terraced valley strips along streams.",
+      "soilAndOrganicSuitability": "Rich dark valley clay-loam along stream terraces (shallow stony soil on slopes — strictly buy flat valley floor); excellent for fruit orchard & shaded organic vegetables.",
+      "hydrogeologicalJustification": "Girwa_Rural is Critical (not Over-Exploited), and Alsigarh Dam + forest-watershed streams create exceptional recharge and pristine water quality. Penalized slightly on soil/terrain uniformity because flat non-forest, non-HFL parcels are scarce.",
+      "nearestSajjangarhEszEdgeKm": 11.67,
+      "nearestExclusionKm": 11.67,
+      "nearestExclusionName": "Sajjangarh ESZ (Edge)",
+      "dabokArpDistanceKm": 36.18,
+      "dabokArpBearingDeg": 244.4,
+      "aaiAirportNoiseFlag": "LOW / CLEAR",
+      "microSitingCondition": null,
+      "authorityStatus": "Gram Panchayat (REMOVED from UDA Oct 2026)",
+      "jurisdictionType": "gram-panchayat",
+      "legalRiskLevel": "Moderate",
+      "masterPlanZoneNote": "Added to UDA in Aug 2025, removed in Oct 2026 (Patrika, 30 Oct 2026); returned to Gram Panchayat. Confirm official gazette exit.",
+      "environmentalAaiFlags": [
+        "Alsigarh Dam catchment & Gair Mumkin Talab/Nadi",
+        "Dense Aravalli forest slopes",
+        "Cleanly outside Sajjangarh ESZ"
+      ],
+      "section42Risk": "High (Tribal/ST belt — strict 30-yr chain check)",
+      "conversionRoute": "Rural 2026 Rules (SDO Girwa/Barapal — up to 1,000 sq m residential)",
+      "legalVerdict": "Conditional (High scenic value, but strict Sec 42 ST & dam catchment checks)",
+      "keyRedFlags": [
+        "Section 42 ST/SC title vigilance (High (Tribal/ST belt — strict 30-yr chain check)): verify unbroken General/OBC Jamabandi chain"
+      ],
+      "rateSqftLow": 320,
+      "rateSqftMid": 420,
+      "rateSqftHigh": 560,
+      "dlcAgriSqft": "35-85",
+      "dlcConvertedSqft": "160-320",
+      "dlcPctOfMarket": "12%-22% (agri) / 40%-60% (converted)",
+      "ratesNormalized": {
+        "sqft": {
+          "low": 320,
+          "mid": 420,
+          "high": 560
+        },
+        "kachchaBigha": {
+          "low": 5575680,
+          "mid": 7318080,
+          "high": 9757440
+        },
+        "puccaBigha": {
+          "low": 8712000,
+          "mid": 11434500,
+          "high": 15246000
+        },
+        "acre": {
+          "low": 13939200,
+          "mid": 18295200,
+          "high": 24393600
+        },
+        "hectare": {
+          "low": 34444480,
+          "mid": 45208380,
+          "high": 60277840
+        }
+      },
+      "achievableSqftAt105L": 25000,
+      "achievableSqftRange100To115L": [
+        23810,
+        27381
+      ],
+      "sweetSpotFit": true,
+      "liquidity": "Medium-High (hospitality)",
+      "appreciation5yrCagr": "10%-14%",
+      "marketNotes": "Most dramatic Aravalli valley & dam scenery (active boutique resorts; resort parcels list ~₹440/sq ft). Warning: winding hilly approach road, lower fiber/medical proximity, and strict Section 42B (SC/ST land) & forest-boundary checks mandatory.",
+      "cityCenterMin": "32-48",
+      "airportMin": "55-75",
+      "nearestHospitals": "Geetanjali Medical College NH-48 (35-50 min), GBH American / MB Govt Hospital (35-48 min)",
+      "nearestSchools": "Maharana Mewar Public School (21.6 km / ~47 min), St. Anthony's Sr. Sec. School (24.0 km / ~52 min), St. Mary's Convent School (24.0 km / ~52 min), The Study Sr. Sec. School (25.1 km / ~55 min)",
+      "roadQuality": "Moderate (winding 2-lane hill roads via Sisarma/Nai or SH-50 Jhadol Rd; slower in monsoon/night)",
+      "internetConnectivity": "4G/5G uneven in hill shadows; AirFiber requires clear line-of-sight to tower; no wired FTTH in deep valley",
+      "livabilityScore10": 6.2,
+      "airbnbTier": "hill-valley",
+      "airbnbBaseAnnualNetInr": 439066,
+      "airbnbBaseMonthlyNetInr": 36589,
+      "scores": {
+        "waterSecurity": 80,
+        "legalClarity": 72,
+        "budgetValue": 82,
+        "livabilityConnectivity": 62,
+        "airbnbScenicAppeal": 92,
+        "soilFarmingSuitability": 84,
+        "resaleLiquidity": 77,
+        "schoolAccess": 33
+      },
+      "compositeScore": 74.0,
+      "summaryTakeaway": "Premier scenic/water Hill-Valley runner-up (79/82 Critical water, removed from UDA Oct 2026); traded off by weaker daily school/hospital commute (winding SH-50) and High Section 42 ST title scarcity.",
+      "overallRank": 9,
+      "archetypeRank": 6,
+      "isTop5": false,
+      "resaleProfile": {
+        "resaleScore": 77,
+        "resaleRank": 9,
+        "liquidityTier": "Medium-High",
+        "estimatedExitMonths": "5–10 mo",
+        "primaryBuyerPool": "Luxury boutique-villa & scenic-retreat buyers (Mumbai/Gujarat/NRI)",
+        "exitFrictionNote": "Strong emotional scenic demand & Oct 2026 GP status; smaller daily-commuter buyer pool due to winding SH-50.",
+        "subScores": {
+          "buyerPoolDepth": 86,
+          "highwayVisibility": 66,
+          "titleTransferability": 74,
+          "ticketFlexibility": 78
+        }
+      },
+      "schoolProfile": {
+        "schoolScore": 33,
+        "schoolRank": 16,
+        "availabilityTier": "Long Commute (Car/Boarding)",
+        "nearestSchoolName": "Maharana Mewar Public School",
+        "nearestSchoolBoard": "CBSE",
+        "nearestSchoolLocation": "City Palace",
+        "nearestSchoolRoadKm": 21.6,
+        "nearestSchoolDriveMin": 47,
+        "schoolsWithin25MinCount": 0,
+        "schoolsWithin35MinCount": 0,
+        "schoolsWithin40MinCount": 0,
+        "schoolBusCoverage": "Car Drop Required",
+        "commuteNote": "Scenic but winding SH-50 hill road adds 15–20 min; nearest Tier-1 schools (MMPS, St. Anthony's, St. Mary's) take 47–52 min via Sisarma/Nai.",
+        "localRuralOptions": "Best suited for weekend retreat / retired / boarding-school families rather than daily Udaipur day-school runs.",
+        "subScores": {
+          "nearestProximity": 37,
+          "availabilityDepth": 20,
+          "busCorridorFeasibility": 48
+        },
+        "nearestSchoolsList": [
+          {
+            "name": "Maharana Mewar Public School",
+            "board": "CBSE",
+            "location": "City Palace",
+            "roadKm": 21.6,
+            "driveMin": 47
+          },
+          {
+            "name": "St. Anthony's Sr. Sec. School",
+            "board": "CBSE",
+            "location": "Govardhan Vilas / Baleecha NH-48",
+            "roadKm": 24.0,
+            "driveMin": 52
+          },
+          {
+            "name": "St. Mary's Convent School",
+            "board": "CBSE",
+            "location": "New Fatehpura",
+            "roadKm": 24.0,
+            "driveMin": 52
+          },
+          {
+            "name": "The Study Sr. Sec. School",
+            "board": "CBSE",
+            "location": "Badi / Hawala Kalan",
+            "roadKm": 25.1,
+            "driveMin": 55
+          }
+        ]
+      }
     },
     {
       "id": "nagda_bagela",
@@ -1570,7 +1865,7 @@
       "cityCenterMin": "25-40",
       "airportMin": "35-50",
       "nearestHospitals": "Pacific Medical College Bhilo Ka Bedla (10-20 min), Paras JK Shobhagpura (20-32 min), GBH American Bhatt Ji Ki Bari (25-38 min)",
-      "nearestSchools": "Seedling Modern Public School Sapetia/Bedla (15-25 min), Rockwoods High School Chitrakoot Nagar (18-30 min), DPS Udaipur Bhuwana (20-32 min), St. Paul's Bhupalpura (25-38 min)",
+      "nearestSchools": "Seedling Modern Public School (12.5 km / ~19 min), Witty International School (13.7 km / ~20 min), Ryan International School (15.8 km / ~24 min), DPS Udaipur (16.6 km / ~26 min)",
       "roadQuality": "Excellent (4-lane NH-58 highway; check last-mile 0.5-2 km village link road)",
       "internetConnectivity": "Jio/Airtel 5G strong along NH-58; JioAirFiber & Airtel Xstream AirFiber available in Chirwa/Eklingji/Delwara; wired FTTH near Amberi/Chirwa only",
       "livabilityScore10": 8.5,
@@ -1583,349 +1878,617 @@
         "budgetValue": 56,
         "livabilityConnectivity": 85,
         "airbnbScenicAppeal": 90,
-        "soilFarmingSuitability": 82
+        "soilFarmingSuitability": 82,
+        "resaleLiquidity": 75,
+        "schoolAccess": 91
       },
-      "compositeScore": 72.6,
+      "compositeScore": 74.0,
       "summaryTakeaway": "High-water valley ONLY within ~1.5 km Bagela Lake seepage lens (78/82), but heavily constrained by UDA 70-village transition, 300 m ASI Sas-Bahu buffer, Bagela HFL, and ₹440/sq ft pricing (<26.9k sq ft UDA min unless negotiated).",
-      "overallRank": 13,
-      "archetypeRank": 8,
-      "isTop5": false
-    },
-    {
-      "id": "pai",
-      "name": "Pai",
-      "corridor": "SW / West-Outer (Alsigarh belt)",
-      "corridorId": "nw_west_outer",
-      "archetype": "hill-valley",
-      "tehsil": "Barapal",
-      "district": "Udaipur",
-      "lat": 24.43658,
-      "lng": 73.57593,
-      "straightLineKm": 21.56,
-      "roadKm": 28.0,
-      "outerRimFlag": false,
-      "cgwbBlock": "Girwa_Rural",
-      "cgwbStatus2025": "Critical",
-      "cgwbStageNote": "90–100% Critical (2023–2025)",
-      "mayJuneStressScore": 74,
-      "twelveMonthWaterScore": 77,
-      "borewellDepthFt": "220–360 ft",
-      "preMonsoonRisk": "Low–Moderate (valley floor near Wakal tributary anicuts survives May well; ridges dry up)",
-      "surfaceWaterRecharge": "Wakal River upper tributaries, seasonal waterfalls & watershed check-dams",
-      "waterQualityRisk": "Very Low (pristine forest watershed, low TDS 300–750 mg/L, zero industrial load)",
-      "terrainAndView": "Deep, verdant Aravalli valley south of Alsigarh with dramatic steep mountain amphitheater and narrow flat valley benches.",
-      "soilAndOrganicSuitability": "Fertile stream-deposited valley loam in narrow flats; rocky on hillsides (parcel selection critical for cowshed & farm footprint).",
-      "hydrogeologicalJustification": "Strong Critical-block water reliability and clean forest-catchment water; scored slightly below Alsigarh because narrower valley geometry and steeper terrain limit large flat organic farm layouts.",
-      "nearestSajjangarhEszEdgeKm": 15.94,
-      "nearestExclusionKm": 15.94,
-      "nearestExclusionName": "Sajjangarh ESZ (Edge)",
-      "dabokArpDistanceKm": 37.89,
-      "dabokArpBearingDeg": 237.8,
-      "aaiAirportNoiseFlag": "LOW / CLEAR",
-      "microSitingCondition": null,
-      "authorityStatus": "Gram Panchayat (Outside UDA)",
-      "jurisdictionType": "gram-panchayat",
-      "legalRiskLevel": "Moderate-High (Title)",
-      "masterPlanZoneNote": "Outside UDA; rural hilly village (LGD 106548).",
-      "environmentalAaiFlags": [
-        "Hilly forest blocks",
-        "Clear of Sajjangarh ESZ"
-      ],
-      "section42Risk": "Very High (Predominantly ST holdings)",
-      "conversionRoute": "Rural 2026 Rules (SDO)",
-      "legalVerdict": "Caution (High Section 42 title scarcity & narrow hill roads)",
-      "keyRedFlags": [
-        "Section 42 ST/SC title vigilance (Very High (Predominantly ST holdings)): verify unbroken General/OBC Jamabandi chain"
-      ],
-      "rateSqftLow": 160,
-      "rateSqftMid": 240,
-      "rateSqftHigh": 340,
-      "dlcAgriSqft": "20-55",
-      "dlcConvertedSqft": "100-190",
-      "dlcPctOfMarket": "12%-23% (agri) / 40%-58% (converted)",
-      "ratesNormalized": {
-        "sqft": {
-          "low": 160,
-          "mid": 240,
-          "high": 340
-        },
-        "kachchaBigha": {
-          "low": 2787840,
-          "mid": 4181760,
-          "high": 5924160
-        },
-        "puccaBigha": {
-          "low": 4356000,
-          "mid": 6534000,
-          "high": 9256500
-        },
-        "acre": {
-          "low": 6969600,
-          "mid": 10454400,
-          "high": 14810400
-        },
-        "hectare": {
-          "low": 17222240,
-          "mid": 25833360,
-          "high": 36597260
+      "overallRank": 10,
+      "archetypeRank": 7,
+      "isTop5": false,
+      "resaleProfile": {
+        "resaleScore": 75,
+        "resaleRank": 11,
+        "liquidityTier": "Medium",
+        "estimatedExitMonths": "6–12 mo",
+        "primaryBuyerPool": "Ultra-niche lake-valley luxury villa & heritage hospitality buyers",
+        "exitFrictionNote": "Iconic Bagela/Sas-Bahu brand, but UDA transitional hold + 300 m ASI/HFL + ₹440–600/sq ft narrow the buyer pool.",
+        "subScores": {
+          "buyerPoolDepth": 86,
+          "highwayVisibility": 82,
+          "titleTransferability": 58,
+          "ticketFlexibility": 68
         }
       },
-      "achievableSqftAt105L": 43750,
+      "schoolProfile": {
+        "schoolScore": 91,
+        "schoolRank": 4,
+        "availabilityTier": "Excellent (Hub Access)",
+        "nearestSchoolName": "Seedling Modern Public School",
+        "nearestSchoolBoard": "CBSE",
+        "nearestSchoolLocation": "Sapetia / Bedla Rd",
+        "nearestSchoolRoadKm": 12.5,
+        "nearestSchoolDriveMin": 19,
+        "schoolsWithin25MinCount": 3,
+        "schoolsWithin35MinCount": 11,
+        "schoolsWithin40MinCount": 13,
+        "schoolBusCoverage": "Confirmed / High",
+        "commuteNote": "Short turn-off onto 4-lane NH-58 puts Sukher/Bhuwana Tier-1 CBSE cluster (Seedling, Witty, Ryan, DPS Udaipur) within 19–28 min.",
+        "localRuralOptions": "Heritage Girls School (boarding, ~4 km on NH-58) + Bhuwana–Sukher CBSE cluster.",
+        "subScores": {
+          "nearestProximity": 88,
+          "availabilityDepth": 98,
+          "busCorridorFeasibility": 86
+        },
+        "nearestSchoolsList": [
+          {
+            "name": "Seedling Modern Public School",
+            "board": "CBSE",
+            "location": "Sapetia / Bedla Rd",
+            "roadKm": 12.5,
+            "driveMin": 19
+          },
+          {
+            "name": "Witty International School",
+            "board": "CBSE",
+            "location": "Sukher (NH-58 Entry)",
+            "roadKm": 13.7,
+            "driveMin": 20
+          },
+          {
+            "name": "Ryan International School",
+            "board": "CBSE",
+            "location": "Chitrakoot Nagar, Bhuwana",
+            "roadKm": 15.8,
+            "driveMin": 24
+          },
+          {
+            "name": "DPS Udaipur",
+            "board": "CBSE",
+            "location": "Bhuwana–Pratapnagar Bypass",
+            "roadKm": 16.6,
+            "driveMin": 26
+          }
+        ]
+      }
+    },
+    {
+      "id": "kurabad",
+      "name": "Kurabad (Kurawar Clean Flats)",
+      "corridor": "ESE (Kurabad)",
+      "corridorId": "east_ne_clean",
+      "archetype": "fertile-flat",
+      "tehsil": "Kurabad",
+      "district": "Udaipur",
+      "lat": 24.45512,
+      "lng": 73.97548,
+      "straightLineKm": 30.29,
+      "roadKm": 34.0,
+      "outerRimFlag": true,
+      "cgwbBlock": "Kurawar",
+      "cgwbStatus2025": "Critical",
+      "cgwbStageNote": "90–100% Critical (2023–2025)",
+      "mayJuneStressScore": 73,
+      "twelveMonthWaterScore": 78,
+      "borewellDepthFt": "250–400 ft",
+      "preMonsoonRisk": "Low–Moderate (Critical Kurawar block + extensive integrated watershed check-dams sustain pre-monsoon dug/bore wells well)",
+      "surfaceWaterRecharge": "Kurabad integrated watershed check-dams, village talabs & seasonal Gomti/Jaisamand-northern tributaries (12.7 km E of Jhamarkotra across Aravalli ridge — clean!)",
+      "waterQualityRisk": "Low–Moderate (450–1,050 mg/L TDS; strictly confirm parcel drains EAST away from Jhamarkotra/Jhamri basin; zero airport noise 19.8 km SE of Dabok)",
+      "terrainAndView": "Wide fertile flat valley plain with gentle low hills on the western horizon (slightly better visual relief than pure Mavli plains); outer 30 km rim.",
+      "soilAndOrganicSuitability": "Deep fertile clay-loam / alluvial valley soil; ideal for organic horticulture, orchards & dairy fodder (note: western Kurabad GP flats sit at ~27–30 km).",
+      "hydrogeologicalJustification": "Clean Critical-block fertile-flat candidate ESE of Udaipur with active watershed check-dams, zero airport/Debari/Udaisagar overlap, and watershed-divide protection from Jhamarkotra.",
+      "nearestSajjangarhEszEdgeKm": 34.97,
+      "nearestExclusionKm": 34.97,
+      "nearestExclusionName": "Sajjangarh ESZ (Edge)",
+      "dabokArpDistanceKm": 19.98,
+      "dabokArpBearingDeg": 155.2,
+      "aaiAirportNoiseFlag": "LOW / CLEAR",
+      "microSitingCondition": null,
+      "authorityStatus": "Gram Panchayat (Western road fringe touched by UDA 2025/26 expansion)",
+      "jurisdictionType": "gram-panchayat",
+      "legalRiskLevel": "Low",
+      "masterPlanZoneNote": "Tehsil HQ (LGD sub-district 7156); Kurabad proper is Gram Panchayat outside MP 2031. Outer 30 km rim (30.3 km SL / 34 km road; target western GP flats ~28-30 km).",
+      "environmentalAaiFlags": [
+        "Clear of Sajjangarh ESZ, Jaisamand ESZ, & Debari smelter",
+        "Perpendicular & far from Dabok (19.98 km at 155.2° SSE of ARP)",
+        "Verify drainage slopes east away from Jhamarkotra"
+      ],
+      "section42Risk": "Low-Moderate",
+      "conversionRoute": "Rural 2026 Rules (SDO Kurabad)",
+      "legalVerdict": "Favorable (Clean rural conversion)",
+      "keyRedFlags": [
+        "Outer 30 km rim (34.0 km road to village HQ): target western/near-side GP parcels (~28–30 km)"
+      ],
+      "rateSqftLow": 150,
+      "rateSqftMid": 215,
+      "rateSqftHigh": 290,
+      "dlcAgriSqft": "22-52",
+      "dlcConvertedSqft": "100-185",
+      "dlcPctOfMarket": "14%-24% (agri) / 46%-64% (converted)",
+      "ratesNormalized": {
+        "sqft": {
+          "low": 150,
+          "mid": 215,
+          "high": 290
+        },
+        "kachchaBigha": {
+          "low": 2613600,
+          "mid": 3746160,
+          "high": 5052960
+        },
+        "puccaBigha": {
+          "low": 4083750,
+          "mid": 5853375,
+          "high": 7895250
+        },
+        "acre": {
+          "low": 6534000,
+          "mid": 9365400,
+          "high": 12632400
+        },
+        "hectare": {
+          "low": 16145850,
+          "mid": 23142385,
+          "high": 31215310
+        }
+      },
+      "achievableSqftAt105L": 48837,
       "achievableSqftRange100To115L": [
-        41667,
-        47917
+        46512,
+        53488
       ],
       "sweetSpotFit": true,
       "liquidity": "Low-Medium",
       "appreciation5yrCagr": "7%-10%",
-      "marketNotes": "Deep green Aravalli valley on Jhadol Road; affordable for 40,000+ sq ft, but tribal/ST land prevalence is high (Section 42B restricts non-ST purchase) and daily school/hospital commute is weakest.",
-      "cityCenterMin": "32-48",
-      "airportMin": "55-75",
-      "nearestHospitals": "Geetanjali Medical College NH-48 (35-50 min), GBH American / MB Govt Hospital (35-48 min)",
-      "nearestSchools": "Maharana Mewar Public School City Palace (30-42 min), St. Paul's (35-48 min), DPS Bhuwana (42-55 min)",
-      "roadQuality": "Moderate (winding 2-lane hill roads via Sisarma/Nai or SH-50 Jhadol Rd; slower in monsoon/night)",
-      "internetConnectivity": "4G/5G uneven in hill shadows; AirFiber requires clear line-of-sight to tower; no wired FTTH in deep valley",
-      "livabilityScore10": 5.8,
+      "marketNotes": "Fertile agri-village belt with affordable pricing (bulk 80 bigha lists ~₹126/sq ft; smaller farmhouse plots ₹150-290/sq ft). Quiet rural living; weak Airbnb ADR.",
+      "cityCenterMin": "30-50",
+      "airportMin": "8-25",
+      "nearestHospitals": "Geetanjali Medical College (22-38 min via bypass), Paras JK Shobhagpura (25-42 min), GBH Bedwas / Pacific Dental Debari (15-28 min)",
+      "nearestSchools": "KV No. 1 Pratap Nagar (35.1 km / ~57 min), MDS Public School (35.9 km / ~59 min), Central Academy (Hiran Magri) (36.0 km / ~59 min), Rockwoods High School (38.3 km / ~63 min)",
+      "roadQuality": "Very Good (6-lane NH-27 for Bhatewar; Dabok-Vallabhnagar link for Karanpur [verify RWY 26 jet noise @ 6.59 km ENE]; 2-lane SH-9 for Khemli/Ghasa/Palana; SH-32/Kurabad Rd for Kurabad)",
+      "internetConnectivity": "Strong Jio/Airtel 5G & AirFiber in Dabok, Khemli, Bhatewar, Mavli; wired FTTH in Dabok/Mavli towns",
+      "livabilityScore10": 7.0,
+      "airbnbTier": "fertile-flat",
+      "airbnbBaseAnnualNetInr": 133187,
+      "airbnbBaseMonthlyNetInr": 11099,
+      "scores": {
+        "waterSecurity": 75,
+        "legalClarity": 86,
+        "budgetValue": 90,
+        "livabilityConnectivity": 70,
+        "airbnbScenicAppeal": 55,
+        "soilFarmingSuitability": 90,
+        "resaleLiquidity": 70,
+        "schoolAccess": 27
+      },
+      "compositeScore": 73.4,
+      "summaryTakeaway": "#2 Fertile-Flat pick: clean Critical Kurawar groundwater (73/78), active Gram Panchayat titles, ZERO airport/Debari impact, and 48.8k sq ft (>1.1 acres) at ₹215/sq ft; target western GP flats (~28–30 km road).",
+      "overallRank": 11,
+      "archetypeRank": 4,
+      "isTop5": false,
+      "resaleProfile": {
+        "resaleScore": 70,
+        "resaleRank": 14,
+        "liquidityTier": "Medium-Low",
+        "estimatedExitMonths": "9–15 mo",
+        "primaryBuyerPool": "Local Mewar agricultural buyers, organic-farm purists & long-term land bankers",
+        "exitFrictionNote": "Very clean GP titles & Critical water, but 34 km ESE rural location has thinner out-of-city investor liquidity.",
+        "subScores": {
+          "buyerPoolDepth": 58,
+          "highwayVisibility": 62,
+          "titleTransferability": 86,
+          "ticketFlexibility": 84
+        }
+      },
+      "schoolProfile": {
+        "schoolScore": 27,
+        "schoolRank": 17,
+        "availabilityTier": "Long Commute (Car/Boarding)",
+        "nearestSchoolName": "KV No. 1 Pratap Nagar",
+        "nearestSchoolBoard": "CBSE",
+        "nearestSchoolLocation": "Pratap Nagar",
+        "nearestSchoolRoadKm": 35.1,
+        "nearestSchoolDriveMin": 57,
+        "schoolsWithin25MinCount": 0,
+        "schoolsWithin35MinCount": 0,
+        "schoolsWithin40MinCount": 0,
+        "schoolBusCoverage": "Car Drop Required",
+        "commuteNote": "34 km ESE rural belt via Kurabad–Umarda Rd; Pratap Nagar / Hiran Magri Tier-1 schools take ~50–58 min each way.",
+        "localRuralOptions": "Kurabad local rural schools only; long daily drive for Udaipur CBSE city schools.",
+        "subScores": {
+          "nearestProximity": 24,
+          "availabilityDepth": 20,
+          "busCorridorFeasibility": 48
+        },
+        "nearestSchoolsList": [
+          {
+            "name": "KV No. 1 Pratap Nagar",
+            "board": "CBSE",
+            "location": "Pratap Nagar",
+            "roadKm": 35.1,
+            "driveMin": 57
+          },
+          {
+            "name": "MDS Public School",
+            "board": "CBSE",
+            "location": "Pratap Nagar (Dheekli Rd)",
+            "roadKm": 35.9,
+            "driveMin": 59
+          },
+          {
+            "name": "Central Academy (Hiran Magri)",
+            "board": "CBSE",
+            "location": "Hiran Magri Sec 3/4",
+            "roadKm": 36.0,
+            "driveMin": 59
+          },
+          {
+            "name": "Rockwoods High School",
+            "board": "CBSE",
+            "location": "Chitrakoot Nagar Bypass",
+            "roadKm": 38.3,
+            "driveMin": 63
+          }
+        ]
+      }
+    },
+    {
+      "id": "loshing",
+      "name": "Loshing (Losing)",
+      "corridor": "NW Outer (Badgaon)",
+      "corridorId": "nw_west_outer",
+      "archetype": "hill-valley",
+      "tehsil": "Badgaon",
+      "district": "Udaipur",
+      "lat": 24.7957,
+      "lng": 73.62677,
+      "straightLineKm": 24.94,
+      "roadKm": 29.0,
+      "outerRimFlag": false,
+      "cgwbBlock": "Bargaon",
+      "cgwbStatus2025": "Over-Exploited",
+      "cgwbStageNote": ">100% Over-Exploited (2023–2025)",
+      "mayJuneStressScore": 64,
+      "twelveMonthWaterScore": 70,
+      "borewellDepthFt": "280–420 ft",
+      "preMonsoonRisk": "Moderate (nominally inside Bargaon OE block, though local rural pumping density is much lower than peri-urban Badgaon)",
+      "surfaceWaterRecharge": "Upper Banas-divide seasonal streams & rural village tanks/anicuts",
+      "waterQualityRisk": "Low (clean rural watershed, 400–900 mg/L TDS, zero industry)",
+      "terrainAndView": "Peaceful outer Aravalli valley (~29 km NW) near the Badgaon–Khamnor–Gogunda watershed divide; broad tranquil hill vistas with minimal urban sprawl.",
+      "soilAndOrganicSuitability": "Medium-deep schist-derived loam/clay-loam on valley floor; well-suited for organic cultivation and grazing.",
+      "hydrogeologicalJustification": "Lower local pumping pressure than inner Badgaon and clean upper Aravalli schist-phyllite fractures, though still bounded by Bargaon's block-level OE categorization and seasonal-only streams.",
+      "nearestSajjangarhEszEdgeKm": 13.72,
+      "nearestExclusionKm": 13.72,
+      "nearestExclusionName": "Sajjangarh ESZ (Edge)",
+      "dabokArpDistanceKm": 33.34,
+      "dabokArpBearingDeg": 306.3,
+      "aaiAirportNoiseFlag": "LOW / CLEAR",
+      "microSitingCondition": null,
+      "authorityStatus": "Gram Panchayat (Verify vs. full 70-village gazette)",
+      "jurisdictionType": "gram-panchayat",
+      "legalRiskLevel": "Low-Moderate",
+      "masterPlanZoneNote": "Outer rural valley (24.9 km SL / 29 km road NW); outside MP 2031.",
+      "environmentalAaiFlags": [
+        "Check adjacent Protected Forest compartments",
+        "Clear of Sajjangarh ESZ & AAI funnel"
+      ],
+      "section42Risk": "Moderate",
+      "conversionRoute": "Rural 2026 Rules (SDO Badgaon)",
+      "legalVerdict": "Favorable (Verify Katan Rasta & non-ST title)",
+      "keyRedFlags": [
+        "CGWB 2025 Over-Exploited block (Bargaon): valley-floor VES survey + 2.64L L HDPE talai mandatory"
+      ],
+      "rateSqftLow": 200,
+      "rateSqftMid": 290,
+      "rateSqftHigh": 390,
+      "dlcAgriSqft": "28-70",
+      "dlcConvertedSqft": "120-230",
+      "dlcPctOfMarket": "14%-24% (agri) / 42%-60% (converted)",
+      "ratesNormalized": {
+        "sqft": {
+          "low": 200,
+          "mid": 290,
+          "high": 390
+        },
+        "kachchaBigha": {
+          "low": 3484800,
+          "mid": 5052960,
+          "high": 6795360
+        },
+        "puccaBigha": {
+          "low": 5445000,
+          "mid": 7895250,
+          "high": 10617750
+        },
+        "acre": {
+          "low": 8712000,
+          "mid": 12632400,
+          "high": 16988400
+        },
+        "hectare": {
+          "low": 21527800,
+          "mid": 31215310,
+          "high": 41979210
+        }
+      },
+      "achievableSqftAt105L": 36207,
+      "achievableSqftRange100To115L": [
+        34483,
+        39655
+      ],
+      "sweetSpotFit": true,
+      "liquidity": "Medium",
+      "appreciation5yrCagr": "9%-12%",
+      "marketNotes": "Agricultural-valley pocket off NH-27. Good value for larger 34,000-40,000 sq ft homesteads; verify approach road width and water table.",
+      "cityCenterMin": "28-40",
+      "airportMin": "42-55",
+      "nearestHospitals": "Pacific Medical College Bhilo Ka Bedla (18-25 min), Paras JK Shobhagpura (25-35 min), GBH American (28-38 min)",
+      "nearestSchools": "Seedling Modern Public School (23.5 km / ~34 min), The Study Sr. Sec. School (23.8 km / ~34 min), St. Mary's Convent School (28.0 km / ~41 min), Witty International School (28.4 km / ~42 min)",
+      "roadQuality": "Very Good (4-lane NH-27 Gogunda Highway; Ghasiyar/Loshing add 3-6 km rural spur)",
+      "internetConnectivity": "Jio/Airtel 5G reliable on NH-27 (Iswal); AirFiber feasible on highway belt; patchy in interior hill pockets (Ghasiyar/Loshing — test on-site)",
+      "livabilityScore10": 7.4,
       "airbnbTier": "hill-valley",
       "airbnbBaseAnnualNetInr": 439066,
       "airbnbBaseMonthlyNetInr": 36589,
       "scores": {
-        "waterSecurity": 75,
-        "legalClarity": 56,
-        "budgetValue": 90,
-        "livabilityConnectivity": 58,
+        "waterSecurity": 66,
+        "legalClarity": 76,
+        "budgetValue": 92,
+        "livabilityConnectivity": 74,
         "airbnbScenicAppeal": 76,
-        "soilFarmingSuitability": 78
+        "soilFarmingSuitability": 77,
+        "resaleLiquidity": 71,
+        "schoolAccess": 52
       },
-      "compositeScore": 71.8,
-      "summaryTakeaway": "Lush Critical headwater valley (74/77) with deep affordability (43.8k sq ft @ ₹240/sq ft), but Very High Section 42 ST title scarcity and remotest daily school/hospital commute.",
-      "overallRank": 14,
-      "archetypeRank": 9,
-      "isTop5": false
+      "compositeScore": 73.2,
+      "summaryTakeaway": "Quiet outer NW valley (29 km road, 36.2k sq ft @ ₹290/sq ft) with cleaner rural character; verify outside UDA 70-village gazette, Protected Forest edge, and Bargaon OE valley recharge.",
+      "overallRank": 12,
+      "archetypeRank": 8,
+      "isTop5": false,
+      "resaleProfile": {
+        "resaleScore": 71,
+        "resaleRank": 13,
+        "liquidityTier": "Medium-Low",
+        "estimatedExitMonths": "8–14 mo",
+        "primaryBuyerPool": "Quiet lifestyle-farm buyers & spillover Badgaon valley investors",
+        "exitFrictionNote": "Moderate exit speed due to 29 km distance off NH-27; clean GP value rate helps.",
+        "subScores": {
+          "buyerPoolDepth": 64,
+          "highwayVisibility": 68,
+          "titleTransferability": 76,
+          "ticketFlexibility": 84
+        }
+      },
+      "schoolProfile": {
+        "schoolScore": 52,
+        "schoolRank": 12,
+        "availabilityTier": "Moderate (Single-Corridor)",
+        "nearestSchoolName": "Seedling Modern Public School",
+        "nearestSchoolBoard": "CBSE",
+        "nearestSchoolLocation": "Sapetia / Bedla Rd",
+        "nearestSchoolRoadKm": 23.5,
+        "nearestSchoolDriveMin": 34,
+        "schoolsWithin25MinCount": 0,
+        "schoolsWithin35MinCount": 2,
+        "schoolsWithin40MinCount": 2,
+        "schoolBusCoverage": "Highway Pick-Up Point",
+        "commuteNote": "29 km NW via Iswal/NH-27; Seedling Sapetia & The Study Badi take ~34 min, DPS Bhuwana ~43 min.",
+        "localRuralOptions": "NH-27 Iswal pick-up point (~7 km) helps connect to Seedling/DPS bus routes.",
+        "subScores": {
+          "nearestProximity": 61,
+          "availabilityDepth": 31,
+          "busCorridorFeasibility": 68
+        },
+        "nearestSchoolsList": [
+          {
+            "name": "Seedling Modern Public School",
+            "board": "CBSE",
+            "location": "Sapetia / Bedla Rd",
+            "roadKm": 23.5,
+            "driveMin": 34
+          },
+          {
+            "name": "The Study Sr. Sec. School",
+            "board": "CBSE",
+            "location": "Badi / Hawala Kalan",
+            "roadKm": 23.8,
+            "driveMin": 34
+          },
+          {
+            "name": "St. Mary's Convent School",
+            "board": "CBSE",
+            "location": "New Fatehpura",
+            "roadKm": 28.0,
+            "driveMin": 41
+          },
+          {
+            "name": "Witty International School",
+            "board": "CBSE",
+            "location": "Sukher (NH-58 Entry)",
+            "roadKm": 28.4,
+            "driveMin": 42
+          }
+        ]
+      }
     },
     {
-      "id": "palana_khurd",
-      "name": "Palana Khurd (Palana Belt)",
-      "corridor": "NE-Clean (Mavli Periphery)",
+      "id": "ghasa",
+      "name": "Ghasa",
+      "corridor": "NE-Clean (Ghasa/Mavli)",
       "corridorId": "east_ne_clean",
       "archetype": "fertile-flat",
       "tehsil": "Ghasa",
       "district": "Udaipur",
-      "lat": 24.80235,
-      "lng": 73.86983,
-      "straightLineKm": 28.89,
-      "roadKm": 32.0,
-      "outerRimFlag": true,
+      "lat": 24.7662,
+      "lng": 73.82508,
+      "straightLineKm": 23.1,
+      "roadKm": 27.0,
+      "outerRimFlag": false,
       "cgwbBlock": "Mavli",
       "cgwbStatus2025": "Over-Exploited",
       "cgwbStageNote": "131.47% Over-Exploited (2023 verified; OE 2025)",
-      "mayJuneStressScore": 52,
-      "twelveMonthWaterScore": 63,
-      "borewellDepthFt": "380–520 ft",
-      "preMonsoonRisk": "High-Moderate (Mavli 131.47% OE + heavy surrounding agricultural pumping lowers May water table >20 m; requires deep bore + lined talai + recharge shaft)",
-      "surfaceWaterRecharge": "Minor village percolation tanks & seasonal drainage channels",
-      "waterQualityRisk": "Moderate–Elevated (isolated NE Mavli pockets show higher EC >2,000 µS/cm & geogenic Fluoride >1.5 mg/L — strict pre-purchase NABL test mandatory)",
-      "terrainAndView": "Wide flat Mewar agricultural plain on the 30 km NE outer rim; pure rural farming character (lowest land rate, weakest Airbnb pull).",
-      "soilAndOrganicSuitability": "Deep clay-loam / black-brown agricultural soil — high crop & fodder yields.",
-      "hydrogeologicalJustification": "Included as the deep-value fertile-flat NE benchmark (highest acreage per rupee & cleanest rural titles), while transparently reflecting Mavli's 131.47% Over-Exploited status and NE EC/Fluoride watch-outs (52 May–June / 63 12-month).",
-      "nearestSajjangarhEszEdgeKm": 27.64,
-      "nearestExclusionKm": 27.64,
+      "mayJuneStressScore": 58,
+      "twelveMonthWaterScore": 68,
+      "borewellDepthFt": "350–480 ft",
+      "preMonsoonRisk": "Moderate–High (Mavli 131.47% OE block; select parcels near village talabs/buried pediment & pair with 2.65L-L HDPE talai)",
+      "surfaceWaterRecharge": "Ghasa village tanks & seasonal streams draining NE toward Banas basin",
+      "waterQualityRisk": "Moderate (600–1,600 mg/L TDS; sporadic geogenic Fluoride/Nitrate in Bhilwara gneiss — NABL lab test + RO required)",
+      "terrainAndView": "Expansive, peaceful flat fertile farmland (~27 km NE, Tehsil HQ); zero airport noise (18 km NNW of Dabok) and zero industrial proximity (17.7 km N of Debari).",
+      "soilAndOrganicSuitability": "Deep clay-loam agricultural plain (ideal for 1-acre organic farm + 8–10 cow dairy + fodder self-sufficiency).",
+      "hydrogeologicalJustification": "Ultra-clean Gram Panchayat title & deep organic-farming soil completely clear of all industrial/airport plumes, tempered honestly by Mavli block's 131.47% Over-Exploited extraction stress.",
+      "nearestSajjangarhEszEdgeKm": 21.71,
+      "nearestExclusionKm": 21.71,
       "nearestExclusionName": "Sajjangarh ESZ (Edge)",
-      "dabokArpDistanceKm": 20.6,
-      "dabokArpBearingDeg": 353.5,
+      "dabokArpDistanceKm": 17.81,
+      "dabokArpBearingDeg": 337.4,
       "aaiAirportNoiseFlag": "LOW / CLEAR",
       "microSitingCondition": null,
       "authorityStatus": "Gram Panchayat (Outside UDA)",
       "jurisdictionType": "gram-panchayat",
       "legalRiskLevel": "Low",
-      "masterPlanZoneNote": "Outside UDA (Palana Khurd LGD 105405; Palana Kalan LGD 105404); outer 30 km rim (28.9 km SL / 32 km road; target western GP flats ~28-30 km).",
+      "masterPlanZoneNote": "Tehsil HQ (23.1 km SL / 27 km road NE); outside MP 2031.",
       "environmentalAaiFlags": [
-        "Clear of all industrial zones, ESZs, & airport noise funnel (>18 km N/NNE of ARP)"
+        "Clear of industrial plumes, ESZs, & Dabok RWY 08/26 flight path (17.81 km at 337.4° NNW of ARP)"
       ],
       "section42Risk": "Low",
-      "conversionRoute": "Rural 2026 Rules (SDO Mavli/Ghasa)",
-      "legalVerdict": "Highly Favorable (Cleanest legal & title pathway)",
+      "conversionRoute": "Rural 2026 Rules (SDO)",
+      "legalVerdict": "Highly Favorable (Clean rural conversion & General/OBC titles)",
       "keyRedFlags": [
-        "CGWB 2025 Over-Exploited block (Mavli): valley-floor VES survey + 2.64L L HDPE talai mandatory",
-        "Outer 30 km rim (32.0 km road to village HQ): target western/near-side GP parcels (~28–30 km)"
+        "CGWB 2025 Over-Exploited block (Mavli): valley-floor VES survey + 2.64L L HDPE talai mandatory"
       ],
-      "rateSqftLow": 130,
-      "rateSqftMid": 185,
-      "rateSqftHigh": 260,
-      "dlcAgriSqft": "18-45",
-      "dlcConvertedSqft": "85-165",
-      "dlcPctOfMarket": "13%-24% (agri) / 45%-63% (converted)",
+      "rateSqftLow": 150,
+      "rateSqftMid": 210,
+      "rateSqftHigh": 280,
+      "dlcAgriSqft": "20-50",
+      "dlcConvertedSqft": "95-180",
+      "dlcPctOfMarket": "13%-24% (agri) / 45%-64% (converted)",
       "ratesNormalized": {
         "sqft": {
-          "low": 130,
-          "mid": 185,
-          "high": 260
+          "low": 150,
+          "mid": 210,
+          "high": 280
         },
         "kachchaBigha": {
-          "low": 2265120,
-          "mid": 3223440,
-          "high": 4530240
+          "low": 2613600,
+          "mid": 3659040,
+          "high": 4878720
         },
         "puccaBigha": {
-          "low": 3539250,
-          "mid": 5036625,
-          "high": 7078500
+          "low": 4083750,
+          "mid": 5717250,
+          "high": 7623000
         },
         "acre": {
-          "low": 5662800,
-          "mid": 8058600,
-          "high": 11325600
+          "low": 6534000,
+          "mid": 9147600,
+          "high": 12196800
         },
         "hectare": {
-          "low": 13993070,
-          "mid": 19913215,
-          "high": 27986140
+          "low": 16145850,
+          "mid": 22604190,
+          "high": 30138920
         }
       },
-      "achievableSqftAt105L": 56757,
+      "achievableSqftAt105L": 50000,
       "achievableSqftRange100To115L": [
-        54054,
-        62162
+        47619,
+        54762
       ],
       "sweetSpotFit": true,
       "liquidity": "Low-Medium",
       "appreciation5yrCagr": "7%-10%",
-      "marketNotes": "Deep agricultural value (1+ acre easily under ₹1 Cr), but 40-50 min to city schools/hospitals and minimal tourist Airbnb demand.",
+      "marketNotes": "Classic fertile Mewar plain (Manduthal/Ghasa Road). Excellent for cow-fodder & orchard productivity, weak scenic/Airbnb pull.",
       "cityCenterMin": "30-50",
       "airportMin": "8-25",
       "nearestHospitals": "Geetanjali Medical College (22-38 min via bypass), Paras JK Shobhagpura (25-42 min), GBH Bedwas / Pacific Dental Debari (15-28 min)",
-      "nearestSchools": "DPS Udaipur Bhuwana/Pratap Nagar Bypass (20-35 min), MDS Pratap Nagar (18-32 min), Rockwoods (25-40 min)",
+      "nearestSchools": "Witty International School (23.4 km / ~35 min), Seedling Modern Public School (24.6 km / ~37 min), MDS Public School (27.8 km / ~42 min), KV No. 1 Pratap Nagar (29.4 km / ~45 min)",
       "roadQuality": "Very Good (6-lane NH-27 for Bhatewar; Dabok-Vallabhnagar link for Karanpur [verify RWY 26 jet noise @ 6.59 km ENE]; 2-lane SH-9 for Khemli/Ghasa/Palana; SH-32/Kurabad Rd for Kurabad)",
       "internetConnectivity": "Strong Jio/Airtel 5G & AirFiber in Dabok, Khemli, Bhatewar, Mavli; wired FTTH in Dabok/Mavli towns",
-      "livabilityScore10": 6.8,
+      "livabilityScore10": 7.3,
       "airbnbTier": "fertile-flat",
       "airbnbBaseAnnualNetInr": 133187,
       "airbnbBaseMonthlyNetInr": 11099,
       "scores": {
-        "waterSecurity": 56,
-        "legalClarity": 87,
+        "waterSecurity": 62,
+        "legalClarity": 88,
         "budgetValue": 90,
-        "livabilityConnectivity": 68,
-        "airbnbScenicAppeal": 46,
-        "soilFarmingSuitability": 85
+        "livabilityConnectivity": 73,
+        "airbnbScenicAppeal": 50,
+        "soilFarmingSuitability": 88,
+        "resaleLiquidity": 69,
+        "schoolAccess": 50
       },
-      "compositeScore": 71.7,
-      "summaryTakeaway": "Deepest flat acreage per rupee (56.8k sq ft @ ₹185/sq ft) with clean Gram Panchayat titles, but outer 32 km rim and highest Mavli 131.5% OE groundwater stress & EC/fluoride exposure.",
-      "overallRank": 15,
-      "archetypeRank": 6,
-      "isTop5": false
-    },
-    {
-      "id": "majawad",
-      "name": "Majawad",
-      "corridor": "NW / West-Outer (Gogunda)",
-      "corridorId": "nw_west_outer",
-      "archetype": "hill-valley",
-      "tehsil": "Gogunda",
-      "district": "Udaipur",
-      "lat": 24.67007,
-      "lng": 73.51956,
-      "straightLineKm": 21.66,
-      "roadKm": 27.0,
-      "outerRimFlag": false,
-      "cgwbBlock": "Gogunda",
-      "cgwbStatus2025": "Critical",
-      "cgwbStageNote": "90–100% Critical (2023–2025)",
-      "mayJuneStressScore": 74,
-      "twelveMonthWaterScore": 78,
-      "borewellDepthFt": "220–380 ft",
-      "preMonsoonRisk": "Low–Moderate (calc-schist/biotite-schist fracture aquifers in Critical Gogunda block retain moisture better than eastern plains)",
-      "surfaceWaterRecharge": "Upper Wakal / Sabarmati headwater streams & plateau check-dams (CGWB notes shallow 2–5 m post-monsoon levels)",
-      "waterQualityRisk": "Very Low (pristine headwaters, 350–800 mg/L TDS, low F/NO3; note legal Forest NOC mandatory re 1945/46 Mewar notification!)",
-      "terrainAndView": "High-elevation lush Aravalli valley on Gogunda plateau flank; cool microclimate, rolling wooded hills & quiet rural charm.",
-      "soilAndOrganicSuitability": "Heavy clay to clay loam in valley depressions (high moisture retention, great for orchards & kharif/rabi organic crops; add organic compost for aeration).",
-      "hydrogeologicalJustification": "Hydrogeologically one of the strongest hill-valley pockets: Critical Gogunda block (not OE), Delhi-Supergroup calc-schist fracture aquifers (high localized yields), and pristine headwater quality. Legal caution: verify non-forest Jamabandi per `zoning-legal`.",
-      "nearestSajjangarhEszEdgeKm": 10.45,
-      "nearestExclusionKm": 10.45,
-      "nearestExclusionName": "Sajjangarh ESZ (Edge)",
-      "dabokArpDistanceKm": 38.16,
-      "dabokArpBearingDeg": 278.8,
-      "aaiAirportNoiseFlag": "LOW / CLEAR",
-      "microSitingCondition": null,
-      "authorityStatus": "Gram Panchayat (Outside UDA)",
-      "jurisdictionType": "gram-panchayat",
-      "legalRiskLevel": "High-Title-Forest",
-      "masterPlanZoneNote": "Outside UDA, BUT Rajasthan HC (LRs of Kanhiya Lal v. BOR, 11 Oct 2022, SAW/585/2007) confirmed 1945/1946 Mewar State Forest notifications cover disputed Jagirdar lands in Majawad.",
-      "environmentalAaiFlags": [
-        "1945/1946 Mewar State Forest notification hazard — MANDATORY Forest Dept Non-Forest NOC before token",
-        "Clear of Sajjangarh ESZ"
-      ],
-      "section42Risk": "Moderate",
-      "conversionRoute": "Rural 2026 Rules (SDO Gogunda — ONLY after Forest NOC)",
-      "legalVerdict": "High Caution (Mandatory Forest Dept non-forest clearance before token)",
-      "keyRedFlags": [
-        "1945/46 Mewar State Forest Khasra hazard (LRs of Kanhiya Lal, Raj HC 2022): Forest Dept Non-Forest NOC mandatory"
-      ],
-      "rateSqftLow": 170,
-      "rateSqftMid": 240,
-      "rateSqftHigh": 340,
-      "dlcAgriSqft": "22-58",
-      "dlcConvertedSqft": "100-195",
-      "dlcPctOfMarket": "13%-24% (agri) / 42%-58% (converted)",
-      "ratesNormalized": {
-        "sqft": {
-          "low": 170,
-          "mid": 240,
-          "high": 340
-        },
-        "kachchaBigha": {
-          "low": 2962080,
-          "mid": 4181760,
-          "high": 5924160
-        },
-        "puccaBigha": {
-          "low": 4628250,
-          "mid": 6534000,
-          "high": 9256500
-        },
-        "acre": {
-          "low": 7405200,
-          "mid": 10454400,
-          "high": 14810400
-        },
-        "hectare": {
-          "low": 18298630,
-          "mid": 25833360,
-          "high": 36597260
+      "compositeScore": 72.3,
+      "summaryTakeaway": "Clean NE agrarian flatland (27 km road, 50k sq ft @ ₹210/sq ft) with zero airport/industrial impact and clean Gram Panchayat titles; penalized by 131.5% Over-Exploited Mavli aquifer.",
+      "overallRank": 13,
+      "archetypeRank": 5,
+      "isTop5": false,
+      "resaleProfile": {
+        "resaleScore": 69,
+        "resaleRank": 15,
+        "liquidityTier": "Low-Medium",
+        "estimatedExitMonths": "9–16 mo",
+        "primaryBuyerPool": "Local agrarian buyers & low-ticket land bankers",
+        "exitFrictionNote": "Clean GP title, low investor brand recall & 131.5% OE Mavli block slow exits.",
+        "subScores": {
+          "buyerPoolDepth": 54,
+          "highwayVisibility": 64,
+          "titleTransferability": 86,
+          "ticketFlexibility": 82
         }
       },
-      "achievableSqftAt105L": 43750,
-      "achievableSqftRange100To115L": [
-        41667,
-        47917
-      ],
-      "sweetSpotFit": true,
-      "liquidity": "Low-Medium",
-      "appreciation5yrCagr": "8%-11%",
-      "marketNotes": "Split cleanly from excluded Kathar. Strong Gogunda Critical headwater value (₹1.00-1.15 Cr buys ~41.7k-47.9k sq ft at mid rate). HIGH LEGAL CAUTION: 1945/46 Mewar State Forest Khasra hazard (LRs of Kanhiya Lal, Raj HC 2022) — mandatory Forest Dept Non-Forest NOC before token.",
-      "cityCenterMin": "38-50",
-      "airportMin": "55-68",
-      "nearestHospitals": "Pacific Medical College (28-38 min), Paras JK (36-46 min)",
-      "nearestSchools": "Seedling Sapetia (30-42 min), DPS Bhuwana (35-48 min)",
-      "roadQuality": "Good on NH-27, hilly/narrower off-highway",
-      "internetConnectivity": "4G/5G on highway; AirFiber/BSNL FTTH spotty in interior valleys",
-      "livabilityScore10": 6.4,
-      "airbnbTier": "hill-valley",
-      "airbnbBaseAnnualNetInr": 439066,
-      "airbnbBaseMonthlyNetInr": 36589,
-      "scores": {
-        "waterSecurity": 76,
-        "legalClarity": 44,
-        "budgetValue": 90,
-        "livabilityConnectivity": 64,
-        "airbnbScenicAppeal": 78,
-        "soilFarmingSuitability": 80
-      },
-      "compositeScore": 70.6,
-      "summaryTakeaway": "Strong Gogunda Critical headwater valley (74/78) at ₹240/sq ft, downgraded strictly due to 1945/46 Mewar State Forest Khasra hazard (LRs of Kanhiya Lal, Raj HC 2022) — Forest Dept Non-Forest NOC mandatory.",
-      "overallRank": 16,
-      "archetypeRank": 10,
-      "isTop5": false
+      "schoolProfile": {
+        "schoolScore": 50,
+        "schoolRank": 13,
+        "availabilityTier": "Moderate (Single-Corridor)",
+        "nearestSchoolName": "Witty International School",
+        "nearestSchoolBoard": "CBSE",
+        "nearestSchoolLocation": "Sukher (NH-58 Entry)",
+        "nearestSchoolRoadKm": 23.4,
+        "nearestSchoolDriveMin": 35,
+        "schoolsWithin25MinCount": 0,
+        "schoolsWithin35MinCount": 1,
+        "schoolsWithin40MinCount": 2,
+        "schoolBusCoverage": "Verify / Car Drop Likely",
+        "commuteNote": "NE Mavli Rd corridor (~35–42 min) to Witty Sukher, Seedling & MDS Pratap Nagar; confirm bus extension beyond Khemli.",
+        "localRuralOptions": "Mavli / Khemli local schools + JNV Mavli (~12 km).",
+        "subScores": {
+          "nearestProximity": 59,
+          "availabilityDepth": 28,
+          "busCorridorFeasibility": 66
+        },
+        "nearestSchoolsList": [
+          {
+            "name": "Witty International School",
+            "board": "CBSE",
+            "location": "Sukher (NH-58 Entry)",
+            "roadKm": 23.4,
+            "driveMin": 35
+          },
+          {
+            "name": "Seedling Modern Public School",
+            "board": "CBSE",
+            "location": "Sapetia / Bedla Rd",
+            "roadKm": 24.6,
+            "driveMin": 37
+          },
+          {
+            "name": "MDS Public School",
+            "board": "CBSE",
+            "location": "Pratap Nagar (Dheekli Rd)",
+            "roadKm": 27.8,
+            "driveMin": 42
+          },
+          {
+            "name": "KV No. 1 Pratap Nagar",
+            "board": "CBSE",
+            "location": "Pratap Nagar",
+            "roadKm": 29.4,
+            "driveMin": 45
+          }
+        ]
+      }
     },
     {
       "id": "kailashpuri",
@@ -2021,7 +2584,7 @@
       "cityCenterMin": "25-40",
       "airportMin": "35-50",
       "nearestHospitals": "Pacific Medical College Bhilo Ka Bedla (10-20 min), Paras JK Shobhagpura (20-32 min), GBH American Bhatt Ji Ki Bari (25-38 min)",
-      "nearestSchools": "Seedling Modern Public School Sapetia/Bedla (15-25 min), Rockwoods High School Chitrakoot Nagar (18-30 min), DPS Udaipur Bhuwana (20-32 min), St. Paul's Bhupalpura (25-38 min)",
+      "nearestSchools": "Seedling Modern Public School (14.2 km / ~19 min), Witty International School (14.8 km / ~19 min), Ryan International School (16.9 km / ~24 min), DPS Udaipur (17.6 km / ~25 min)",
       "roadQuality": "Excellent (4-lane NH-58 highway; check last-mile 0.5-2 km village link road)",
       "internetConnectivity": "Jio/Airtel 5G strong along NH-58; JioAirFiber & Airtel Xstream AirFiber available in Chirwa/Eklingji/Delwara; wired FTTH near Amberi/Chirwa only",
       "livabilityScore10": 8.6,
@@ -2034,13 +2597,80 @@
         "budgetValue": 56,
         "livabilityConnectivity": 86,
         "airbnbScenicAppeal": 88,
-        "soilFarmingSuitability": 74
+        "soilFarmingSuitability": 74,
+        "resaleLiquidity": 80,
+        "schoolAccess": 92
       },
-      "compositeScore": 67.8,
+      "compositeScore": 70.8,
       "summaryTakeaway": "Iconic Eklingji NH-58 brand and livability, but overpriced for ₹1.05 Cr land budget (22.1k sq ft @ ₹475/sq ft misses UDA 26,910 sq ft single-farmhouse threshold) plus OE Bargaon & UDA transitional hold.",
-      "overallRank": 17,
-      "archetypeRank": 11,
-      "isTop5": false
+      "overallRank": 14,
+      "archetypeRank": 9,
+      "isTop5": false,
+      "resaleProfile": {
+        "resaleScore": 80,
+        "resaleRank": 5,
+        "liquidityTier": "Medium-High",
+        "estimatedExitMonths": "4–8 mo",
+        "primaryBuyerPool": "Eklingji heritage villa buyers & high-net-worth second-home seekers",
+        "exitFrictionNote": "High brand pull on NH-58, tempered by high ₹475/sq ft ticket size & UDA 70-village transitional paperwork.",
+        "subScores": {
+          "buyerPoolDepth": 88,
+          "highwayVisibility": 88,
+          "titleTransferability": 66,
+          "ticketFlexibility": 68
+        }
+      },
+      "schoolProfile": {
+        "schoolScore": 92,
+        "schoolRank": 2,
+        "availabilityTier": "Excellent (Hub Access)",
+        "nearestSchoolName": "Seedling Modern Public School",
+        "nearestSchoolBoard": "CBSE",
+        "nearestSchoolLocation": "Sapetia / Bedla Rd",
+        "nearestSchoolRoadKm": 14.2,
+        "nearestSchoolDriveMin": 19,
+        "schoolsWithin25MinCount": 4,
+        "schoolsWithin35MinCount": 12,
+        "schoolsWithin40MinCount": 13,
+        "schoolBusCoverage": "Confirmed / High",
+        "commuteNote": "Direct 4-lane NH-58 glide straight into Sukher/Bhuwana school cluster (Witty, Seedling, Ryan, DPS Udaipur, Rockwoods in 19–27 min).",
+        "localRuralOptions": "Heritage Girls School (boarding, ~4 km north on NH-58 Munwas) + full Sukher/Bhuwana CBSE hub.",
+        "subScores": {
+          "nearestProximity": 88,
+          "availabilityDepth": 98,
+          "busCorridorFeasibility": 92
+        },
+        "nearestSchoolsList": [
+          {
+            "name": "Seedling Modern Public School",
+            "board": "CBSE",
+            "location": "Sapetia / Bedla Rd",
+            "roadKm": 14.2,
+            "driveMin": 19
+          },
+          {
+            "name": "Witty International School",
+            "board": "CBSE",
+            "location": "Sukher (NH-58 Entry)",
+            "roadKm": 14.8,
+            "driveMin": 19
+          },
+          {
+            "name": "Ryan International School",
+            "board": "CBSE",
+            "location": "Chitrakoot Nagar, Bhuwana",
+            "roadKm": 16.9,
+            "driveMin": 24
+          },
+          {
+            "name": "DPS Udaipur",
+            "board": "CBSE",
+            "location": "Bhuwana–Pratapnagar Bypass",
+            "roadKm": 17.6,
+            "driveMin": 25
+          }
+        ]
+      }
     },
     {
       "id": "kaya",
@@ -2135,7 +2765,7 @@
       "cityCenterMin": "25-45",
       "airportMin": "35-55",
       "nearestHospitals": "Geetanjali Medical College NH-48 Manwakhera (12-25 min — best south tertiary care!), PIMS Umarda (20-32 min), GBH American (25-40 min)",
-      "nearestSchools": "St. Anthony's Balicha (15-25 min), Central Academy Hiran Magri (18-30 min), St. Paul's (25-38 min), DPS Bhuwana (30-42 min)",
+      "nearestSchools": "St. Anthony's Sr. Sec. School (9.7 km / ~14 min), Central Academy (Hiran Magri) (16.1 km / ~26 min), Maharana Mewar Public School (16.7 km / ~27 min), St. Paul's Sr. Sec. School (19.0 km / ~31 min)",
       "roadQuality": "Excellent (6-lane NH-48 Ahmedabad Highway; note Paduna Toll Plaza adds recurring cost for Paduna/Tidi)",
       "internetConnectivity": "Strong Jio/Airtel 5G & AirFiber along NH-48 (Kaya/Barapal); weaker off-highway in Tidi",
       "livabilityScore10": 8.4,
@@ -2148,13 +2778,617 @@
         "budgetValue": 56,
         "livabilityConnectivity": 84,
         "airbnbScenicAppeal": 78,
-        "soilFarmingSuitability": 72
+        "soilFarmingSuitability": 72,
+        "resaleLiquidity": 79,
+        "schoolAccess": 92
       },
-      "compositeScore": 66.7,
+      "compositeScore": 69.9,
       "summaryTakeaway": "Fast 17.5 km NH-48 / Geetanjali Hospital access, but inflated by speculative unawarded Kaya–Kavita Ring Road hype (₹450/sq ft → 23.3k sq ft), High Sec 42 risk, and UDA fringe uncertainty.",
+      "overallRank": 15,
+      "archetypeRank": 10,
+      "isTop5": false,
+      "resaleProfile": {
+        "resaleScore": 79,
+        "resaleRank": 6,
+        "liquidityTier": "Medium-High",
+        "estimatedExitMonths": "4–8 mo",
+        "primaryBuyerPool": "Speculative NH-48/Ring-Road investors & Geetanjali corridor commuters",
+        "exitFrictionNote": "Active investor turnover on NH-48, but speculative pricing & High Sec 42 / UDA fringe friction.",
+        "subScores": {
+          "buyerPoolDepth": 84,
+          "highwayVisibility": 88,
+          "titleTransferability": 68,
+          "ticketFlexibility": 72
+        }
+      },
+      "schoolProfile": {
+        "schoolScore": 92,
+        "schoolRank": 1,
+        "availabilityTier": "Excellent (Hub Access)",
+        "nearestSchoolName": "St. Anthony's Sr. Sec. School",
+        "nearestSchoolBoard": "CBSE",
+        "nearestSchoolLocation": "Govardhan Vilas / Baleecha NH-48",
+        "nearestSchoolRoadKm": 9.7,
+        "nearestSchoolDriveMin": 14,
+        "schoolsWithin25MinCount": 1,
+        "schoolsWithin35MinCount": 7,
+        "schoolsWithin40MinCount": 12,
+        "schoolBusCoverage": "Confirmed / High",
+        "commuteNote": "Fastest South NH-48 school run: St. Anthony's Bypass is ~14 min; Hiran Magri & Central Udaipur schools 25–33 min via 4-lane NH-48.",
+        "localRuralOptions": "St. Anthony's Main Bypass campus (10 km) + Geetanjali University / Hiran Magri coaching cluster.",
+        "subScores": {
+          "nearestProximity": 97,
+          "availabilityDepth": 85,
+          "busCorridorFeasibility": 92
+        },
+        "nearestSchoolsList": [
+          {
+            "name": "St. Anthony's Sr. Sec. School",
+            "board": "CBSE",
+            "location": "Govardhan Vilas / Baleecha NH-48",
+            "roadKm": 9.7,
+            "driveMin": 14
+          },
+          {
+            "name": "Central Academy (Hiran Magri)",
+            "board": "CBSE",
+            "location": "Hiran Magri Sec 3/4",
+            "roadKm": 16.1,
+            "driveMin": 26
+          },
+          {
+            "name": "Maharana Mewar Public School",
+            "board": "CBSE",
+            "location": "City Palace",
+            "roadKm": 16.7,
+            "driveMin": 27
+          },
+          {
+            "name": "St. Paul's Sr. Sec. School",
+            "board": "CBSE",
+            "location": "Bhupalpura",
+            "roadKm": 19.0,
+            "driveMin": 31
+          }
+        ]
+      }
+    },
+    {
+      "id": "palana_khurd",
+      "name": "Palana Khurd (Palana Belt)",
+      "corridor": "NE-Clean (Mavli Periphery)",
+      "corridorId": "east_ne_clean",
+      "archetype": "fertile-flat",
+      "tehsil": "Ghasa",
+      "district": "Udaipur",
+      "lat": 24.80235,
+      "lng": 73.86983,
+      "straightLineKm": 28.89,
+      "roadKm": 32.0,
+      "outerRimFlag": true,
+      "cgwbBlock": "Mavli",
+      "cgwbStatus2025": "Over-Exploited",
+      "cgwbStageNote": "131.47% Over-Exploited (2023 verified; OE 2025)",
+      "mayJuneStressScore": 52,
+      "twelveMonthWaterScore": 63,
+      "borewellDepthFt": "380–520 ft",
+      "preMonsoonRisk": "High-Moderate (Mavli 131.47% OE + heavy surrounding agricultural pumping lowers May water table >20 m; requires deep bore + lined talai + recharge shaft)",
+      "surfaceWaterRecharge": "Minor village percolation tanks & seasonal drainage channels",
+      "waterQualityRisk": "Moderate–Elevated (isolated NE Mavli pockets show higher EC >2,000 µS/cm & geogenic Fluoride >1.5 mg/L — strict pre-purchase NABL test mandatory)",
+      "terrainAndView": "Wide flat Mewar agricultural plain on the 30 km NE outer rim; pure rural farming character (lowest land rate, weakest Airbnb pull).",
+      "soilAndOrganicSuitability": "Deep clay-loam / black-brown agricultural soil — high crop & fodder yields.",
+      "hydrogeologicalJustification": "Included as the deep-value fertile-flat NE benchmark (highest acreage per rupee & cleanest rural titles), while transparently reflecting Mavli's 131.47% Over-Exploited status and NE EC/Fluoride watch-outs (52 May–June / 63 12-month).",
+      "nearestSajjangarhEszEdgeKm": 27.64,
+      "nearestExclusionKm": 27.64,
+      "nearestExclusionName": "Sajjangarh ESZ (Edge)",
+      "dabokArpDistanceKm": 20.6,
+      "dabokArpBearingDeg": 353.5,
+      "aaiAirportNoiseFlag": "LOW / CLEAR",
+      "microSitingCondition": null,
+      "authorityStatus": "Gram Panchayat (Outside UDA)",
+      "jurisdictionType": "gram-panchayat",
+      "legalRiskLevel": "Low",
+      "masterPlanZoneNote": "Outside UDA (Palana Khurd LGD 105405; Palana Kalan LGD 105404); outer 30 km rim (28.9 km SL / 32 km road; target western GP flats ~28-30 km).",
+      "environmentalAaiFlags": [
+        "Clear of all industrial zones, ESZs, & airport noise funnel (>18 km N/NNE of ARP)"
+      ],
+      "section42Risk": "Low",
+      "conversionRoute": "Rural 2026 Rules (SDO Mavli/Ghasa)",
+      "legalVerdict": "Highly Favorable (Cleanest legal & title pathway)",
+      "keyRedFlags": [
+        "CGWB 2025 Over-Exploited block (Mavli): valley-floor VES survey + 2.64L L HDPE talai mandatory",
+        "Outer 30 km rim (32.0 km road to village HQ): target western/near-side GP parcels (~28–30 km)"
+      ],
+      "rateSqftLow": 130,
+      "rateSqftMid": 185,
+      "rateSqftHigh": 260,
+      "dlcAgriSqft": "18-45",
+      "dlcConvertedSqft": "85-165",
+      "dlcPctOfMarket": "13%-24% (agri) / 45%-63% (converted)",
+      "ratesNormalized": {
+        "sqft": {
+          "low": 130,
+          "mid": 185,
+          "high": 260
+        },
+        "kachchaBigha": {
+          "low": 2265120,
+          "mid": 3223440,
+          "high": 4530240
+        },
+        "puccaBigha": {
+          "low": 3539250,
+          "mid": 5036625,
+          "high": 7078500
+        },
+        "acre": {
+          "low": 5662800,
+          "mid": 8058600,
+          "high": 11325600
+        },
+        "hectare": {
+          "low": 13993070,
+          "mid": 19913215,
+          "high": 27986140
+        }
+      },
+      "achievableSqftAt105L": 56757,
+      "achievableSqftRange100To115L": [
+        54054,
+        62162
+      ],
+      "sweetSpotFit": true,
+      "liquidity": "Low-Medium",
+      "appreciation5yrCagr": "7%-10%",
+      "marketNotes": "Deep agricultural value (1+ acre easily under ₹1 Cr), but 40-50 min to city schools/hospitals and minimal tourist Airbnb demand.",
+      "cityCenterMin": "30-50",
+      "airportMin": "8-25",
+      "nearestHospitals": "Geetanjali Medical College (22-38 min via bypass), Paras JK Shobhagpura (25-42 min), GBH Bedwas / Pacific Dental Debari (15-28 min)",
+      "nearestSchools": "Witty International School (30.9 km / ~45 min), MDS Public School (34.0 km / ~51 min), KV No. 1 Pratap Nagar (35.7 km / ~54 min), Rockwoods High School (37.3 km / ~56 min)",
+      "roadQuality": "Very Good (6-lane NH-27 for Bhatewar; Dabok-Vallabhnagar link for Karanpur [verify RWY 26 jet noise @ 6.59 km ENE]; 2-lane SH-9 for Khemli/Ghasa/Palana; SH-32/Kurabad Rd for Kurabad)",
+      "internetConnectivity": "Strong Jio/Airtel 5G & AirFiber in Dabok, Khemli, Bhatewar, Mavli; wired FTTH in Dabok/Mavli towns",
+      "livabilityScore10": 6.8,
+      "airbnbTier": "fertile-flat",
+      "airbnbBaseAnnualNetInr": 133187,
+      "airbnbBaseMonthlyNetInr": 11099,
+      "scores": {
+        "waterSecurity": 56,
+        "legalClarity": 87,
+        "budgetValue": 90,
+        "livabilityConnectivity": 68,
+        "airbnbScenicAppeal": 46,
+        "soilFarmingSuitability": 85,
+        "resaleLiquidity": 64,
+        "schoolAccess": 36
+      },
+      "compositeScore": 68.0,
+      "summaryTakeaway": "Deepest flat acreage per rupee (56.8k sq ft @ ₹185/sq ft) with clean Gram Panchayat titles, but outer 32 km rim and highest Mavli 131.5% OE groundwater stress & EC/fluoride exposure.",
+      "overallRank": 16,
+      "archetypeRank": 6,
+      "isTop5": false,
+      "resaleProfile": {
+        "resaleScore": 64,
+        "resaleRank": 16,
+        "liquidityTier": "Low",
+        "estimatedExitMonths": "12–18 mo",
+        "primaryBuyerPool": "Local agricultural buyers & long-horizon acreage holders",
+        "exitFrictionNote": "Slowest fertile-flat exit: outer 32 km rim + severe Mavli OE drawdown + agrarian-only buyer pool.",
+        "subScores": {
+          "buyerPoolDepth": 48,
+          "highwayVisibility": 56,
+          "titleTransferability": 84,
+          "ticketFlexibility": 80
+        }
+      },
+      "schoolProfile": {
+        "schoolScore": 36,
+        "schoolRank": 15,
+        "availabilityTier": "Long Commute (Car/Boarding)",
+        "nearestSchoolName": "Witty International School",
+        "nearestSchoolBoard": "CBSE",
+        "nearestSchoolLocation": "Sukher (NH-58 Entry)",
+        "nearestSchoolRoadKm": 30.9,
+        "nearestSchoolDriveMin": 45,
+        "schoolsWithin25MinCount": 0,
+        "schoolsWithin35MinCount": 0,
+        "schoolsWithin40MinCount": 0,
+        "schoolBusCoverage": "Car Drop Required",
+        "commuteNote": "32 km NE Mavli periphery; all Tier-1 Udaipur city schools take 45–54 min each way in morning traffic.",
+        "localRuralOptions": "Jawahar Navodaya Vidyalaya (JNV) Mavli nearby; daily Udaipur city schooling is impractical without boarding/relocation.",
+        "subScores": {
+          "nearestProximity": 41,
+          "availabilityDepth": 20,
+          "busCorridorFeasibility": 54
+        },
+        "nearestSchoolsList": [
+          {
+            "name": "Witty International School",
+            "board": "CBSE",
+            "location": "Sukher (NH-58 Entry)",
+            "roadKm": 30.9,
+            "driveMin": 45
+          },
+          {
+            "name": "MDS Public School",
+            "board": "CBSE",
+            "location": "Pratap Nagar (Dheekli Rd)",
+            "roadKm": 34.0,
+            "driveMin": 51
+          },
+          {
+            "name": "KV No. 1 Pratap Nagar",
+            "board": "CBSE",
+            "location": "Pratap Nagar",
+            "roadKm": 35.7,
+            "driveMin": 54
+          },
+          {
+            "name": "Rockwoods High School",
+            "board": "CBSE",
+            "location": "Chitrakoot Nagar Bypass",
+            "roadKm": 37.3,
+            "driveMin": 56
+          }
+        ]
+      }
+    },
+    {
+      "id": "majawad",
+      "name": "Majawad",
+      "corridor": "NW / West-Outer (Gogunda)",
+      "corridorId": "nw_west_outer",
+      "archetype": "hill-valley",
+      "tehsil": "Gogunda",
+      "district": "Udaipur",
+      "lat": 24.67007,
+      "lng": 73.51956,
+      "straightLineKm": 21.66,
+      "roadKm": 27.0,
+      "outerRimFlag": false,
+      "cgwbBlock": "Gogunda",
+      "cgwbStatus2025": "Critical",
+      "cgwbStageNote": "90–100% Critical (2023–2025)",
+      "mayJuneStressScore": 74,
+      "twelveMonthWaterScore": 78,
+      "borewellDepthFt": "220–380 ft",
+      "preMonsoonRisk": "Low–Moderate (calc-schist/biotite-schist fracture aquifers in Critical Gogunda block retain moisture better than eastern plains)",
+      "surfaceWaterRecharge": "Upper Wakal / Sabarmati headwater streams & plateau check-dams (CGWB notes shallow 2–5 m post-monsoon levels)",
+      "waterQualityRisk": "Very Low (pristine headwaters, 350–800 mg/L TDS, low F/NO3; note legal Forest NOC mandatory re 1945/46 Mewar notification!)",
+      "terrainAndView": "High-elevation lush Aravalli valley on Gogunda plateau flank; cool microclimate, rolling wooded hills & quiet rural charm.",
+      "soilAndOrganicSuitability": "Heavy clay to clay loam in valley depressions (high moisture retention, great for orchards & kharif/rabi organic crops; add organic compost for aeration).",
+      "hydrogeologicalJustification": "Hydrogeologically one of the strongest hill-valley pockets: Critical Gogunda block (not OE), Delhi-Supergroup calc-schist fracture aquifers (high localized yields), and pristine headwater quality. Legal caution: verify non-forest Jamabandi per `zoning-legal`.",
+      "nearestSajjangarhEszEdgeKm": 10.45,
+      "nearestExclusionKm": 10.45,
+      "nearestExclusionName": "Sajjangarh ESZ (Edge)",
+      "dabokArpDistanceKm": 38.16,
+      "dabokArpBearingDeg": 278.8,
+      "aaiAirportNoiseFlag": "LOW / CLEAR",
+      "microSitingCondition": null,
+      "authorityStatus": "Gram Panchayat (Outside UDA)",
+      "jurisdictionType": "gram-panchayat",
+      "legalRiskLevel": "High-Title-Forest",
+      "masterPlanZoneNote": "Outside UDA, BUT Rajasthan HC (LRs of Kanhiya Lal v. BOR, 11 Oct 2022, SAW/585/2007) confirmed 1945/1946 Mewar State Forest notifications cover disputed Jagirdar lands in Majawad.",
+      "environmentalAaiFlags": [
+        "1945/1946 Mewar State Forest notification hazard — MANDATORY Forest Dept Non-Forest NOC before token",
+        "Clear of Sajjangarh ESZ"
+      ],
+      "section42Risk": "Moderate",
+      "conversionRoute": "Rural 2026 Rules (SDO Gogunda — ONLY after Forest NOC)",
+      "legalVerdict": "High Caution (Mandatory Forest Dept non-forest clearance before token)",
+      "keyRedFlags": [
+        "1945/46 Mewar State Forest Khasra hazard (LRs of Kanhiya Lal, Raj HC 2022): Forest Dept Non-Forest NOC mandatory"
+      ],
+      "rateSqftLow": 170,
+      "rateSqftMid": 240,
+      "rateSqftHigh": 340,
+      "dlcAgriSqft": "22-58",
+      "dlcConvertedSqft": "100-195",
+      "dlcPctOfMarket": "13%-24% (agri) / 42%-58% (converted)",
+      "ratesNormalized": {
+        "sqft": {
+          "low": 170,
+          "mid": 240,
+          "high": 340
+        },
+        "kachchaBigha": {
+          "low": 2962080,
+          "mid": 4181760,
+          "high": 5924160
+        },
+        "puccaBigha": {
+          "low": 4628250,
+          "mid": 6534000,
+          "high": 9256500
+        },
+        "acre": {
+          "low": 7405200,
+          "mid": 10454400,
+          "high": 14810400
+        },
+        "hectare": {
+          "low": 18298630,
+          "mid": 25833360,
+          "high": 36597260
+        }
+      },
+      "achievableSqftAt105L": 43750,
+      "achievableSqftRange100To115L": [
+        41667,
+        47917
+      ],
+      "sweetSpotFit": true,
+      "liquidity": "Low-Medium",
+      "appreciation5yrCagr": "8%-11%",
+      "marketNotes": "Split cleanly from excluded Kathar. Strong Gogunda Critical headwater value (₹1.00-1.15 Cr buys ~41.7k-47.9k sq ft at mid rate). HIGH LEGAL CAUTION: 1945/46 Mewar State Forest Khasra hazard (LRs of Kanhiya Lal, Raj HC 2022) — mandatory Forest Dept Non-Forest NOC before token.",
+      "cityCenterMin": "38-50",
+      "airportMin": "55-68",
+      "nearestHospitals": "Pacific Medical College (28-38 min), Paras JK (36-46 min)",
+      "nearestSchools": "The Study Sr. Sec. School (16.4 km / ~28 min), Seedling Modern Public School (23.5 km / ~38 min), St. Mary's Convent School (26.3 km / ~44 min), Witty International School (26.7 km / ~44 min)",
+      "roadQuality": "Good on NH-27, hilly/narrower off-highway",
+      "internetConnectivity": "4G/5G on highway; AirFiber/BSNL FTTH spotty in interior valleys",
+      "livabilityScore10": 6.4,
+      "airbnbTier": "hill-valley",
+      "airbnbBaseAnnualNetInr": 439066,
+      "airbnbBaseMonthlyNetInr": 36589,
+      "scores": {
+        "waterSecurity": 76,
+        "legalClarity": 44,
+        "budgetValue": 90,
+        "livabilityConnectivity": 64,
+        "airbnbScenicAppeal": 78,
+        "soilFarmingSuitability": 80,
+        "resaleLiquidity": 55,
+        "schoolAccess": 53
+      },
+      "compositeScore": 67.1,
+      "summaryTakeaway": "Strong Gogunda Critical headwater valley (74/78) at ₹240/sq ft, downgraded strictly due to 1945/46 Mewar State Forest Khasra hazard (LRs of Kanhiya Lal, Raj HC 2022) — Forest Dept Non-Forest NOC mandatory.",
+      "overallRank": 17,
+      "archetypeRank": 11,
+      "isTop5": false,
+      "resaleProfile": {
+        "resaleScore": 55,
+        "resaleRank": 18,
+        "liquidityTier": "Very Low",
+        "estimatedExitMonths": "14–24 mo",
+        "primaryBuyerPool": "Specialized Gogunda hill-farm buyers (ONLY with Forest Dept NOC)",
+        "exitFrictionNote": "Hardest resale in roster: 1945/46 Mewar Forest litigation history triggers bank/lawyer walkaways unless backed by Forest NOC.",
+        "subScores": {
+          "buyerPoolDepth": 54,
+          "highwayVisibility": 58,
+          "titleTransferability": 42,
+          "ticketFlexibility": 76
+        }
+      },
+      "schoolProfile": {
+        "schoolScore": 53,
+        "schoolRank": 11,
+        "availabilityTier": "Moderate (Single-Corridor)",
+        "nearestSchoolName": "The Study Sr. Sec. School",
+        "nearestSchoolBoard": "CBSE",
+        "nearestSchoolLocation": "Badi / Hawala Kalan",
+        "nearestSchoolRoadKm": 16.4,
+        "nearestSchoolDriveMin": 28,
+        "schoolsWithin25MinCount": 0,
+        "schoolsWithin35MinCount": 1,
+        "schoolsWithin40MinCount": 2,
+        "schoolBusCoverage": "Car Drop Required",
+        "commuteNote": "Outer Gogunda hills (~28 min to The Study Badi, ~38 min to Seedling Sapetia); daily city school commute needs car drop/carpool.",
+        "localRuralOptions": "Gogunda town schools locally; The Study Khudala (Badi) is the only Tier-1 school under 35 min.",
+        "subScores": {
+          "nearestProximity": 72,
+          "availabilityDepth": 28,
+          "busCorridorFeasibility": 52
+        },
+        "nearestSchoolsList": [
+          {
+            "name": "The Study Sr. Sec. School",
+            "board": "CBSE",
+            "location": "Badi / Hawala Kalan",
+            "roadKm": 16.4,
+            "driveMin": 28
+          },
+          {
+            "name": "Seedling Modern Public School",
+            "board": "CBSE",
+            "location": "Sapetia / Bedla Rd",
+            "roadKm": 23.5,
+            "driveMin": 38
+          },
+          {
+            "name": "St. Mary's Convent School",
+            "board": "CBSE",
+            "location": "New Fatehpura",
+            "roadKm": 26.3,
+            "driveMin": 44
+          },
+          {
+            "name": "Witty International School",
+            "board": "CBSE",
+            "location": "Sukher (NH-58 Entry)",
+            "roadKm": 26.7,
+            "driveMin": 44
+          }
+        ]
+      }
+    },
+    {
+      "id": "pai",
+      "name": "Pai",
+      "corridor": "SW / West-Outer (Alsigarh belt)",
+      "corridorId": "nw_west_outer",
+      "archetype": "hill-valley",
+      "tehsil": "Barapal",
+      "district": "Udaipur",
+      "lat": 24.43658,
+      "lng": 73.57593,
+      "straightLineKm": 21.56,
+      "roadKm": 28.0,
+      "outerRimFlag": false,
+      "cgwbBlock": "Girwa_Rural",
+      "cgwbStatus2025": "Critical",
+      "cgwbStageNote": "90–100% Critical (2023–2025)",
+      "mayJuneStressScore": 74,
+      "twelveMonthWaterScore": 77,
+      "borewellDepthFt": "220–360 ft",
+      "preMonsoonRisk": "Low–Moderate (valley floor near Wakal tributary anicuts survives May well; ridges dry up)",
+      "surfaceWaterRecharge": "Wakal River upper tributaries, seasonal waterfalls & watershed check-dams",
+      "waterQualityRisk": "Very Low (pristine forest watershed, low TDS 300–750 mg/L, zero industrial load)",
+      "terrainAndView": "Deep, verdant Aravalli valley south of Alsigarh with dramatic steep mountain amphitheater and narrow flat valley benches.",
+      "soilAndOrganicSuitability": "Fertile stream-deposited valley loam in narrow flats; rocky on hillsides (parcel selection critical for cowshed & farm footprint).",
+      "hydrogeologicalJustification": "Strong Critical-block water reliability and clean forest-catchment water; scored slightly below Alsigarh because narrower valley geometry and steeper terrain limit large flat organic farm layouts.",
+      "nearestSajjangarhEszEdgeKm": 15.94,
+      "nearestExclusionKm": 15.94,
+      "nearestExclusionName": "Sajjangarh ESZ (Edge)",
+      "dabokArpDistanceKm": 37.89,
+      "dabokArpBearingDeg": 237.8,
+      "aaiAirportNoiseFlag": "LOW / CLEAR",
+      "microSitingCondition": null,
+      "authorityStatus": "Gram Panchayat (Outside UDA)",
+      "jurisdictionType": "gram-panchayat",
+      "legalRiskLevel": "Moderate-High (Title)",
+      "masterPlanZoneNote": "Outside UDA; rural hilly village (LGD 106548).",
+      "environmentalAaiFlags": [
+        "Hilly forest blocks",
+        "Clear of Sajjangarh ESZ"
+      ],
+      "section42Risk": "Very High (Predominantly ST holdings)",
+      "conversionRoute": "Rural 2026 Rules (SDO)",
+      "legalVerdict": "Caution (High Section 42 title scarcity & narrow hill roads)",
+      "keyRedFlags": [
+        "Section 42 ST/SC title vigilance (Very High (Predominantly ST holdings)): verify unbroken General/OBC Jamabandi chain"
+      ],
+      "rateSqftLow": 160,
+      "rateSqftMid": 240,
+      "rateSqftHigh": 340,
+      "dlcAgriSqft": "20-55",
+      "dlcConvertedSqft": "100-190",
+      "dlcPctOfMarket": "12%-23% (agri) / 40%-58% (converted)",
+      "ratesNormalized": {
+        "sqft": {
+          "low": 160,
+          "mid": 240,
+          "high": 340
+        },
+        "kachchaBigha": {
+          "low": 2787840,
+          "mid": 4181760,
+          "high": 5924160
+        },
+        "puccaBigha": {
+          "low": 4356000,
+          "mid": 6534000,
+          "high": 9256500
+        },
+        "acre": {
+          "low": 6969600,
+          "mid": 10454400,
+          "high": 14810400
+        },
+        "hectare": {
+          "low": 17222240,
+          "mid": 25833360,
+          "high": 36597260
+        }
+      },
+      "achievableSqftAt105L": 43750,
+      "achievableSqftRange100To115L": [
+        41667,
+        47917
+      ],
+      "sweetSpotFit": true,
+      "liquidity": "Low-Medium",
+      "appreciation5yrCagr": "7%-10%",
+      "marketNotes": "Deep green Aravalli valley on Jhadol Road; affordable for 40,000+ sq ft, but tribal/ST land prevalence is high (Section 42B restricts non-ST purchase) and daily school/hospital commute is weakest.",
+      "cityCenterMin": "32-48",
+      "airportMin": "55-75",
+      "nearestHospitals": "Geetanjali Medical College NH-48 (35-50 min), GBH American / MB Govt Hospital (35-48 min)",
+      "nearestSchools": "Maharana Mewar Public School (26.7 km / ~59 min), St. Anthony's Sr. Sec. School (29.0 km / ~64 min), St. Mary's Convent School (29.1 km / ~64 min), The Study Sr. Sec. School (30.2 km / ~66 min)",
+      "roadQuality": "Moderate (winding 2-lane hill roads via Sisarma/Nai or SH-50 Jhadol Rd; slower in monsoon/night)",
+      "internetConnectivity": "4G/5G uneven in hill shadows; AirFiber requires clear line-of-sight to tower; no wired FTTH in deep valley",
+      "livabilityScore10": 5.8,
+      "airbnbTier": "hill-valley",
+      "airbnbBaseAnnualNetInr": 439066,
+      "airbnbBaseMonthlyNetInr": 36589,
+      "scores": {
+        "waterSecurity": 75,
+        "legalClarity": 56,
+        "budgetValue": 90,
+        "livabilityConnectivity": 58,
+        "airbnbScenicAppeal": 76,
+        "soilFarmingSuitability": 78,
+        "resaleLiquidity": 58,
+        "schoolAccess": 26
+      },
+      "compositeScore": 66.3,
+      "summaryTakeaway": "Lush Critical headwater valley (74/77) with deep affordability (43.8k sq ft @ ₹240/sq ft), but Very High Section 42 ST title scarcity and remotest daily school/hospital commute.",
       "overallRank": 18,
       "archetypeRank": 12,
-      "isTop5": false
+      "isTop5": false,
+      "resaleProfile": {
+        "resaleScore": 58,
+        "resaleRank": 17,
+        "liquidityTier": "Low",
+        "estimatedExitMonths": "12–20 mo",
+        "primaryBuyerPool": "Niche eco-retreat buyers willing to navigate rural SW hills",
+        "exitFrictionNote": "Thin resale pool: remote 28 km winding road + Very High Sec 42 ST title scarcity.",
+        "subScores": {
+          "buyerPoolDepth": 54,
+          "highwayVisibility": 52,
+          "titleTransferability": 56,
+          "ticketFlexibility": 78
+        }
+      },
+      "schoolProfile": {
+        "schoolScore": 26,
+        "schoolRank": 18,
+        "availabilityTier": "Long Commute (Car/Boarding)",
+        "nearestSchoolName": "Maharana Mewar Public School",
+        "nearestSchoolBoard": "CBSE",
+        "nearestSchoolLocation": "City Palace",
+        "nearestSchoolRoadKm": 26.7,
+        "nearestSchoolDriveMin": 59,
+        "schoolsWithin25MinCount": 0,
+        "schoolsWithin35MinCount": 0,
+        "schoolsWithin40MinCount": 0,
+        "schoolBusCoverage": "Car Drop Required",
+        "commuteNote": "Remote 28 km SW hill valley; winding hill road through Sisarma/Nai pushes all Tier-1 Udaipur schools to 55–64 min each way.",
+        "localRuralOptions": "Rural village schools only; unsuitable for daily Udaipur city school commute.",
+        "subScores": {
+          "nearestProximity": 24,
+          "availabilityDepth": 20,
+          "busCorridorFeasibility": 42
+        },
+        "nearestSchoolsList": [
+          {
+            "name": "Maharana Mewar Public School",
+            "board": "CBSE",
+            "location": "City Palace",
+            "roadKm": 26.7,
+            "driveMin": 59
+          },
+          {
+            "name": "St. Anthony's Sr. Sec. School",
+            "board": "CBSE",
+            "location": "Govardhan Vilas / Baleecha NH-48",
+            "roadKm": 29.0,
+            "driveMin": 64
+          },
+          {
+            "name": "St. Mary's Convent School",
+            "board": "CBSE",
+            "location": "New Fatehpura",
+            "roadKm": 29.1,
+            "driveMin": 64
+          },
+          {
+            "name": "The Study Sr. Sec. School",
+            "board": "CBSE",
+            "location": "Badi / Hawala Kalan",
+            "roadKm": 30.2,
+            "driveMin": 66
+          }
+        ]
+      }
     }
   ],
   "exclusionZones": [
@@ -5839,6 +7073,134 @@
       "category": "Setup & Costing",
       "title": "Indicative 2025-2026 Udaipur market estimates for borewell drilling (₹95-155/ft rock slabs), precast vs local stone boundary walls, and house construction (₹1,800-2,600/sq ft).",
       "url": "Indicative 2025-2026 Udaipur market estimates for borewell drilling (₹95-155/ft rock slabs), precast vs local stone boundary walls, and house construction (₹1,800-2,600/sq ft)."
+    }
+  ],
+  "udaipurSchoolsDirectory": [
+    {
+      "id": "witty_sukher",
+      "name": "Witty International School",
+      "board": "CBSE",
+      "location": "Sukher (NH-58 Entry)",
+      "sector": "North",
+      "lat": 24.6295,
+      "lng": 73.7195
+    },
+    {
+      "id": "seedling_sapetia",
+      "name": "Seedling Modern Public School",
+      "board": "CBSE",
+      "location": "Sapetia / Bedla Rd",
+      "sector": "NW",
+      "lat": 24.6365,
+      "lng": 73.6945
+    },
+    {
+      "id": "dps_bhuwana",
+      "name": "DPS Udaipur",
+      "board": "CBSE",
+      "location": "Bhuwana–Pratapnagar Bypass",
+      "sector": "North",
+      "lat": 24.609,
+      "lng": 73.7238
+    },
+    {
+      "id": "rockwoods_bypass",
+      "name": "Rockwoods High School",
+      "board": "CBSE",
+      "location": "Chitrakoot Nagar Bypass",
+      "sector": "NE",
+      "lat": 24.606,
+      "lng": 73.733
+    },
+    {
+      "id": "ryan_bhuwana",
+      "name": "Ryan International School",
+      "board": "CBSE",
+      "location": "Chitrakoot Nagar, Bhuwana",
+      "sector": "North",
+      "lat": 24.6145,
+      "lng": 73.722
+    },
+    {
+      "id": "the_study_badi",
+      "name": "The Study Sr. Sec. School",
+      "board": "CBSE",
+      "location": "Badi / Hawala Kalan",
+      "sector": "West",
+      "lat": 24.623,
+      "lng": 73.633
+    },
+    {
+      "id": "mds_pratapnagar",
+      "name": "MDS Public School",
+      "board": "CBSE",
+      "location": "Pratap Nagar (Dheekli Rd)",
+      "sector": "East",
+      "lat": 24.5975,
+      "lng": 73.76
+    },
+    {
+      "id": "kv1_pratapnagar",
+      "name": "KV No. 1 Pratap Nagar",
+      "board": "CBSE",
+      "location": "Pratap Nagar",
+      "sector": "East",
+      "lat": 24.588,
+      "lng": 73.749
+    },
+    {
+      "id": "st_pauls_bhupal",
+      "name": "St. Paul's Sr. Sec. School",
+      "board": "CBSE",
+      "location": "Bhupalpura",
+      "sector": "Central",
+      "lat": 24.5915,
+      "lng": 73.7085
+    },
+    {
+      "id": "cps_bhupalpura",
+      "name": "Central Public School (CPS)",
+      "board": "CBSE",
+      "location": "New Bhupalpura",
+      "sector": "Central",
+      "lat": 24.5955,
+      "lng": 73.7135
+    },
+    {
+      "id": "st_anthonys_nh48",
+      "name": "St. Anthony's Sr. Sec. School",
+      "board": "CBSE",
+      "location": "Govardhan Vilas / Baleecha NH-48",
+      "sector": "South",
+      "lat": 24.525,
+      "lng": 73.694
+    },
+    {
+      "id": "central_acad_hm",
+      "name": "Central Academy (Hiran Magri)",
+      "board": "CBSE",
+      "location": "Hiran Magri Sec 3/4",
+      "sector": "South",
+      "lat": 24.5655,
+      "lng": 73.72
+    },
+    {
+      "id": "mmps_citypalace",
+      "name": "Maharana Mewar Public School",
+      "board": "CBSE",
+      "location": "City Palace",
+      "sector": "Central",
+      "lat": 24.5764,
+      "lng": 73.6835
+    },
+    {
+      "id": "st_marys_fatehpura",
+      "name": "St. Mary's Convent School",
+      "board": "CBSE",
+      "location": "New Fatehpura",
+      "sector": "Central",
+      "lat": 24.6005,
+      "lng": 73.686
     }
   ]
 }
