@@ -24,7 +24,7 @@ export type MapColorMode =
   | "archetype"
   | "jurisdiction";
 
-export type BasemapStyle = "positron" | "osm";
+export type BasemapStyle = "topo" | "osm" | "satellite";
 
 interface CorridorLeafletMapProps {
   colorMode: MapColorMode;
@@ -169,14 +169,16 @@ export default function CorridorLeafletMap({
   }, [visibleExclusionIds]);
 
   const tileUrl =
-    basemap === "positron"
-      ? "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png"
-      : "https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png";
+    basemap === "topo"
+      ? "https://server.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}"
+      : basemap === "satellite"
+      ? "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}"
+      : "https://tile.openstreetmap.org/{z}/{x}/{y}.png";
 
   const tileAttribution =
-    basemap === "positron"
-      ? '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>'
-      : '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors';
+    basemap === "osm"
+      ? '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+      : "Tiles &copy; Esri — Esri, USGS, NOAA, OpenStreetMap contributors";
 
   return (
     <MapContainer
@@ -185,7 +187,14 @@ export default function CorridorLeafletMap({
       scrollWheelZoom={true}
       className="w-full h-full z-0"
     >
-      <TileLayer url={tileUrl} attribution={tileAttribution} />
+      <TileLayer key={basemap} url={tileUrl} attribution={tileAttribution} />
+      {basemap === "satellite" && (
+        <TileLayer
+          key="satellite-labels"
+          url="https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}"
+          attribution=""
+        />
+      )}
       <MapFlyController selectedVillage={selectedVillage} />
 
       {/* 15 km & 30 km Concentric Distance Rings around Surajpole */}

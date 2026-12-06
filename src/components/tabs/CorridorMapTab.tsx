@@ -71,7 +71,7 @@ export default function CorridorMapTab({
     return new Map(res.ranked.map((r) => [r.village.id, r]));
   }, [buyerConfig]);
   const [colorMode, setColorMode] = useState<MapColorMode>("composite");
-  const [basemap, setBasemap] = useState<BasemapStyle>("positron");
+  const [basemap, setBasemap] = useState<BasemapStyle>("topo");
   const [showRings, setShowRings] = useState(true);
   const [showRunwayAxis, setShowRunwayAxis] = useState(true);
   const [showVetoedPins, setShowVetoedPins] = useState(true);
@@ -219,8 +219,9 @@ export default function CorridorMapTab({
               onChange={(e) => setBasemap(e.target.value as BasemapStyle)}
               className="rounded-lg border border-sandstone-300 bg-white px-2.5 py-1.5 text-xs font-medium text-charcoal"
             >
-              <option value="positron">Carto Positron</option>
-              <option value="osm">OpenStreetMap</option>
+              <option value="topo">Terrain / Topo (Default)</option>
+              <option value="osm">OpenStreetMap Roads</option>
+              <option value="satellite">Satellite + Labels</option>
             </select>
           </div>
         </div>
