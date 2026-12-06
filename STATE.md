@@ -1,7 +1,8 @@
 # Udaipur Farmhouse Land Selection — Swarm State Ledger
 
 **Last Updated:** 2026-12-06
-**CURRENT_WAVE:** Wave 1 — Parallel Deep Research (Launching)
+**Project Root:** `/home/antigravity/Projects/UdaipurFarmHouse`
+**CURRENT_WAVE:** Wave 1 — Parallel Deep Research (Running)
 **Model Mapping:**
 - Coordinator (`Carbon — High`): `gemini-4-carbon-high` (current coordinator)
 - `Neon — High`: `gemini-4-neon-high`
@@ -13,10 +14,10 @@
 | Wave | Worker | Model | Status | Exclusive Files |
 |---|---|---|---|---|
 | Coordinator | `coordinator` | `gemini-4-carbon-high` | `running` | `STATE.md`, `state.json`, `data/udaipur-farmhouse-data.json`, `src/types/farmhouse.ts` |
-| Wave 1 | `zoning-legal` | `gemini-4-neon-high` | `pending` | `research/zoning-legal.md`, `research/zoning-legal.json` |
-| Wave 1 | `water-terrain` | `gemini-4-neon-high` | `pending` | `research/water-terrain.md`, `research/water-terrain.json` |
-| Wave 1 | `market-airbnb` | `gemini-4-neon-medium` | `pending` | `research/market-airbnb.md`, `research/market-airbnb.json` |
-| Wave 1 | `setup-costing` | `gemini-4-neon-medium` | `pending` | `research/setup-costing.md`, `research/setup-costing.json` |
+| Wave 1 | `zoning-legal` | `gemini-4-neon-high` | `running` | `research/zoning-legal.md`, `research/zoning-legal.json` |
+| Wave 1 | `water-terrain` | `gemini-4-neon-high` | `running` | `research/water-terrain.md`, `research/water-terrain.json` |
+| Wave 1 | `market-airbnb` | `gemini-4-neon-medium` | `running` | `research/market-airbnb.md`, `research/market-airbnb.json` |
+| Wave 1 | `setup-costing` | `gemini-4-neon-medium` | `running` | `research/setup-costing.md`, `research/setup-costing.json` |
 | Wave 2 | `research-critic` | `gemini-4-neon-high` | `pending` | `research/critique-gate-1.md` |
 | Wave 3A | `report-author` | `gemini-4-neon-medium` | `pending` | `docs/UDAIPUR_FARMHOUSE_REPORT.md` |
 | Wave 3A | `dashboard-dev` | `gemini-4-neon-high` | `pending` | `src/**`, `app/**`, `public/**`, `package.json`, `next.config.*`, `tsconfig.json` |
@@ -24,7 +25,7 @@
 | Wave 4 | `build-report-critic` | `gemini-4-neon-high` | `pending` | `research/critique-gate-2.md` |
 
 ## Artifacts & Deployments
-- **GitHub Repo URL:** `pending`
+- **GitHub Repo URL:** `https://github.com/shrimalivaibhav/UdaipurFarmHouse`
 - **Vercel URL:** `pending`
 - **Canonical Dataset:** `data/udaipur-farmhouse-data.json` (`pending`)
 - **Report:** `docs/UDAIPUR_FARMHOUSE_REPORT.md` (`pending`)

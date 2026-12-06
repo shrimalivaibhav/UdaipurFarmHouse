@@ -1,6 +1,7 @@
 {
   "project": "udaipur-farmhouse-land-selection",
-  "currentWave": "wave-1-init",
+  "projectRoot": "/home/antigravity/Projects/UdaipurFarmHouse",
+  "currentWave": "wave-1-running",
   "modelMapping": {
     "carbonHigh": "gemini-4-carbon-high",
     "neonHigh": "gemini-4-neon-high",
@@ -8,17 +9,17 @@
     "hydrogenMedium": "gemini-4-hydrogen-medium"
   },
   "workers": {
-    "zoning-legal": { "wave": 1, "model": "gemini-4-neon-high", "status": "pending", "files": ["research/zoning-legal.md", "research/zoning-legal.json"] },
-    "water-terrain": { "wave": 1, "model": "gemini-4-neon-high", "status": "pending", "files": ["research/water-terrain.md", "research/water-terrain.json"] },
-    "market-airbnb": { "wave": 1, "model": "gemini-4-neon-medium", "status": "pending", "files": ["research/market-airbnb.md", "research/market-airbnb.json"] },
-    "setup-costing": { "wave": 1, "model": "gemini-4-neon-medium", "status": "pending", "files": ["research/setup-costing.md", "research/setup-costing.json"] },
+    "zoning-legal": { "wave": 1, "model": "gemini-4-neon-high", "status": "running", "files": ["research/zoning-legal.md", "research/zoning-legal.json"] },
+    "water-terrain": { "wave": 1, "model": "gemini-4-neon-high", "status": "running", "files": ["research/water-terrain.md", "research/water-terrain.json"] },
+    "market-airbnb": { "wave": 1, "model": "gemini-4-neon-medium", "status": "running", "files": ["research/market-airbnb.md", "research/market-airbnb.json"] },
+    "setup-costing": { "wave": 1, "model": "gemini-4-neon-medium", "status": "running", "files": ["research/setup-costing.md", "research/setup-costing.json"] },
     "research-critic": { "wave": 2, "model": "gemini-4-neon-high", "status": "pending", "files": ["research/critique-gate-1.md"] },
     "report-author": { "wave": 3, "model": "gemini-4-neon-medium", "status": "pending", "files": ["docs/UDAIPUR_FARMHOUSE_REPORT.md"] },
     "dashboard-dev": { "wave": 3, "model": "gemini-4-neon-high", "status": "pending", "files": ["src/**", "app/**", "public/**", "package.json", "next.config.*", "tsconfig.json"] },
     "qa-deployer": { "wave": 3, "model": "gemini-4-hydrogen-medium", "status": "pending", "files": ["vercel.json", "research/qa-deploy-log.md"] },
     "build-report-critic": { "wave": 4, "model": "gemini-4-neon-high", "status": "pending", "files": ["research/critique-gate-2.md"] }
   },
-  "githubRepoUrl": null,
+  "githubRepoUrl": "https://github.com/shrimalivaibhav/UdaipurFarmHouse",
   "vercelUrl": null,
   "critiqueLoops": {
     "gate1": 0,
