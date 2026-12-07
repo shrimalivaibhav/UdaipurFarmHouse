@@ -1,5 +1,6 @@
 import rawDataset from "@data/udaipur-farmhouse-data.json";
 import type {
+  CandidatePlot,
   ScoringCriterionKey,
   ScoringWeights,
   UdaipurFarmhouseDataset,
@@ -10,6 +11,7 @@ import type {
 export const dataset = rawDataset as unknown as UdaipurFarmhouseDataset;
 
 export const VILLAGES: Village[] = dataset.villages;
+export const CANDIDATE_PLOTS: CandidatePlot[] = dataset.candidatePlots ?? [];
 export const TOP_5_VILLAGES: Village[] = dataset.topPicks.overallTop5
   .map((id) => VILLAGES.find((v) => v.id === id))
   .filter((v): v is Village => Boolean(v));

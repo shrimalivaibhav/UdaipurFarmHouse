@@ -1,7 +1,7 @@
 {
   "metadata": {
     "projectTitle": "Udaipur Farmhouse Land Selection — Investment, Hydrogeology & Due-Diligence Dataset",
-    "version": "1.2.0-locked",
+    "version": "1.3.0-locked",
     "generatedDate": "2026-12-06",
     "currency": "INR",
     "cityCenter": {
@@ -7201,6 +7201,336 @@
       "sector": "Central",
       "lat": 24.6005,
       "lng": 73.686
+    }
+  ],
+  "candidatePlots": [
+    {
+      "id": "cand_delwara_lal_madri",
+      "villageId": "delwara",
+      "title": "3 Bigha Agricultural Land — Village Lal Madri (Tehsil Delwara)",
+      "category": "raw-land",
+      "categoryLabel": "Raw Agricultural Land",
+      "askingPriceLakhs": 105,
+      "askingPriceDisplay": "₹1.05 Cr (Negotiable)",
+      "areaSqft": 52272,
+      "areaDisplay": "3 Bigha (~52,272 sq ft Kachcha / ~81,675 sq ft Pucca)",
+      "impliedRateSqft": 201,
+      "roadAccess": "7 m (~23 ft) facing road • 2.5 km from main highway",
+      "ownership": "Single Ownership • Panchayat Lal Madri",
+      "portal": "DhanBhumi",
+      "listedDate": "Dec 2026",
+      "listingUrl": "https://www.dhanbhumi.com/property/pp-agricultural-25717",
+      "fitBadge": "Top Budget-Exact Match",
+      "highlights": [
+        "Asking price (₹1.05 Cr negotiable) hits the exact ₹1.05 Cr target land budget inside #1-ranked Delwara tehsil.",
+        "Single-owner Gram Panchayat parcel in Critical Khamnor groundwater block (Delwara #1 Resale 88, #6 Schools 88).",
+        "3 Bigha delivers >1.2 acres (52k–81k sq ft depending on Rajsamand bigha convention) — generous space for orchard & future cowshed."
+      ],
+      "auditChecks": [
+        "Confirm exact Khasra sits strictly outside Nathdwara Urban Area limits (Rule 3 of 2026 Urban Rules requires State Govt approval inside Nathdwara).",
+        "Verify exact area in hectares on Apna Khata Jamabandi (do not assume Kachcha vs Pucca Bigha verbally) and confirm General/OBC khatedar (Sec 42).",
+        "Verify actual driving distance from Surajpole & NH-58 exit plus 30 ft Katan Rasta legal width on BhuNaksha."
+      ]
+    },
+    {
+      "id": "cand_iswal_2bigha",
+      "villageId": "iswal",
+      "title": "2 Bigha (34,904 sq ft) General Agriculture Land — Near Iswal (NH-27)",
+      "category": "raw-land",
+      "categoryLabel": "Raw Agricultural Land",
+      "askingPriceLakhs": 130,
+      "askingPriceDisplay": "₹1.30 Cr (Negotiate → ₹1.10–1.15 Cr)",
+      "areaSqft": 34904,
+      "areaDisplay": "34,904 sq ft (2 Bigha)",
+      "impliedRateSqft": 372,
+      "roadAccess": "2 km inside 4-lane NH-27 highway",
+      "ownership": "Freehold • Explicitly General Khatedari",
+      "portal": "RealEstateIndia (Lavanya Developers)",
+      "listedDate": "26 Oct 2026",
+      "listingUrl": "https://www.realestateindia.com/udaipur-property/farm-land-for-sale-in-iswal-udaipur-price-1-crore-to-2-crores.htm",
+      "fitBadge": "Top Hill-Valley Match",
+      "highlights": [
+        "Implied rate (₹372/sq ft) matches our ₹370/sq ft model benchmark inside #2 Overall village Iswal (#2 Resale 86, #5 Schools 91).",
+        "34,904 sq ft comfortably clears UDA's 26,910 sq ft (2,500 sq m) single-farmhouse minimum threshold.",
+        "Explicitly listed as General Category Freehold — avoids Section 42 SC/ST title risk; 20–21 min to The Study Badi & Seedling Sapetia."
+      ],
+      "auditChecks": [
+        "Mandatory written UDA Town Planning zone letter before token (Iswal is in the 70-village UDA expansion).",
+        "Bargaon is CGWB Over-Exploited: verify valley-floor siting via VES geophysical survey and budget ₹4.2L for the 2.64L-liter HDPE talai.",
+        "Negotiate 12–15% down toward ₹1.10–1.15 Cr (or carve 1.65 Bigha / ~29,000 sq ft) to stay inside ₹1.50 Cr all-in."
+      ]
+    },
+    {
+      "id": "cand_barapal_40k",
+      "villageId": "barapal",
+      "title": "40,000 sq ft (4,444 sq yd) 3+ Side Open Residential Plot — Barapal (NH-48)",
+      "category": "converted-plot",
+      "categoryLabel": "Residential / Converted Plot",
+      "askingPriceLakhs": 140,
+      "askingPriceDisplay": "₹1.40 Cr (Negotiate or Split ~30k sf)",
+      "areaSqft": 40000,
+      "areaDisplay": "40,000 sq ft (4,444 sq yd)",
+      "impliedRateSqft": 350,
+      "roadAccess": "3+ sides open • NH-48 South corridor • Immediate possession",
+      "ownership": "Resale • Residential Land / Plot",
+      "portal": "99acres",
+      "listedDate": "24 Nov 2026",
+      "listingUrl": "https://www.99acres.com/residential-land-plot-for-sale-in-barapal-udaipur-4444-sqyd-spid-Z92531406",
+      "fitBadge": "Top NH-48 Match",
+      "highlights": [
+        "Exact ₹350/sq ft benchmark rate in #3 Overall village Barapal (#3 Resale 81, Critical Girwa_Rural water 72/76).",
+        "3+ sides open layout ideal for wind-oriented farmhouse + separate SE cowshed service gate.",
+        "24 min straight up 4-lane NH-48 to St. Anthony's Main Bypass school & 15–25 min to Geetanjali Medical College."
+      ],
+      "auditChecks": [
+        "Barapal is a High Section 42 tribal belt — mandate a 30-year General/OBC Jamabandi chain check via local revenue advocate.",
+        "Verify whether the residential conversion order is SDO (Gram Panchayat) or UDA 90-A post-Oct 2026 boundary churn.",
+        "At ₹1.40 Cr it stretches a strict ₹1.50 Cr all-in cap; negotiate 15–20% or check if owner will sell a 30,000 sq ft (~₹1.05 Cr) portion."
+      ]
+    },
+    {
+      "id": "cand_karanpur_3bigha",
+      "villageId": "karanpur",
+      "title": "3 Bigha (52,356 sq ft) General Agri Land on 60 ft Road — Karanpur",
+      "category": "raw-land",
+      "categoryLabel": "Raw Agricultural Land",
+      "askingPriceLakhs": 90,
+      "askingPriceDisplay": "₹90 Lakh (₹30L / Bigha)",
+      "areaSqft": 52356,
+      "areaDisplay": "52,356 sq ft (3 Bigha • 1.20 acres)",
+      "impliedRateSqft": 172,
+      "roadAccess": "130 ft wide frontage directly on 60 ft road",
+      "ownership": "Freehold • General Khatedari (GP Vallabhnagar)",
+      "portal": "RealEstateIndia (Lavanya Developers)",
+      "listedDate": "Active 2026",
+      "listingUrl": "https://www.realestateindia.com/udaipur-property/farm-land-for-sale-in-bhatewar-udaipur-price-1-crore-to-2-crores.htm",
+      "fitBadge": "Best Fertile-Flat Value",
+      "highlights": [
+        "Well under ₹1.05 Cr land budget (₹90L → leaves ₹60L for full Phase 0 + Phase 1 house construction!).",
+        "130 ft frontage on a 60 ft road inside #1 Water-Security village Karanpur (79/83 Critical Bhindar near Vallabhnagar Dam).",
+        "Clean General Khatedari Gram Panchayat title outside UDA — eligible for fast Rural Rules 2026 Form-A/B residential conversion."
+      ],
+      "auditChecks": [
+        "MANDATORY evening RWY 26 jet-noise test on-site (Karanpur is 6.59 km ENE of Dabok Airport) + AAI CCZM height clearance.",
+        "Confirm on Apna Khata whether the 3 Bigha is measured at 17,424 sq ft (Kachcha) or 23,256 sq ft (local Vallabhnagar convention).",
+        "Note flat plains limit Airbnb ADR (Base Net ₹11.1k/mo) and MDS Pratap Nagar school run is ~33 min."
+      ]
+    },
+    {
+      "id": "cand_karanpur_575bigha",
+      "villageId": "karanpur",
+      "title": "5.75 Bigha (~1.00 Lakh sq ft) General Agri with Open Well & Power — Karanpur",
+      "category": "raw-land",
+      "categoryLabel": "Raw Land + Existing Well & Power",
+      "askingPriceLakhs": 110,
+      "askingPriceDisplay": "₹1.10 Cr (₹110/sq ft)",
+      "areaSqft": 100349,
+      "areaDisplay": "1,00,349 sq ft (5.75 Bigha • 2.30 acres)",
+      "impliedRateSqft": 110,
+      "roadAccess": "Verify Katan Rasta width on-site (Vallabhnagar GP)",
+      "ownership": "Freehold • General Khatedari",
+      "portal": "RealEstateIndia (Lavanya Developers)",
+      "listedDate": "Active 2026",
+      "listingUrl": "https://www.realestateindia.com/udaipur-property/farm-land-for-sale-in-bhatewar-udaipur.htm",
+      "fitBadge": "Max Acreage + Ready Water",
+      "highlights": [
+        "Over 2.30 acres (>1,00,000 sq ft) right inside the ₹1.00–1.15 Cr land budget — ideal for serious organic orchard + future 8–10 cow dairy.",
+        "Existing open well + agricultural electric connection already installed (saves ₹3.5–5L and months of AVVNL wait time!).",
+        "Clean General Khatedari GP title in Critical Bhindar block (#1 water 79/83)."
+      ],
+      "auditChecks": [
+        "Test open-well static & recovery water level plus NABL TDS/Fluoride/Nitrate lab test before token.",
+        "Verify clear 20–30 ft revenue Katan Rasta access on BhuNaksha (cheap per-sqft bulk plots sometimes sit on narrow chak roads).",
+        "Conduct evening RWY 26 Dabok Airport flight-path noise check on the exact parcel."
+      ]
+    },
+    {
+      "id": "cand_karanpur_25k",
+      "villageId": "karanpur",
+      "title": "25,000 sq ft General Land (140 ft Frontage) — Karanpur–Vallabhnagar Rd",
+      "category": "raw-land",
+      "categoryLabel": "Raw Agricultural Land",
+      "askingPriceLakhs": 37,
+      "askingPriceDisplay": "₹37 Lakh (₹148/sq ft)",
+      "areaSqft": 25000,
+      "areaDisplay": "25,000 sq ft (140 ft road frontage)",
+      "impliedRateSqft": 148,
+      "roadAccess": "140 ft front directly on Karanpur–Vallabhnagar Road",
+      "ownership": "Individual • General Khatedari",
+      "portal": "RealEstateIndia (Lavanya Developers)",
+      "listedDate": "15 May 2026",
+      "listingUrl": "https://www.realestateindia.com/udaipur-property/farm-land-for-sale-in-bhatewar-udaipur.htm",
+      "fitBadge": "Ultra-Value Entry",
+      "highlights": [
+        "At ₹37L (₹148/sq ft), leaves ₹1.13 Cr inside a ₹1.50 Cr budget — enough to fund BOTH Phase 0 infrastructure AND a full 2,200 sq ft residence!",
+        "Wide 140 ft road frontage (~140 × 178 ft proportions) on Karanpur–Vallabhnagar Rd.",
+        "Clean GP Vallabhnagar General Khatedari + #1 Water belt (79/83)."
+      ],
+      "auditChecks": [
+        "Confirm whether sub-division/tarmeem of the 25,000 sq ft parcel from parent Khasra is already mutated or needs patwari partition.",
+        "Verify exact distance from Dabok RWY 26 flight corridor & run evening noise test.",
+        "Confirm 25,000 sq ft sits at the lower end of the sweet spot if scaling to an 8–10 cow shed later."
+      ]
+    },
+    {
+      "id": "cand_iswal_27300",
+      "villageId": "iswal",
+      "title": "27,300 sq ft 3-Side Open Residential Land — Iswal (NH-27)",
+      "category": "converted-plot",
+      "categoryLabel": "Residential Land / Plot",
+      "askingPriceLakhs": null,
+      "askingPriceDisplay": "Price on Request (Est. ₹95L–₹1.15 Cr)",
+      "areaSqft": 27300,
+      "areaDisplay": "27,300 sq ft (3+ sides open)",
+      "impliedRateSqft": 370,
+      "roadAccess": "3+ sides open • NH-27 Iswal belt • Possession 3 mo",
+      "ownership": "Resale • Residential Land",
+      "portal": "99acres",
+      "listedDate": "Active 2026",
+      "listingUrl": "https://www.99acres.com/residential-land-in-iswal-udaipur-ffid",
+      "fitBadge": "UDA-Threshold Ready",
+      "highlights": [
+        "27,300 sq ft sits cleanly above UDA's 26,910 sq ft (2,500 sq m) single-farmhouse minimum.",
+        "Located in #2 Overall village Iswal (#2 Resale 86, #5 Udaipur Schools 91 — 20 min to The Study & Seedling).",
+        "3+ sides open gives easy wind-aware zoning and independent Airbnb / service entry."
+      ],
+      "auditChecks": [
+        "Call to verify exact asking price & confirm whether SDO / Section 90-A residential conversion order is already issued.",
+        "Obtain written UDA Town Planning zone confirmation & verify 3-month possession condition (check for pending mutation/partition).",
+        "Plan VES borewell survey + 2.64L-liter HDPE talai (Over-Exploited Bargaon block)."
+      ]
+    },
+    {
+      "id": "cand_iswal_kasniyawad",
+      "villageId": "iswal",
+      "title": "8,300 sq ft (or 2,215–5,060 sf Combinable) SDO-Converted Plots — Kasniyawad, Iswal",
+      "category": "converted-plot",
+      "categoryLabel": "SDO-Converted Plotted Scheme",
+      "askingPriceLakhs": 58.1,
+      "askingPriceDisplay": "₹58.1L (8,300 sf @ ₹700/sf) / From ₹12.5L",
+      "areaSqft": 8300,
+      "areaDisplay": "8,300 sq ft (62 ft front) • Loan Eligible",
+      "impliedRateSqft": 700,
+      "roadAccess": "60 ft main road • 2.2 km off NH-27 near Ghasiyar Temple",
+      "ownership": "SDO-Converted • Bank Loan Available",
+      "portal": "ZF Property",
+      "listedDate": "Active 2025–2026",
+      "listingUrl": "https://zfproperty.com/property/8300-sqft-farmhouse-villa-plots-for-sale-on-60-feet-main-road-kasniyawad-iswal-udaipur/",
+      "fitBadge": "Loan-Ready Villa Plot (Compact)",
+      "highlights": [
+        "Already SDO-converted with bank-loan eligibility on a 60 ft main road surrounded by 200+ existing farmhouses.",
+        "Top Udaipur school corridor (19–20 min to Seedling Sapetia & The Study Badi; 10 CBSE schools ≤35 min).",
+        "Clean entry price (₹58.1L) if you prioritize immediate villa + Airbnb over large-acreage farming."
+      ],
+      "auditChecks": [
+        "At 8,300 sq ft (₹700/sq ft), plot is too compact for full organic orchard + future cowshed unless combining multiple adjoining plots.",
+        "Verify pre-UDA SDO conversion patta validity with UDA Town Planning (post-70-village merger) and check borewell water depth."
+      ]
+    },
+    {
+      "id": "cand_barapal_12800_villa",
+      "villageId": "barapal",
+      "title": "12,800 sq ft SDO-Converted Turnkey 3BHK Farmhouse Villa — Barapal (NH-48)",
+      "category": "turnkey-villa",
+      "categoryLabel": "Turnkey Ready 3BHK Farmhouse",
+      "askingPriceLakhs": 110,
+      "askingPriceDisplay": "₹1.10 Cr (Ready-to-Move Built)",
+      "areaSqft": 12800,
+      "areaDisplay": "12,800 sq ft SDO-Converted + 3BHK Villa",
+      "impliedRateSqft": 859,
+      "roadAccess": "Udaipur–Ahmedabad NH-48 Highway belt",
+      "ownership": "Freehold • SDO Converted",
+      "portal": "RealEstateIndia (Lavanya Developers)",
+      "listedDate": "15 May 2026",
+      "listingUrl": "https://www.realestateindia.com/udaipur-property/property-for-sale-in-barapal-udaipur.htm",
+      "fitBadge": "Turnkey LTCG-Ready Comparison",
+      "highlights": [
+        "Ready 3BHK villa (ACs, geysers, 15 kVA DG, CCTV) at ₹1.10 Cr — eliminates 12–18 months of rural construction management.",
+        "Immediate habitable residential house satisfies Section 54 / Section 82 LTCG criteria cleanly (verify with CA) and enables Day-1 Airbnb.",
+        "Located on NH-48 Barapal (#3 Overall, #3 Resale 81, 24 min to St. Anthony's Baleecha)."
+      ],
+      "auditChecks": [
+        "12,800 sq ft is roughly half the 25k–35k sq ft farming/cowshed mandate — evaluate as a low-effort villa alternative rather than full farm.",
+        "Verify original SDO conversion order, structural quality, May–June borewell output, and full 30-year General/OBC title chain (High Sec 42 belt)."
+      ]
+    },
+    {
+      "id": "cand_ghasiyar_8000_villa",
+      "villageId": "ghasiyar",
+      "title": "8,000 sq ft Residential-Converted 3BHK Farmhouse + Pool — Ghasiyar",
+      "category": "turnkey-villa",
+      "categoryLabel": "Turnkey Ready 3BHK + Pool",
+      "askingPriceLakhs": 110,
+      "askingPriceDisplay": "₹1.10 Cr (Ready + Swimming Pool)",
+      "areaSqft": 8000,
+      "areaDisplay": "8,000 sq ft + Furnished 3BHK & Pool",
+      "impliedRateSqft": 1375,
+      "roadAccess": "East-facing • Ghasiyar Valley (off NH-27)",
+      "ownership": "Freehold • Residential Converted",
+      "portal": "RealEstateIndia (Lavanya Developers)",
+      "listedDate": "27 May 2026",
+      "listingUrl": "https://www.realestateindia.com/udaipur-property/farm-house-for-sale-in-badgaon-udaipur.htm",
+      "fitBadge": "Turnkey School-Hub Benchmark",
+      "highlights": [
+        "Furnished 3BHK with swimming pool & garden at ₹1.10 Cr inside #4 Overall village Ghasiyar (#3 Schools 91 — 19 min to Seedling & The Study).",
+        "Useful live price benchmark showing that building your own on 30,000 sq ft raw land delivers ~3.7× the land area for ~₹1.50 Cr."
+      ],
+      "auditChecks": [
+        "8,000 sq ft is too small for organic vegetable farming or future cowshed.",
+        "Audit residential conversion papers, UDA 70-village status, and summer water supply (Over-Exploited Bargaon block)."
+      ]
+    },
+    {
+      "id": "cand_khemli_15bigha",
+      "villageId": "khemli",
+      "title": "15 Bigha Agricultural Land (Bulk Parcel) — Khemli / Mavli Rd Corridor",
+      "category": "bulk-land",
+      "categoryLabel": "Large Bulk Agricultural Land",
+      "askingPriceLakhs": 135,
+      "askingPriceDisplay": "₹1.35 Cr (₹9L / Bigha — Bulk)",
+      "areaSqft": 261360,
+      "areaDisplay": "15 Bigha (~6.0 acres • Ask for sub-parcel)",
+      "impliedRateSqft": 52,
+      "roadAccess": "Mavli / Khemli Rd corridor (verify exact village distance)",
+      "ownership": "Freehold • General Agriculture",
+      "portal": "RealEstateIndia (Lavanya Developers)",
+      "listedDate": "Active 2026",
+      "listingUrl": "https://www.realestateindia.com/property-detail/15-bigha-agricultural-land-for-sale-in-khemli-udaipur-1-35-cr-1368977.htm",
+      "fitBadge": "Large-Acreage / Co-Buy Option",
+      "highlights": [
+        "Massive ~6-acre freehold parcel at ₹1.35 Cr inside Khemli corridor (#1 Fertile-Flat Schools 74 — 26 min to MDS Pratap Nagar, cleanest General/OBC titles).",
+        "Ideal if buying jointly with family/friends or seeking multi-acre organic agro-forestry."
+      ],
+      "auditChecks": [
+        "Verify exact village pin — some Khemli-tagged bulk listings sit in outer Sangwa (~34 km from Udaipur).",
+        "Mavli block is 131.5% Over-Exploited: mandatory deep VES survey + NABL Fluoride/TDS test + HDPE talai."
+      ]
+    },
+    {
+      "id": "cand_alsigarh_30k_45k",
+      "villageId": "alsigarh",
+      "title": "30,000 sq ft Converted (45,000 sf On-Site) 3BHK Farmhouse — Alsigarh",
+      "category": "turnkey-villa",
+      "categoryLabel": "Converted Farmhouse (Money-No-Object)",
+      "askingPriceLakhs": null,
+      "askingPriceDisplay": "Price on Request (Raw comp ₹450/sf)",
+      "areaSqft": 30000,
+      "areaDisplay": "30,000 sq ft Converted (45,000 sf on-site)",
+      "impliedRateSqft": 450,
+      "roadAccess": "Alsigarh Valley (SH-50 Jhadol Rd)",
+      "ownership": "Individual • Furnished 3BHK (2 yrs old)",
+      "portal": "RealEstateIndia (Shubham Properties)",
+      "listedDate": "Active 2026",
+      "listingUrl": "https://www.realestateindia.com/udaipur-property/farm-house-for-sale-in-alsigarh-udaipur.htm",
+      "fitBadge": "Money-No-Object Scenic Pick",
+      "highlights": [
+        "Exact 30,000 sq ft converted footprint with 2-year-old furnished 3BHK in Alsigarh's greenest Aravalli valley (Tied #1 Hill-Valley Water 79/82, Critical Girwa_Rural).",
+        "Alsigarh was removed from UDA in Oct 2026 → clean Gram Panchayat jurisdiction (Housing.com also lists an 82,000 sq ft raw parcel at ₹3.69 Cr / ₹450/sf)."
+      ],
+      "auditChecks": [
+        "CRITICAL: Verify exact legal status of the extra 15,000 sq ft ('45k on-site vs 30k converted') — NEVER pay for encroached forest/charagah/sivaychak slope land!",
+        "Mandatory 30-year General/OBC Jamabandi chain check (Alsigarh is High Sec 42 ST belt) and note ~47 min daily city school run."
+      ]
     }
   ]
 }

@@ -230,6 +230,33 @@ export interface OfficialPortal {
   note: string;
 }
 
+export type CandidatePlotCategory =
+  | "raw-land"
+  | "converted-plot"
+  | "turnkey-villa"
+  | "bulk-land";
+
+export interface CandidatePlot {
+  id: string;
+  villageId: string;
+  title: string;
+  category: CandidatePlotCategory;
+  categoryLabel: string;
+  askingPriceLakhs: number | null;
+  askingPriceDisplay: string;
+  areaSqft: number;
+  areaDisplay: string;
+  impliedRateSqft: number;
+  roadAccess: string;
+  ownership: string;
+  portal: string;
+  listedDate: string;
+  listingUrl: string;
+  fitBadge: string;
+  highlights: string[];
+  auditChecks: string[];
+}
+
 export interface UdaipurFarmhouseDataset {
   metadata: {
     projectTitle: string;
@@ -268,6 +295,7 @@ export interface UdaipurFarmhouseDataset {
     honestyDisclaimer: string;
   };
   udaipurSchoolsDirectory: UdaipurSchoolDirectoryItem[];
+  candidatePlots: CandidatePlot[];
   scoringConfig: {
     defaultWeights: ScoringWeights;
     criteria: {

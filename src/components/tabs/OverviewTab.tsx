@@ -220,11 +220,19 @@ export default function OverviewTab({
             </button>
             <button
               type="button"
-              onClick={() => onNavigateTab("map")}
+              onClick={() => onNavigateTab("candidate-plots")}
               className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-aravalli-600 hover:bg-aravalli-700 text-white text-sm font-medium transition-colors shadow-sm"
             >
               <MapPin className="w-4 h-4" />
-              Explore Corridor Map
+              12 Candidate Plots
+            </button>
+            <button
+              type="button"
+              onClick={() => onNavigateTab("map")}
+              className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-white hover:bg-sandstone-100 text-charcoal border border-sandstone-300 text-sm font-medium transition-colors"
+            >
+              <MapPin className="w-4 h-4 text-aravalli-600" />
+              Corridor Map
             </button>
             <button
               type="button"

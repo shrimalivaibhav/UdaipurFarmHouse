@@ -13,6 +13,7 @@ import {
   Mountain,
   AlertTriangle,
   FileText,
+  LandPlot,
 } from "lucide-react";
 import {
   dataset,
@@ -28,11 +29,13 @@ import FinancialsTab from "@/components/tabs/FinancialsTab";
 import LayoutWaterTab from "@/components/tabs/LayoutWaterTab";
 import RiskExplorerTab from "@/components/tabs/RiskExplorerTab";
 import ChecklistReportTab from "@/components/tabs/ChecklistReportTab";
+import CandidatePlotsTab from "@/components/tabs/CandidatePlotsTab";
 
 export type TabId =
   | "overview"
   | "map"
   | "scoring"
+  | "candidate-plots"
   | "financials"
   | "layout-water"
   | "explorer"
@@ -61,31 +64,37 @@ const TABS: TabDef[] = [
   {
     id: "scoring",
     shortLabel: "Scoring Matrix",
-    fullLabel: "3. Weighted Decision Matrix",
+    fullLabel: "3. Weighted Decision Matrix, Resale & Schools",
     icon: Sliders,
+  },
+  {
+    id: "candidate-plots",
+    shortLabel: "Candidate Plots",
+    fullLabel: "4. Verified Live Candidate Plots (12 Leads)",
+    icon: LandPlot,
   },
   {
     id: "financials",
     shortLabel: "Units, CAPEX & Airbnb",
-    fullLabel: "4. Mewar Units, ₹1.50 Cr CAPEX & Airbnb",
+    fullLabel: "5. Mewar Units, ₹1.50 Cr CAPEX & Airbnb",
     icon: Calculator,
   },
   {
     id: "layout-water",
     shortLabel: "30k Layout & Water",
-    fullLabel: "5. 30,000 sq ft Layout & Summer Water",
+    fullLabel: "6. 30,000 sq ft Layout & Summer Water",
     icon: Droplets,
   },
   {
     id: "explorer",
     shortLabel: "Water & Legal",
-    fullLabel: "6. Water, Master Plan & Legal Explorer",
+    fullLabel: "7. Water, Master Plan & Legal Explorer",
     icon: ShieldAlert,
   },
   {
     id: "checklist-report",
     shortLabel: "Checklist & Report",
-    fullLabel: "7. Due-Diligence Checklist & Report",
+    fullLabel: "8. Due-Diligence Checklist & Report",
     icon: ClipboardCheck,
   },
 ];
@@ -277,6 +286,13 @@ export default function DashboardShell({
           <ScoringMatrixTab
             buyerConfig={buyerConfig}
             onViewOnMap={handleViewOnMap}
+          />
+        )}
+        {activeTab === "candidate-plots" && (
+          <CandidatePlotsTab
+            buyerConfig={buyerConfig}
+            onViewOnMap={handleViewOnMap}
+            onLoadInCapex={handleLoadInCapex}
           />
         )}
         {activeTab === "financials" && (
