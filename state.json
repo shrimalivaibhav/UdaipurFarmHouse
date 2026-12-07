@@ -1,30 +1,52 @@
 {
   "project": "udaipur-farmhouse-land-selection",
   "projectRoot": "/home/antigravity/Projects/UdaipurFarmHouse",
-  "currentWave": "complete-sign-off",
-  "modelMapping": {
-    "carbonHigh": "gemini-4-carbon-high",
-    "neonHigh": "gemini-4-neon-high",
-    "neonMedium": "gemini-4-neon-medium",
-    "hydrogenMedium": "gemini-4-hydrogen-medium"
-  },
-  "workers": {
-    "zoning-legal": { "wave": 1, "model": "gemini-4-neon-high", "status": "verified", "files": ["research/zoning-legal.md", "research/zoning-legal.json"] },
-    "water-terrain": { "wave": 1, "model": "gemini-4-neon-high", "status": "verified", "files": ["research/water-terrain.md", "research/water-terrain.json"] },
-    "market-airbnb": { "wave": 1, "model": "gemini-4-neon-medium", "status": "verified", "files": ["research/market-airbnb.md", "research/market-airbnb.json"] },
-    "setup-costing": { "wave": 1, "model": "gemini-4-neon-medium", "status": "verified", "files": ["research/setup-costing.md", "research/setup-costing.json"] },
-    "research-critic": { "wave": 2, "model": "gemini-4-neon-high", "status": "verified", "files": ["research/critique-gate-1.md"] },
-    "report-author": { "wave": 3, "model": "gemini-4-neon-medium", "status": "verified", "files": ["docs/UDAIPUR_FARMHOUSE_REPORT.md"] },
-    "dashboard-dev": { "wave": 3, "model": "gemini-4-neon-high", "status": "verified", "files": ["src/**", "app/**", "public/**", "package.json", "next.config.*", "tsconfig.json"] },
-    "qa-deployer": { "wave": 3, "model": "gemini-4-hydrogen-medium", "status": "verified", "files": ["vercel.json", "research/qa-deploy-log.md"] },
-    "build-report-critic": { "wave": 4, "model": "gemini-4-neon-high", "status": "verified", "files": ["research/critique-gate-2.md"] }
-  },
+  "datasetVersion": "1.3.0-locked",
+  "lastUpdated": "2026-12-06",
+  "currentWave": "production-live-v1.3.0",
   "githubRepoUrl": "https://github.com/shrimalivaibhav/UdaipurFarmHouse",
   "vercelProjectName": "udaipur_farm_house",
-  "vercelUrl": "https://vercel.com/new/import?s=https://github.com/shrimalivaibhav/UdaipurFarmHouse",
+  "routes": ["/", "/report", "/api/report"],
+  "dashboardTabs": [
+    "overview",
+    "map",
+    "scoring",
+    "candidate-plots",
+    "financials",
+    "layout-water",
+    "explorer",
+    "checklist-report"
+  ],
+  "counts": {
+    "cleanVillages": 18,
+    "hillValleyVillages": 12,
+    "fertileFlatVillages": 6,
+    "vetoedPockets": 13,
+    "exclusionPolygons": 7,
+    "scoringDimensions": 8,
+    "verifiedUdaipurSchools": 14,
+    "liveCandidatePlots": 12,
+    "adrs": 5
+  },
+  "topPicks": {
+    "overallTop5": ["delwara", "iswal", "barapal", "ghasiyar", "karanpur"],
+    "nonMonetaryTop5": ["delwara", "iswal", "nagda_bagela", "barapal", "karanpur"],
+    "resaleTop5": ["delwara", "iswal", "barapal", "bhatewar", "kailashpuri"],
+    "schoolTop5": ["kaya", "kailashpuri", "ghasiyar", "nagda_bagela", "iswal"]
+  },
+  "governanceDocs": [
+    "README.md",
+    "GEMINI.md",
+    "AGENT.md",
+    "AGENTS.md",
+    "STATE.md",
+    "docs/ARCHITECTURE.md",
+    "docs/ADR/README.md",
+    "docs/UDAIPUR_FARMHOUSE_REPORT.md"
+  ],
   "critiqueLoops": {
     "gate1": 2,
     "gate2": 2
   },
-  "nextAction": "Mission complete — Critique Gate 2 SIGN-OFF delivered"
+  "nextAction": "Follow GEMINI.md and AGENT.md mandatory doc-sync contract on all future updates"
 }
